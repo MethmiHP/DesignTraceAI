@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import example from './example.json'
+import allCategoriesExample from '../../../../docs/examples/quality-all-categories.json'
 import { requestJson, waitForEvaluation } from './evaluationClient'
 
 export default function useQualityEvaluation() {
@@ -28,7 +29,7 @@ export default function useQualityEvaluation() {
     setTheme(next)
     try { localStorage.setItem('quality-theme', next) } catch { /* Theme still works without storage. */ }
   }
-  function loadExample() { setInput(JSON.stringify(example, null, 2)); setError('') }
+  function loadExample(allCategories = false) { setInput(JSON.stringify(allCategories === true ? allCategoriesExample : example, null, 2)); setError('') }
   async function evaluate(event) {
     event.preventDefault()
     if (busy) return
