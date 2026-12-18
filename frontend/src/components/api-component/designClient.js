@@ -1,6 +1,17 @@
 export async function requestJson(url, options = {}) {
   const response = await fetch(url, { ...options, signal: AbortSignal.timeout(30000) })
-  const body = await response.json()
+  const text = await response.text()
+  let body
+  try {
+    body = JSON.parse(text)
+  } catch {
+    const message = !response.ok
+      ? `Request failed (${response.status}). The server returned ${text.trim() ? 'a non-JSON response' : 'an empty response'}. Check that the backend is running on port 8000 and inspect its logs.`
+      : `The server returned ${text.trim() ? 'invalid JSON' : 'an empty response'} (${response.status}). Check the backend logs and try again.`
+    const error = new Error(message)
+    error.status = response.status
+    throw error
+  }
   if (!response.ok) {
     const detail = Array.isArray(body?.detail) ? body.detail.map((item) => `${item.loc.join('.')}: ${item.msg}`).join('\n') : body?.detail
     const error = new Error(detail || `Request failed (${response.status}).`)

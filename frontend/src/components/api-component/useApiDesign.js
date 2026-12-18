@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import example from './banking-example.json'
+import example from './banking-temporal-example.json'
 import { securityGaps, resolveSecurity } from './securityResolution'
 
 import { requestJson, waitForDesign } from './designClient'

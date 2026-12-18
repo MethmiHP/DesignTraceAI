@@ -21,7 +21,7 @@ npm run dev
 
 Open the local URL printed by Vite. Vite proxies `/api-component` requests to `http://127.0.0.1:8000`.
 
-Paste the complete backend request into the single **Complete request JSON** field. **Load example** loads `src/components/api-component/banking-example.json`, including requirements, architecture, database, and an authentication NFR with no security mechanism, to exercise the user choice flow. **Format JSON** indents the input. Generation submits the parsed object without dropping NFRs or per-requirement security. Invalid JSON and backend validation errors appear in the form. Results always come from the backend; the frontend does not simulate responses.
+Paste the complete backend request into the single **Complete request JSON** field. **Load example** loads `src/components/api-component/banking-temporal-example.json`, containing three banking requirements with before/after clauses and multiple actors around one main required action per statement, plus matching banking architecture, database, and an authentication NFR. The authentication mechanism is unspecified to exercise the user choice flow. **Format JSON** indents the input. Generation submits the parsed object without dropping NFRs or per-requirement security. Invalid JSON and backend validation errors appear in the form. Results always come from the backend; the frontend does not simulate responses.
 
 The workspace supports BERT semantic results, component responsibilities, generated endpoints, requirement traceability, validation issues, and OpenAPI export. API generation follows the backend configuration (optional Gemini generation with deterministic fallback). Fallback warnings are displayed even when overall validation passes.
 

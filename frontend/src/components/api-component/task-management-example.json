@@ -1,0 +1,167 @@
+{
+  "project_id": "complex-project-task-management",
+  "functional_requirements": [
+    {
+      "requirement_id": "FR-001",
+      "statement": "The system shall allow authenticated project managers to create, update, and assign tasks only within projects they manage. Before saving a task, the system must validate that its title is unique within the project, its deadline does not exceed the project’s end date, and its assignee is an active project member. When a high-priority task is assigned, the system shall notify the assignee by email and an in-app notification within 30 seconds. If email delivery fails, the system shall retry up to three times without preventing the task from being saved. All task modifications must be recorded in an audit log containing the actor, timestamp, and previous and updated values.",
+      "priority": "High"
+    }
+  ],
+  "architecture": {
+    "architecture_id": "ARCH-001",
+    "selected_architecture": "Microservices Architecture",
+    "elements": [
+      {
+        "element_id": "COMP-TASK",
+        "name": "Task Service",
+        "type": "Service",
+        "main_responsibility": "Create, update, and assign tasks; validate project ownership, titles, deadlines, and active membership."
+      },
+      {
+        "element_id": "COMP-NOTIFICATION",
+        "name": "Notification Service",
+        "type": "Service",
+        "main_responsibility": "Deliver email and in-app task notifications within 30 seconds and retry failed email delivery up to three times."
+      },
+      {
+        "element_id": "COMP-AUDIT",
+        "name": "Audit Service",
+        "type": "Service",
+        "main_responsibility": "Record task modifications with actor, timestamp, previous values, and updated values."
+      }
+    ]
+  },
+  "database": {
+    "entities": [
+      {
+        "entity_id": "DB-USER",
+        "name": "User",
+        "attributes": [
+          "user_id",
+          "name",
+          "email",
+          "status"
+        ],
+        "primary_key": "user_id",
+        "foreign_keys": [],
+        "constraints": []
+      },
+      {
+        "entity_id": "DB-PROJECT",
+        "name": "Project",
+        "attributes": [
+          "project_id",
+          "manager_id",
+          "title",
+          "end_date"
+        ],
+        "primary_key": "project_id",
+        "foreign_keys": [
+          "manager_id -> User"
+        ],
+        "constraints": []
+      },
+      {
+        "entity_id": "DB-PROJECT-MEMBER",
+        "name": "Project Member",
+        "attributes": [
+          "project_member_id",
+          "project_id",
+          "user_id",
+          "status"
+        ],
+        "primary_key": "project_member_id",
+        "foreign_keys": [
+          "project_id -> Project",
+          "user_id -> User"
+        ],
+        "constraints": [
+          "Unique project_id and user_id"
+        ]
+      },
+      {
+        "entity_id": "DB-TASK",
+        "name": "Task",
+        "attributes": [
+          "task_id",
+          "project_id",
+          "title",
+          "deadline",
+          "assignee_id",
+          "priority",
+          "status",
+          "created_at",
+          "updated_at"
+        ],
+        "primary_key": "task_id",
+        "foreign_keys": [
+          "project_id -> Project",
+          "assignee_id -> User"
+        ],
+        "constraints": [
+          "Task title must be unique within its project",
+          "Task deadline must not exceed the project end date",
+          "Assignee must be an active project member"
+        ]
+      },
+      {
+        "entity_id": "DB-NOTIFICATION",
+        "name": "Notification",
+        "attributes": [
+          "notification_id",
+          "task_id",
+          "recipient_id",
+          "channel",
+          "status",
+          "retry_count",
+          "created_at",
+          "delivered_at"
+        ],
+        "primary_key": "notification_id",
+        "foreign_keys": [
+          "task_id -> Task",
+          "recipient_id -> User"
+        ],
+        "constraints": [
+          "Email retry_count must be between 0 and 3"
+        ]
+      },
+      {
+        "entity_id": "DB-AUDIT-LOG",
+        "name": "Audit Log",
+        "attributes": [
+          "audit_log_id",
+          "task_id",
+          "actor_id",
+          "timestamp",
+          "previous_values",
+          "updated_values"
+        ],
+        "primary_key": "audit_log_id",
+        "foreign_keys": [
+          "task_id -> Task",
+          "actor_id -> User"
+        ],
+        "constraints": []
+      }
+    ],
+    "relationships": [
+      "User manages Project",
+      "Project contains Project Members and Tasks",
+      "Task has Notifications and Audit Logs"
+    ],
+    "constraints": []
+  },
+  "non_functional_requirements": [
+    {
+      "requirement_id": "NFR-001",
+      "statement": "Only authenticated project managers shall create, update, and assign tasks within projects they manage.",
+      "category": "Security"
+    },
+    {
+      "requirement_id": "NFR-002",
+      "statement": "Under a load of 500 concurrent users, 95% of task creation requests shall complete within two seconds.",
+      "category": "Performance"
+    }
+  ]
+}
