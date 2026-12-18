@@ -31,7 +31,7 @@
         "element_id": "COMP-TRANSFER",
         "name": "Transfer Service",
         "type": "Service",
-        "main_responsibility": "Submit and manage transfers between bank accounts."
+        "main_responsibility": "Transfer funds between bank accounts and manage those transfers."
       }
     ]
   },

@@ -11,9 +11,9 @@ export function DataTable({ title, headers, rows, empty = 'None specified in the
   return <section className="data-section"><h3>{title}</h3>{rows.length ? <div className="table-scroll"><table><thead><tr>{headers.map((header) => <th key={header}>{header}</th>)}</tr></thead><tbody>{rows.map((row, index) => <tr key={index}>{row.map((cell, i) => <td key={i}>{cell}</td>)}</tr>)}</tbody></table></div> : <p className="table-empty">{empty}</p>}</section>
 }
 
-export function Validation({ result }) {
+export function Validation({ result, onEditInput, busy }) {
   if (!result) return <Empty title="Validation follows generation" text="Generate a design to see backend validation results and refinement issues." />
-  return <div className="validation-view"><div className="section-title"><h2>Design validation</h2><span className={`badge ${result.validation.valid ? 'good' : 'warn'}`}>{result.validation.valid ? 'Passed' : 'Needs attention'}</span></div><p className="muted">Checks returned by the backend for this generated design.</p>{result.validation.issues.length ? result.validation.issues.map((issue, i) => <article className={`issue ${issue.severity === 'ERROR' ? 'issue-error' : ''}`} key={i}><span className="badge warn">{issue.severity}</span><h3>{issue.code.replaceAll('_', ' ')}</h3><p>{issue.message}</p></article>) : <div className="notice good">No validation issues were reported.</div>}</div>
+  return <div className="validation-view"><div className="section-title"><h2>Design validation</h2><span className={`badge ${result.validation.valid ? 'good' : 'warn'}`}>{result.validation.valid ? 'Passed' : 'Needs attention'}</span></div><p className="muted">Checks returned by the backend for this generated design.</p>{result.validation.issues.length ? result.validation.issues.map((issue, i) => <article className={`issue ${issue.severity === 'ERROR' ? 'issue-error' : ''}`} key={i}><span className="badge warn">{issue.severity}</span><h3>{issue.code.replaceAll('_', ' ')}</h3><p>{issue.message}</p>{issue.code.startsWith('MISSING_REQUIREMENT_') && <button type="button" disabled={busy} onClick={onEditInput}>Edit requirement input →</button>}</article>) : <div className="notice good">No validation issues were reported.</div>}</div>
 }
 
 export function Empty({ title, text, children }) {

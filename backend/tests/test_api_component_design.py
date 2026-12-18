@@ -1424,3 +1424,32 @@ def test_llm_provider_failure_uses_baseline_fallback():
         result.validation.valid
         is True
     )
+
+def test_missing_semantic_warnings_clear_after_corrected_input(monkeypatch):
+    from types import SimpleNamespace
+    from modules.api_component_design import service as service_module
+    from modules.api_component_design.schemas import SemanticExtraction
+
+    current = {"actor": None, "action": " ", "resource": None}
+
+    def extract(requirement_id, statement):
+        return SemanticExtraction(requirement_id=requirement_id, **current)
+
+    monkeypatch.setattr(service_module, "BertSemanticExtractor", lambda: SimpleNamespace(extract=extract))
+    service = APIComponentDesignService(enable_llm=False)
+    request = APIComponentDesignRequest.model_validate(get_base_request())
+    request.functional_requirements[0].statement = "Something should happen."
+    result = asyncio.run(service.design(request))
+    warnings = [issue for issue in result.validation.issues if issue.code.startswith("MISSING_REQUIREMENT_")]
+    assert {issue.code for issue in warnings} == {
+        "MISSING_REQUIREMENT_ACTOR", "MISSING_REQUIREMENT_ACTION", "MISSING_REQUIREMENT_RESOURCE",
+    }
+    assert all(issue.severity == "WARNING" for issue in warnings)
+    assert all(issue.field == "functional_requirements.0.statement" for issue in warnings)
+    assert all("FR-003" in issue.message and "regenerate" in issue.message for issue in warnings)
+
+    current.update(actor="Patient", action="book", resource="Appointment")
+    request.functional_requirements[0].statement = "A patient shall book an appointment."
+    corrected = asyncio.run(service.design(request))
+    assert not any(issue.code.startswith("MISSING_REQUIREMENT_") for issue in corrected.validation.issues)
+    assert corrected.api_operations

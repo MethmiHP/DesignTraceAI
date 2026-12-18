@@ -37,7 +37,7 @@ export default function DesignContext({ design }) {
       </fieldset>}
       <fieldset disabled={busy}>
         <label htmlFor="design-request">Complete request JSON</label>
-        <p id="request-help" className="hint">Paste your project ID, functional requirements, architecture, database, non-functional requirements, and security configuration in one JSON object.</p>
+        <p id="request-help" className="hint">Paste your project ID, functional requirements, architecture, database, non-functional requirements, and security configuration in one JSON object. To resolve a missing actor, action, or resource warning, edit the affected requirement’s statement to say who shall do what to which resource, then click Generate API design.</p>
         <textarea id="design-request" className="json-editor" rows={28} required spellCheck={false} autoCapitalize="off" autoCorrect="off" aria-describedby="request-help" value={inputJson} onChange={(event) => updateInput(event.target.value)} placeholder='{"project_id": "banking-001", "functional_requirements": [], "architecture": {"elements": []}, "database": {"entities": []}}' />
         <button type="button" onClick={formatInput} disabled={!inputJson.trim()}>Format JSON</button>
         <p className="hint">Load the security-gap example to test the authentication choice flow. It requires authentication but leaves the mechanism unspecified.</p>

@@ -176,9 +176,7 @@ class APIComponentDesignService:
 
         # Process each functional requirement
 
-        for requirement in (
-            request.functional_requirements
-        ):
+        for requirement_index, requirement in enumerate(request.functional_requirements):
 
             # 2. Requirement understanding using BERT
 
@@ -202,6 +200,24 @@ class APIComponentDesignService:
             semantic_results.append(
                 semantic
             )
+
+            for field_name, guidance in (
+                ("actor", "who performs the action"),
+                ("action", "what must be done"),
+                ("resource", "what the action applies to"),
+            ):
+                value = getattr(semantic, field_name)
+                if not value or not value.strip():
+                    issues.append(ValidationIssue(
+                        code=f"MISSING_REQUIREMENT_{field_name.upper()}",
+                        message=(
+                            f"{requirement.requirement_id}: Could not identify the {field_name}. "
+                            f"In Design context, edit this requirement's statement to clarify "
+                            f"{guidance}, then regenerate the design."
+                        ),
+                        severity="WARNING",
+                        field=f"functional_requirements.{requirement_index}.statement",
+                    ))
 
             # 3. Architecture mapping
 
