@@ -1,0 +1,462 @@
+[
+  {
+    "text": "The emergency dispatch console must be reachable throughout every staffed shift, including shift handovers.",
+    "label": "Availability"
+  },
+  {
+    "text": "Total time that the public permit portal is inaccessible must remain below 45 minutes in a calendar quarter.",
+    "label": "Availability"
+  },
+  {
+    "text": "The payroll viewing service must remain open to employees on paydays even when other administrative functions are closed.",
+    "label": "Availability"
+  },
+  {
+    "text": "No planned shutdown of the examination portal may occur during the published examination session.",
+    "label": "Availability"
+  },
+  {
+    "text": "At least 999 of every 1,000 scheduled one-minute probes of the booking endpoint must succeed each month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The public transport timetable must be accessible before the first departure and until the last arrival each day.",
+    "label": "Availability"
+  },
+  {
+    "text": "Residents must be able to view flood advisories at any hour, including public holidays.",
+    "label": "Availability"
+  },
+  {
+    "text": "The monthly reporting portal may be offline only during the two published maintenance windows.",
+    "label": "Availability"
+  },
+  {
+    "text": "The digital prescription viewer must be accessible for at least 99.97% of staffed pharmacy hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The remote learning portal must accept connections throughout the scheduled evening classes.",
+    "label": "Availability"
+  },
+  {
+    "text": "The ticket validation endpoint must have no more than five minutes of unplanned unavailability per event.",
+    "label": "Availability"
+  },
+  {
+    "text": "The electronic court filing service must remain accessible until the statutory filing cutoff on each filing day.",
+    "label": "Availability"
+  },
+  {
+    "text": "Users must be able to retrieve account statements during overnight settlement.",
+    "label": "Availability"
+  },
+  {
+    "text": "The status website must be reachable even outside customer support opening hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The ordering interface must be open for the entire published lunch service period.",
+    "label": "Availability"
+  },
+  {
+    "text": "The total annual outage allowance for the public catalogue is eight hours, including maintenance.",
+    "label": "Availability"
+  },
+  {
+    "text": "No more than one scheduled service interruption is permitted per week for the library search portal.",
+    "label": "Availability"
+  },
+  {
+    "text": "The electronic voting information portal must remain reachable throughout the announced public consultation window.",
+    "label": "Availability"
+  },
+  {
+    "text": "At least 99.8% of scheduled access checks for the patient results viewer must return a successful response in each week.",
+    "label": "Availability"
+  },
+  {
+    "text": "The incident reporting portal must be open to field staff during every overnight patrol.",
+    "label": "Availability"
+  },
+  {
+    "text": "The parking payment interface must remain accessible during the full period that parking charges apply.",
+    "label": "Availability"
+  },
+  {
+    "text": "The account portal must not be taken offline during the monthly statement release period.",
+    "label": "Availability"
+  },
+  {
+    "text": "The classroom attendance application must have a maximum of ten minutes of inaccessible time per teaching day.",
+    "label": "Availability"
+  },
+  {
+    "text": "After a barcode is submitted, the stock lookup endpoint must return its response within 250 milliseconds for 95% of requests.",
+    "label": "Performance"
+  },
+  {
+    "text": "The image thumbnail generator must complete a 500-image batch in under 40 seconds on the reference workstation.",
+    "label": "Performance"
+  },
+  {
+    "text": "Under a fixed workload of 40 active sessions, the payroll query must finish within 700 milliseconds at the 95th percentile.",
+    "label": "Performance"
+  },
+  {
+    "text": "The audio player must begin decoding within 120 milliseconds of receiving a valid playback command.",
+    "label": "Performance"
+  },
+  {
+    "text": "The invoice renderer must produce a ten-page PDF in at most two seconds on the reference server.",
+    "label": "Performance"
+  },
+  {
+    "text": "The telemetry parser must decode 800 messages per second on a single specified worker.",
+    "label": "Performance"
+  },
+  {
+    "text": "The map server must return a requested tile within 350 milliseconds after receiving the HTTP request.",
+    "label": "Performance"
+  },
+  {
+    "text": "The reconciliation engine must complete comparison of 80,000 entries in under three minutes.",
+    "label": "Performance"
+  },
+  {
+    "text": "The fraud scoring endpoint must produce a score within 60 milliseconds of receiving the complete transaction payload.",
+    "label": "Performance"
+  },
+  {
+    "text": "The search index must return the first page of results within 400 milliseconds for a corpus of 50,000 documents.",
+    "label": "Performance"
+  },
+  {
+    "text": "The video transcoder must encode a ten-minute reference clip in under four minutes on the designated machine.",
+    "label": "Performance"
+  },
+  {
+    "text": "The sensor gateway must forward each accepted measurement within 150 milliseconds under the nominal message rate.",
+    "label": "Performance"
+  },
+  {
+    "text": "The route calculator must produce a route for a 20-stop reference itinerary within three seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The document signing service must generate a signature within 300 milliseconds after authorization is complete.",
+    "label": "Performance"
+  },
+  {
+    "text": "The application must display the requested invoice within 900 milliseconds after the server receives its identifier.",
+    "label": "Performance"
+  },
+  {
+    "text": "The nightly export must serialize one million ledger entries in less than 12 minutes using the specified server.",
+    "label": "Performance"
+  },
+  {
+    "text": "The speech recognizer must return the final transcript within 800 milliseconds after the input recording ends.",
+    "label": "Performance"
+  },
+  {
+    "text": "The appointment conflict checker must complete validation of a submitted request within 100 milliseconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The compression component must compress the reference 200 MB file within 15 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The report engine must sustain 30 completed standard reports per minute on the benchmark host.",
+    "label": "Performance"
+  },
+  {
+    "text": "The cache lookup must complete within five milliseconds for 99% of hits.",
+    "label": "Performance"
+  },
+  {
+    "text": "The weather dashboard must render a returned data set of 200 observations within 180 milliseconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The payment processor must return a final status within 1.5 seconds after receipt of the gateway response.",
+    "label": "Performance"
+  },
+  {
+    "text": "The inventory import must parse 2,000 rows per second from the reference CSV file.",
+    "label": "Performance"
+  },
+  {
+    "text": "The server must establish a new application session within 450 milliseconds after credentials have been validated.",
+    "label": "Performance"
+  },
+  {
+    "text": "The simulation must calculate one reference time step in less than 20 milliseconds on the designated CPU.",
+    "label": "Performance"
+  },
+  {
+    "text": "The claims application must be installable on either of two supported Linux distributions using the same application package.",
+    "label": "Portability"
+  },
+  {
+    "text": "The desktop editor must preserve its document editing functions when moved from macOS to Windows.",
+    "label": "Portability"
+  },
+  {
+    "text": "A customer must be able to relocate the reporting service from its private data center to a supported hosted environment without changing business rules.",
+    "label": "Portability"
+  },
+  {
+    "text": "The same application binary must execute on compatible Windows workstations from different hardware vendors.",
+    "label": "Portability"
+  },
+  {
+    "text": "The kiosk client must support both ARM-based and x86-based terminals using platform-specific builds from one codebase.",
+    "label": "Portability"
+  },
+  {
+    "text": "The warehouse web client must render and submit forms correctly in each of the three supported browser engines.",
+    "label": "Portability"
+  },
+  {
+    "text": "The analytics workload must be transferable between two supported container orchestration platforms without rewriting the processing logic.",
+    "label": "Portability"
+  },
+  {
+    "text": "The accounting package must permit replacement of its underlying relational database engine with another supported engine without changing accounting calculations.",
+    "label": "Portability"
+  },
+  {
+    "text": "The mobile field application must provide the same offline entry capability on Android and iOS devices.",
+    "label": "Portability"
+  },
+  {
+    "text": "The document archive must be exportable and importable into another supported deployment using a documented platform-neutral format.",
+    "label": "Portability"
+  },
+  {
+    "text": "The installer must offer equivalent installation procedures for supported Debian-based and Red Hat-based hosts.",
+    "label": "Portability"
+  },
+  {
+    "text": "The service must run on both a physical host and a virtualized host without modification of application logic.",
+    "label": "Portability"
+  },
+  {
+    "text": "The monitoring agent must be buildable for both 32-bit and 64-bit supported target architectures.",
+    "label": "Portability"
+  },
+  {
+    "text": "The reporting client must retain its core functions when users move between supported desktop browser families.",
+    "label": "Portability"
+  },
+  {
+    "text": "The scheduling engine must operate on either supported Java runtime implementation without source changes.",
+    "label": "Portability"
+  },
+  {
+    "text": "The payment terminal application must allow migration between approved terminal manufacturers without replacing its transaction logic.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application must be redeployable on a second supported cloud vendor using infrastructure-specific configuration only.",
+    "label": "Portability"
+  },
+  {
+    "text": "The messaging adapter must operate with either supported broker product through interchangeable platform adapters.",
+    "label": "Portability"
+  },
+  {
+    "text": "The form designer must work on supported laptop and tablet operating systems without a separate form definition.",
+    "label": "Portability"
+  },
+  {
+    "text": "The archive reader must open the same saved archive on Windows, Linux and macOS.",
+    "label": "Portability"
+  },
+  {
+    "text": "The service must support both supported web-server products without changing request-handling code.",
+    "label": "Portability"
+  },
+  {
+    "text": "A deployment must be movable between supported database hosting providers while preserving its application interfaces.",
+    "label": "Portability"
+  },
+  {
+    "text": "The simulation package must execute on supported GPU vendors using the same simulation model.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application must support migration from a supported legacy runtime to its supported successor without rewriting domain logic.",
+    "label": "Portability"
+  },
+  {
+    "text": "The dispatch application must receive its shift roster from the existing workforce management endpoint at midnight.",
+    "label": "Operational"
+  },
+  {
+    "text": "The production instance must run under the municipality's designated service manager.",
+    "label": "Operational"
+  },
+  {
+    "text": "The laboratory terminal must obtain its calibration files from the installed laboratory controller.",
+    "label": "Operational"
+  },
+  {
+    "text": "The accounts import must use the bank's prescribed fixed-width settlement file format.",
+    "label": "Operational"
+  },
+  {
+    "text": "The factory dashboard must operate on the designated shop-floor workstation with its installed display controller.",
+    "label": "Operational"
+  },
+  {
+    "text": "The claims application must deliver completed claim batches to the insurer's existing managed file exchange.",
+    "label": "Operational"
+  },
+  {
+    "text": "The hotel check-in system must route room-key encoding commands to the installed encoder using its documented interface.",
+    "label": "Operational"
+  },
+  {
+    "text": "The production service must obtain its clock synchronization from the designated internal time server.",
+    "label": "Operational"
+  },
+  {
+    "text": "The archive job must execute under the site's existing batch scheduler after the daily ledger closes.",
+    "label": "Operational"
+  },
+  {
+    "text": "The railway station display must receive platform assignments from the established control-center feed.",
+    "label": "Operational"
+  },
+  {
+    "text": "The application must be deployed within the existing municipal application server environment.",
+    "label": "Operational"
+  },
+  {
+    "text": "The warehouse scanner must communicate with the installed inventory controller using its configured serial protocol.",
+    "label": "Operational"
+  },
+  {
+    "text": "The payroll export must be transmitted to the designated accounting endpoint at the close of each pay cycle.",
+    "label": "Operational"
+  },
+  {
+    "text": "The production deployment must use the organization's existing DNS naming convention for service discovery.",
+    "label": "Operational"
+  },
+  {
+    "text": "The cafeteria terminal must start the checkout application when its assigned workstation starts.",
+    "label": "Operational"
+  },
+  {
+    "text": "The reporting service must deliver nightly extracts to the existing records repository using its prescribed directory structure.",
+    "label": "Operational"
+  },
+  {
+    "text": "The meter-reading collector must run in the specified field enclosure and use the installed communication gateway.",
+    "label": "Operational"
+  },
+  {
+    "text": "A maintainer must be able to identify the failing invoice calculation rule from its diagnostic record without attaching a debugger.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "A new discount policy must be implementable by changing only the pricing extension package.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The test harness must reproduce a reported settlement defect using a saved input case without accessing production accounts.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The maintenance manual must enable a replacement engineer to build the application from a clean source checkout.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Changing the tax rounding convention must not require edits to payment gateway code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The diagnostic trace must identify the component that generated each failed internal validation result.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "A new report format must be addable without altering the underlying query implementation.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The source repository must link each released executable to the exact revision needed to reproduce its build.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The rules engine must permit independent unit testing of every supported eligibility rule.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "A maintainer must be able to correct a date parsing defect in one shared parser rather than in multiple callers.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Replacing the notification formatter must not require modifications to the delivery transport implementation.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application must expose a documented extension interface for new sensor decoding algorithms.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The configuration schema must document default values and dependencies so support engineers can safely change settings.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The database change scripts must include reversible migration steps and explanatory change descriptions for maintainers.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The build pipeline must identify the source module responsible for a failed regression test.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Changing a screen's translation resources must not require recompiling its business logic.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The ticketing architecture must accommodate a fourfold increase in simultaneous reservations by adding worker instances.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The audit store must support expanding from 5 TB to 50 TB by adding storage partitions without replacing its query interface.",
+    "label": "Scalability"
+  },
+  {
+    "text": "As the number of enrolled schools increases, the attendance service must allow additional tenant capacity to be provisioned independently.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The document processing queue must support adding consumers to absorb a projected tripling of daily submissions.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The delivery tracking platform must support increasing the device fleet from 20,000 to 100,000 through additional gateway instances.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The search cluster must support expanding its index capacity as the archive adds new collections each year.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The reservation service must support adding capacity for new venues without requiring separate application deployments for each venue.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The media distribution system must permit regional delivery capacity to be expanded independently as audience demand increases.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The billing pipeline must support a projected eightfold growth in daily invoices by distributing work across additional processors.",
+    "label": "Scalability"
+  }
+]
