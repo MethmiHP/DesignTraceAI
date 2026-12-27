@@ -1,0 +1,354 @@
+[
+  {
+    "text": "User shall access the system reliably with an uptime of at least 99% over a 30-day period.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall be available at all times, allowing user access via a web browser, except during server downtime.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall function as a high availability computer for real-time tasks including correlation, hardware management, and remote updates.",
+    "label": "Availability"
+  },
+  {
+    "text": "The ATM shall provide customers with 24-hour service for consistent availability.",
+    "label": "Availability"
+  },
+  {
+    "text": "The Khan Academy platform shall be reliable and available for use during school hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The hardware part of the system shall be able to perform indefinitely without complete loss of service, except in the event of total failure of primary and backup power. ",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "System shall maintain efficiency even in the event of system failure, with recovery expected within an hour or less.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall log every state and state change of action, tablet and display to provision recovery from system failure.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "In case of extensive database damage, a backup method will restore a previous copy of the database and switch to backup servers to keep the site operational.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall be capable of flagging and marking corrupted data segments and proceeding without interruption or effect on other data. ",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "User shall benefit from MySQL's support for replication to ensure data redundancy and fault tolerance.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "Backup data shall/will be stored in a geographically separate location to ensure recovery in case of a catastrophic event.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The BE shall trap, flag and repair infs, NaNs, underflows, overflows and other computation errors.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "System shall require users to comply with applicable laws and regulations governing data privacy, security, and intellectual property rights, including legal notices related to licensing, copyrights, trademarks, and usage restrictions in production environments.",
+    "label": "Legal"
+  },
+  {
+    "text": "System shall comply with data protection and privacy laws, such as GDPR or HIPAA, as applicable.",
+    "label": "Legal"
+  },
+  {
+    "text": "System shall comply with healthcare regulations as defined by the Government of India.",
+    "label": "Legal"
+  },
+  {
+    "text": "User shall use MySQL subject to the terms of the GNU General Public License (GPL), with options for commercial licenses for additional features, support, and legal assurances.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall adhere to relevant banking and financial industry regulations, including Know Your Customer (KYC) and Anti-Money Laundering (AML) requirements.",
+    "label": "Legal"
+  },
+  {
+    "text": "For copyright safety, all files shall include at least the copyright line.",
+    "label": "Legal"
+  },
+  {
+    "text": "User shall experience a consistent look and feel across all web pages of the e-store.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "System interfaces must allow customization, including menu contents, screen layout, function keys, colors, and fonts.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "System shall utilize consistent symbols and colors for notifications.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The icons shall be according to the Android Icon Guidelines.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system shall render its layout adaptively to different screen sizes, including automatic font size and image adjustments.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "All graphics will be in 16 bit colour.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system shall provide a high-quality display with accurate color reproduction and high resolution.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "All layout shall be according to the TU/e corporate identity, unless in conflict with the guidelines of requirements UCOR003-UCOR006.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "Documentation for all system modules shall be provided for maintainability.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The software design shall prioritize modularity to facilitate efficient maintainability.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Operating system software shall either have source code available or come with sufficient diagnostics and customer support.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "All system error and debug messages shall be categorized in a logical fashion such that message traffic can be filtered as to content, detail, and message rate.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "All software processes shall be killable, restartable, debuggable and testable with minimal impact on normal system operations. ",
+    "label": "Maintainability"
+  },
+  {
+    "text": "All software modules shall be designed for easy debugging by allowing simulation of inputs and outputs.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall be extensible, allowing skilled Java Android programmers to add new sub-applications with launchers to the main interface.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "System shall facilitate integration with institutional repositories and data catalogues.",
+    "label": "Operational"
+  },
+  {
+    "text": "System shall integrate with existing University systems such as LDAP for cost-effective administration.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall support multicast protocols for sending multicast messages, requiring compatible routers, network cards, and operating systems.",
+    "label": "Operational"
+  },
+  {
+    "text": "System shall ensure seamless integration with external tools and services, such as Twitter and Google Calendar.",
+    "label": "Operational"
+  },
+  {
+    "text": "System shall integrate with Primo for unified search functionality across books, articles, and datasets.",
+    "label": "Operational"
+  },
+  {
+    "text": "Science analysis software shall be integrated into the NASA approved data repository. \n",
+    "label": "Operational"
+  },
+  {
+    "text": "Adobe Illustrator shall not be installed on a volume with a case-sensitive file system.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall have a minimum of 1 GB of RAM available.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall be able to email customer and vendor in less than 1 second.",
+    "label": "Performance"
+  },
+  {
+    "text": "System shall process up to 50 tasks per second to maintain operational efficiency.",
+    "label": "Performance"
+  },
+  {
+    "text": "The student registration process shall complete in 10 seconds or less, company registration and job posting shall each take no more than 15 seconds, and student applications for jobs shall be processed within 20 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "Acknowledgement of roll received must be returned within 8 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall be able to ensure a response time of 1 minute or less for Commanding Officer (CO) actions in both single and multiplayer modes.",
+    "label": "Performance"
+  },
+  {
+    "text": "System shall be able to ensure that common operations on an equivalent document are completed within 0.2 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "PIN verification time must not exceed 0.3 seconds under normal workload and 0.5 seconds under peak workload.",
+    "label": "Performance"
+  },
+  {
+    "text": "User shall be able to render the scene at a minimum of 30 frames per second.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall be able to retrieve and display a recently accessed (within the last 2 months) case within 5-8 seconds, regardless of storage capacity or the number of cases in the system.",
+    "label": "Performance"
+  },
+  {
+    "text": "User shall expect Weeble to load within 20 seconds for 90% of the time.",
+    "label": "Performance"
+  },
+  {
+    "text": "System shall be extremely portable via USB drive.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall be compatible with Intel-based Mac computers and Windows 10/11 ARM-based PCs.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application should be installable on Microsoft or Unix platforms and compatible with browsers such as IE, Firefox, Chrome, Opera, or Safari.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall be compatible with a variety of phone models (e.g., specify Android and/or iOS).",
+    "label": "Portability"
+  },
+  {
+    "text": "Crafty kids corner will provide cross-platform support to ensure a consistent user experience across different operating systems.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall be HTML and scripting language-based, allowing end users to use the system on any web browser and any hardware platform available now or in the future.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall ensure scalability to accommodate an increasing number of users, accounts, and transactions.",
+    "label": "Scalability"
+  },
+  {
+    "text": "System shall handle concurrent usage by multiple professors during peak times (9:00 AM to 2:00 PM).",
+    "label": "Scalability"
+  },
+  {
+    "text": "System shall offer scalability to accommodate varying project sizes and complexities.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The SQL database must have scalable capacity.",
+    "label": "Scalability"
+  },
+  {
+    "text": "User shall experience support for both horizontal and vertical scaling in MySQL to accommodate growing data volumes and user loads.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall be able to support concurrent multiplayer Mahjong games for up to 10 tables with a maximum of 40 players.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall be scalable to accommodate police stations of all sizes and caseloads.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The Teams app shall be designed to scale based on the size of the organization.",
+    "label": "Scalability"
+  },
+  {
+    "text": "I/O, communications, and processing hardware shall be easily expandable, reconfigurable, augmentable and replaceable to meet increasing data traffic and processing demands imposed by EVLA science, Correlator changes, and availability of new hardware.\n",
+    "label": "Scalability"
+  },
+  {
+    "text": "System shall guarantee security by not sharing or selling any personal information to third-party companies.",
+    "label": "Security"
+  },
+  {
+    "text": "Users shall be limited to three attempts to enter their password.",
+    "label": "Security"
+  },
+  {
+    "text": "Login communication must be 100% encrypted to prevent usernames and passwords from being intercepted during data exchange between the application and server.",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall be secure and protect scanned documents from unauthorized access using encryption and access controls.",
+    "label": "Security"
+  },
+  {
+    "text": "Wireless communication throughout the system will be encrypted using SSLv3  at the application layer and WPA2-PSK at the data link layer.",
+    "label": "Security"
+  },
+  {
+    "text": "The FAU class ensures security-relevant events are logged and identifies what information should be included in those logs.",
+    "label": "Security"
+  },
+  {
+    "text": "API keys utilized by the application shall remain confidential and not be exposed as open source.",
+    "label": "Security"
+  },
+  {
+    "text": "Security audits shall be conducted quarterly to identify potential vulnerabilities.",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall prioritize traveler privacy regarding location tracking within the mobility domain.",
+    "label": "Security"
+  },
+  {
+    "text": "System shall restrict access to modules based on user roles, preventing students from updating marks.",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall present information on the screen in a user-friendly way using short sentences, clear sections, and bullet points for easy reading and understanding.",
+    "label": "Usability"
+  },
+  {
+    "text": "The system shall provide self-descriptive navigation, allowing users to understand their location, history, and future options within the application.",
+    "label": "Usability"
+  },
+  {
+    "text": "Usability of the system shall be achieved through online help pages and an introductory training session for all instructors upon installation.",
+    "label": "Usability"
+  },
+  {
+    "text": "Accessibility features, such as keyboard navigation and screen reader compatibility, shall be implemented to cater to users with disabilities.",
+    "label": "Usability"
+  },
+  {
+    "text": "The design of Webble shall ensure that at least 90% of users can navigate and understand the application after training.",
+    "label": "Usability"
+  },
+  {
+    "text": "The search feature shall be prominent and easy for the user to find, enabling efficient navigation.",
+    "label": "Usability"
+  },
+  {
+    "text": "The software interface shall be designed to provide a more intuitive and natural drawing experience for users with a touch-screen enabled tablet/monitor.",
+    "label": "Usability"
+  },
+  {
+    "text": "System shall ensure that the V Mart website is user-friendly for non-technical users, regardless of its size.",
+    "label": "Usability"
+  },
+  {
+    "text": "Map results should be clear and user-friendly, allowing selection of any pin with a single click.",
+    "label": "Usability"
+  },
+  {
+    "text": "The Khan Academy platform shall be easy to use for students and teachers with varying levels of technical experience.",
+    "label": "Usability"
+  },
+  {
+    "text": "The system shall have descriptive and easily understandable error messages.",
+    "label": "Usability"
+  }
+]
