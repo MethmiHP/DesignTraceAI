@@ -1,0 +1,482 @@
+[
+  {
+    "text": "At the end of each trading day, settlement files must be delivered to the bank over SFTP.",
+    "label": "Operational"
+  },
+  {
+    "text": "Factory terminals must operate on the isolated production network without public internet access.",
+    "label": "Operational"
+  },
+  {
+    "text": "The laboratory application must receive instrument readings using the HL7 messaging interface.",
+    "label": "Operational"
+  },
+  {
+    "text": "Production releases require authorization from the designated release management team.",
+    "label": "Operational"
+  },
+  {
+    "text": "The kiosk software is required to start automatically when the terminal is powered on.",
+    "label": "Operational"
+  },
+  {
+    "text": "Each branch must route print jobs through its assigned network print server.",
+    "label": "Operational"
+  },
+  {
+    "text": "The nightly stock reconciliation job must run after the warehouse closes.",
+    "label": "Operational"
+  },
+  {
+    "text": "Incoming supplier invoices must conform to the EDI format accepted by the purchasing gateway.",
+    "label": "Operational"
+  },
+  {
+    "text": "The dispatch workstation must operate under the temperature and humidity conditions specified for the control room.",
+    "label": "Operational"
+  },
+  {
+    "text": "The payroll service will obtain currency conversion rates from the treasury feed at the start of each pay cycle.",
+    "label": "Operational"
+  },
+  {
+    "text": "Production database administration must be performed through the existing operations console.",
+    "label": "Operational"
+  },
+  {
+    "text": "The telemetry collector must accept sensor measurements over MQTT.",
+    "label": "Operational"
+  },
+  {
+    "text": "Installation packages must be distributed through the corporate software distribution channel.",
+    "label": "Operational"
+  },
+  {
+    "text": "A designated operations account must execute the overnight archival jobs.",
+    "label": "Operational"
+  },
+  {
+    "text": "The application must obtain its network settings from the site DHCP infrastructure.",
+    "label": "Operational"
+  },
+  {
+    "text": "The railway scheduling service must exchange timetable updates with the central dispatch facility.",
+    "label": "Operational"
+  },
+  {
+    "text": "The museum ticketing terminals must use the existing receipt printer connection protocol.",
+    "label": "Operational"
+  },
+  {
+    "text": "All production instances must use the time zone configured by the site administrator.",
+    "label": "Operational"
+  },
+  {
+    "text": "The claims processing application must receive incoming batches from the insurer's managed transfer gateway.",
+    "label": "Operational"
+  },
+  {
+    "text": "Before opening the shop, the supervisor must initiate the daily register initialization procedure.",
+    "label": "Operational"
+  },
+  {
+    "text": "The service must expose health information in the format consumed by the existing operations console.",
+    "label": "Operational"
+  },
+  {
+    "text": "The irrigation controller must obtain measurements from the field station over the designated serial interface.",
+    "label": "Operational"
+  },
+  {
+    "text": "The finance application must accept the account hierarchy supplied by the central ledger each accounting period.",
+    "label": "Operational"
+  },
+  {
+    "text": "The call center deployment must use the organization's existing telephony switch.",
+    "label": "Operational"
+  },
+  {
+    "text": "The production installer must register the application as a managed operating system service.",
+    "label": "Operational"
+  },
+  {
+    "text": "The shipping terminal must exchange label data with the installed barcode equipment using its documented protocol.",
+    "label": "Operational"
+  },
+  {
+    "text": "The software must be distributed to field offices through the managed release repository.",
+    "label": "Operational"
+  },
+  {
+    "text": "The hospital admissions application must use the facility's designated patient identifier feed.",
+    "label": "Operational"
+  },
+  {
+    "text": "The manufacturing workstation must be operated with the approved industrial touchscreen equipment.",
+    "label": "Operational"
+  },
+  {
+    "text": "The nightly import must be initiated by the data center's existing batch control process.",
+    "label": "Operational"
+  },
+  {
+    "text": "A developer should be able to introduce a new tax calculation without modifying the invoice rendering module.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Changes to the tariff table must require no recompilation of the billing engine.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Each production defect report must include enough diagnostic context for a maintainer to locate the failing subsystem.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The test suite must permit isolated execution of the pricing rules without connecting to live services.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Adding a new document type should require changes only to its parser and registration entry.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The maintenance handbook must identify the owner and dependencies of each subsystem.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "A replacement engineer must be able to build the application using documented instructions and a clean checkout.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Changes to the validation policy must be confined to the validation package.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The configuration reference must identify deprecated settings and their replacements.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "A new calculation formula must be deployable independently of the user interface code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The repository must include reproducible fixtures for investigating previously reported defects.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Shared date conversion routines must have a single maintained implementation.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The engineering team must be able to trace a released binary to its corresponding source revision.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Introducing a new file decoder must not require rewriting the existing decoders.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The diagnostic output must identify the rule responsible for rejecting an internal transaction.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The database migration history must document the purpose of every schema revision.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application must permit replacement of its scheduling algorithm without restructuring the remaining business logic.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Maintainers must be able to reproduce a reported calculation defect using a sanitized input fixture.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Changes to document wording must be possible through resource files rather than changes to compiled classes.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Each extension point must document the expected inputs, outputs and error behavior.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The source tree must separate generated code from manually maintained code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "A change to one pricing strategy must not require modification of other pricing strategies.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The project must maintain a dependency inventory that identifies packages requiring upgrade.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The maintenance team must be able to enable detailed diagnostics for one subsystem without rebuilding the application.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "New field validation rules must be addable through the documented rule extension interface.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application must provide regression tests for every supported calculation policy.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Obsolete modules must be removable without editing unrelated business components.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The build documentation must describe how to reproduce each supported release.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The report formatting logic must be independently testable from the data retrieval logic.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system must allow changes to reference lookup rules through a separately maintained configuration module.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The museum exhibit screens should resemble a printed historical atlas, using muted parchment tones.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "Invoice previews must reproduce the visual proportions of the approved stationery.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The game should use a distinct metallic sound when a shield is activated.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "All dashboard graph titles must be set in the same typeface and weight.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The weather display must depict rainfall using the approved animated droplet motif.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The charity's emblem must appear in monochrome on the donation confirmation screen.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The map legend must use the same line styles as the routes drawn on the map.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The welcome screen should convey a restrained, formal visual identity appropriate to a court service.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "Product photographs must appear against a uniform neutral background.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The scoreboard must display team names in equally sized panels.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The music player should adopt the visual styling of a vintage radio dial.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The digital exhibition must use the curator's approved palette of earth tones.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The printed certificate preview must include the decorative border specified in the design brief.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application's empty-state illustrations must follow the same drawing style as its onboarding artwork.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The status panel must present numerical readings in a fixed-width typeface.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The virtual aquarium should include ambient underwater sounds matching the scene.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The magazine reader must preserve the editorial heading hierarchy and column proportions.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The checkout screen must use the same corner radius for its input fields and buttons.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The dashboard's background must remain neutral so that the branding accents dominate the composition.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The event poster preview must position the sponsor emblems in a single aligned strip.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The simulation must render the aircraft instruments with the appearance of the original cockpit dials.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application's dark theme must use the approved charcoal and muted blue palette.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The catalogue tiles must maintain a consistent image-to-text proportion.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The presentation mode must display slide transitions with a uniform fade effect.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The restaurant menu must use the establishment's approved photographic and typographic style.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The timeline must depict milestones with circular markers and connecting solid lines.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The educational game should use a brief celebratory chime and confetti animation for a completed level.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The receipt screen must reproduce the merchant's approved wordmark without stretching it.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The profile page must use the same illustration style as the rest of the membership portal.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The interface must align section headings and divider lines to the specified grid.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "As additional laboratories join the network, their sample records must be accommodated by expanding storage rather than replacing the application.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The ticket reservation infrastructure must permit extra processing nodes to be introduced before major festivals.",
+    "label": "Scalability"
+  },
+  {
+    "text": "A tenfold increase in telemetry devices must be supported by distributing ingestion across additional collectors.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The archive must accommodate successive decades of records through incremental storage expansion.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The number of independently hosted customer organizations must be expandable without creating separate application builds.",
+    "label": "Scalability"
+  },
+  {
+    "text": "When parcel volumes rise, additional sorting workloads must be distributable across new processing instances.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The analytics cluster must permit new compute partitions to be added as the historical dataset grows.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The call routing service must accommodate expansion from one contact center to twelve.",
+    "label": "Scalability"
+  },
+  {
+    "text": "Additional geographic regions must be served by adding regional capacity to the existing deployment architecture.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The image conversion pipeline must permit independent expansion of its worker pool during seasonal demand.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The university service must accommodate the projected doubling of annual enrollment over five years.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The notification infrastructure must support increasing the number of outbound delivery workers without changing message producers.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The records platform must permit additional storage partitions to be provisioned as individual partitions reach capacity.",
+    "label": "Scalability"
+  },
+  {
+    "text": "Growth in the number of connected vending machines must be supported by expanding the device gateway fleet.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The auction infrastructure must accommodate a growing number of simultaneous auctions through separate processing partitions.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The search infrastructure must permit new index shards to be introduced as the document collection expands.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The streaming platform must be capable of serving additional audience groups by provisioning further distribution capacity.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The accounting application must accommodate expansion from regional to nationwide transaction volumes without redesigning its core services.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The messaging infrastructure must allow additional broker partitions to absorb increases in event production.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The reservation database must support partitioning by venue as the number of managed venues increases.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The weather ingestion service must accommodate the planned expansion from hundreds to thousands of observation stations.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The rendering cluster must permit processing capacity to be increased independently of the submission interface.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The inventory architecture must support adding distribution centers without imposing a fixed limit on the total catalogue size.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The examination platform must be capable of provisioning additional session capacity for future nationwide adoption.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The fleet tracking service must accommodate growth in active vehicles by distributing device sessions among additional gateways.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The backup infrastructure must permit independent expansion of storage and transfer workers as protected data volumes grow.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The digital library must support expansion of its collection through additional catalogue partitions.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The financial clearing service must allow extra processing capacity to be provisioned as participating institutions increase.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The collaboration platform must support progressively larger numbers of active workspaces by distributing them across additional hosts.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The research computing service must allow additional execution queues and compute nodes to be introduced as project demand expands.",
+    "label": "Scalability"
+  }
+]
