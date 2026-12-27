@@ -1,0 +1,1166 @@
+{
+  "model": "roberta_optimized_v5_a",
+  "validation_dataset": "nfr_category_validation.json",
+  "total_records": 79,
+  "correct_predictions": 57,
+  "incorrect_predictions": 22,
+  "accuracy": 0.7215189873417721,
+  "macro_precision": 0.6865800865800866,
+  "macro_recall": 0.6776859504132232,
+  "macro_f1": 0.6416375217177357,
+  "weighted_precision": 0.779385171790235,
+  "weighted_recall": 0.7215189873417721,
+  "weighted_f1": 0.7166119104689469,
+  "labels": [
+    "Availability",
+    "Fault Tolerance",
+    "Legal",
+    "Look and Feel",
+    "Maintainability",
+    "Operational",
+    "Performance",
+    "Portability",
+    "Scalability",
+    "Security",
+    "Usability"
+  ],
+  "confusion_matrix": [
+    [
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      1,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      1,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      19,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      13
+    ]
+  ],
+  "classification_report": {
+    "Availability": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 4.0
+    },
+    "Fault Tolerance": {
+      "precision": 0.5,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.5714285714285714,
+      "support": 3.0
+    },
+    "Legal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "Look and Feel": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 8.0
+    },
+    "Maintainability": {
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.4,
+      "support": 3.0
+    },
+    "Operational": {
+      "precision": 0.8333333333333334,
+      "recall": 0.45454545454545453,
+      "f1-score": 0.5882352941176471,
+      "support": 11.0
+    },
+    "Performance": {
+      "precision": 0.8333333333333334,
+      "recall": 0.5,
+      "f1-score": 0.625,
+      "support": 10.0
+    },
+    "Portability": {
+      "precision": 0.2857142857142857,
+      "recall": 1.0,
+      "f1-score": 0.4444444444444444,
+      "support": 2.0
+    },
+    "Scalability": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 4.0
+    },
+    "Security": {
+      "precision": 0.95,
+      "recall": 1.0,
+      "f1-score": 0.9743589743589743,
+      "support": 19.0
+    },
+    "Usability": {
+      "precision": 0.65,
+      "recall": 1.0,
+      "f1-score": 0.7878787878787878,
+      "support": 13.0
+    },
+    "accuracy": 0.7215189873417721,
+    "macro avg": {
+      "precision": 0.6865800865800866,
+      "recall": 0.6776859504132232,
+      "f1-score": 0.6416375217177357,
+      "support": 79.0
+    },
+    "weighted avg": {
+      "precision": 0.779385171790235,
+      "recall": 0.7215189873417721,
+      "f1-score": 0.7166119104689469,
+      "support": 79.0
+    }
+  },
+  "misclassified_records": [
+    {
+      "record_id": 2,
+      "text": "The message board shall contain the 5 most recently posted messages on the league page. The messages will contain up to the first 150 characters of the message.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Usability",
+      "confidence": 0.571581244468689,
+      "true_label_probability": 0.1514207124710083,
+      "correct": false
+    },
+    {
+      "record_id": 7,
+      "text": "The product shall respond fast to keep up-to-date data in the display.",
+      "true_label": "Performance",
+      "predicted_label": "Usability",
+      "confidence": 0.5625356435775757,
+      "true_label_probability": 0.12171328067779541,
+      "correct": false
+    },
+    {
+      "record_id": 12,
+      "text": "The same hardware supporting the current website will be used to support the new system.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.83245450258255,
+      "true_label_probability": 0.07337275892496109,
+      "correct": false
+    },
+    {
+      "record_id": 15,
+      "text": "The WCS system shall have the ability to include data for regions outside the United States and be accessed by users outside of the United States if approved by CCR management.",
+      "true_label": "Scalability",
+      "predicted_label": "Security",
+      "confidence": 0.8007847666740417,
+      "true_label_probability": 0.00998812448233366,
+      "correct": false
+    },
+    {
+      "record_id": 17,
+      "text": "The product shall be expected to operate within the maximum maintenance budget for a minimum of 2 years.",
+      "true_label": "Maintainability",
+      "predicted_label": "Availability",
+      "confidence": 0.670595109462738,
+      "true_label_probability": 0.013068287633359432,
+      "correct": false
+    },
+    {
+      "record_id": 19,
+      "text": "The system shall accommodate high number of items and users without any fault.",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Scalability",
+      "confidence": 0.8982242345809937,
+      "true_label_probability": 0.02315317466855049,
+      "correct": false
+    },
+    {
+      "record_id": 24,
+      "text": "The product shall comply with City of Chicago Application Development Guide Framework.Application Development Framework will provide structured Graphical User Interface.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Maintainability",
+      "confidence": 0.4678339958190918,
+      "true_label_probability": 0.06537926942110062,
+      "correct": false
+    },
+    {
+      "record_id": 26,
+      "text": "Product installations and upgrades shall be handled by the middleware technology team within established launch time frames.",
+      "true_label": "Operational",
+      "predicted_label": "Performance",
+      "confidence": 0.5567334294319153,
+      "true_label_probability": 0.15963396430015564,
+      "correct": false
+    },
+    {
+      "record_id": 31,
+      "text": "The System shall allow for a minimum of  6 users to work at the same time.",
+      "true_label": "Performance",
+      "predicted_label": "Scalability",
+      "confidence": 0.8906949758529663,
+      "true_label_probability": 0.013557030819356441,
+      "correct": false
+    },
+    {
+      "record_id": 35,
+      "text": "The product must be able to interface with any HTML browser.  The product shall transmit data between the user and the product without problems. The product shall display HTML properly in 80% of all HTML browsers tested (minimum is to test 8 browsers).",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.6919764876365662,
+      "true_label_probability": 0.15581679344177246,
+      "correct": false
+    },
+    {
+      "record_id": 37,
+      "text": "System shall let existing customers log into the website with their email address and password in under 5 seconds.",
+      "true_label": "Performance",
+      "predicted_label": "Usability",
+      "confidence": 0.4280683398246765,
+      "true_label_probability": 0.19999650120735168,
+      "correct": false
+    },
+    {
+      "record_id": 39,
+      "text": "The WCS system shall have the ability to connect other designated WCS databases currently not included in the system.",
+      "true_label": "Scalability",
+      "predicted_label": "Operational",
+      "confidence": 0.5437852740287781,
+      "true_label_probability": 0.011986256577074528,
+      "correct": false
+    },
+    {
+      "record_id": 47,
+      "text": "The product shall achieve a 98% uptime. The product shall not fail more than 2% of the available online time.",
+      "true_label": "Availability",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.5460266470909119,
+      "true_label_probability": 0.28098955750465393,
+      "correct": false
+    },
+    {
+      "record_id": 48,
+      "text": "System shall let customers register on the website as a \\93pay as you go\\94 user in under 5 minutes.",
+      "true_label": "Performance",
+      "predicted_label": "Usability",
+      "confidence": 0.8222523927688599,
+      "true_label_probability": 0.027660660445690155,
+      "correct": false
+    },
+    {
+      "record_id": 49,
+      "text": "System shall let administrator de-activate a customer account in under 1 minute. Customer will no longer be able to access the website.",
+      "true_label": "Performance",
+      "predicted_label": "Usability",
+      "confidence": 0.4419955015182495,
+      "true_label_probability": 0.09013910591602325,
+      "correct": false
+    },
+    {
+      "record_id": 50,
+      "text": "The product must support Internet Explorer 5.5 and above.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.8583900928497314,
+      "true_label_probability": 0.04430704936385155,
+      "correct": false
+    },
+    {
+      "record_id": 52,
+      "text": "Each page shall contain a navigation menu which shows the index into which the current page is contained.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Usability",
+      "confidence": 0.6930769681930542,
+      "true_label_probability": 0.09518314898014069,
+      "correct": false
+    },
+    {
+      "record_id": 54,
+      "text": "Washing parameters will be updated during scheduled maintenance hours.",
+      "true_label": "Maintainability",
+      "predicted_label": "Availability",
+      "confidence": 0.8104878067970276,
+      "true_label_probability": 0.017619535326957703,
+      "correct": false
+    },
+    {
+      "record_id": 70,
+      "text": "The product shall be able to be installed in any operating environment within 2 days.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.582861065864563,
+      "true_label_probability": 0.18343684077262878,
+      "correct": false
+    },
+    {
+      "record_id": 72,
+      "text": "The website should have an African feel  but should not alienate non-Africans.  The website should use animation on pages which are describing the services  to grab the users attention and encourage them to sign up.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Usability",
+      "confidence": 0.7164643406867981,
+      "true_label_probability": 0.12648004293441772,
+      "correct": false
+    },
+    {
+      "record_id": 73,
+      "text": "The product is expected to integrate with multiple database management systems. The product will operate with Oracle  SQL Server  DB2  MySQL  HSQL  and MS Access.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.7917547821998596,
+      "true_label_probability": 0.10465161502361298,
+      "correct": false
+    },
+    {
+      "record_id": 74,
+      "text": "Aside from server failure  the software product shall achieve 99.99% up time.",
+      "true_label": "Availability",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.730026364326477,
+      "true_label_probability": 0.114229217171669,
+      "correct": false
+    }
+  ],
+  "predictions": [
+    {
+      "record_id": 1,
+      "text": "The product shall prevent the input of malicious data.  The product and/or adjacent hardware/software systems\\92 data shall remain 100% uncorrupted each time malicious data is input into the product.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8945322036743164,
+      "true_label_probability": 0.8945322036743164,
+      "correct": true
+    },
+    {
+      "record_id": 2,
+      "text": "The message board shall contain the 5 most recently posted messages on the league page. The messages will contain up to the first 150 characters of the message.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Usability",
+      "confidence": 0.571581244468689,
+      "true_label_probability": 0.1514207124710083,
+      "correct": false
+    },
+    {
+      "record_id": 3,
+      "text": "The verbiage used within the system shall be consistent with Standard English and the terminology of the national Nursing Community.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.42499303817749023,
+      "true_label_probability": 0.42499303817749023,
+      "correct": true
+    },
+    {
+      "record_id": 4,
+      "text": "Normal users can just read information but they cannot edit or modify anything except their personal and some other information.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.839748740196228,
+      "true_label_probability": 0.839748740196228,
+      "correct": true
+    },
+    {
+      "record_id": 5,
+      "text": "The system shall be evoked by typing “pine” into a command or shell prompt.",
+      "true_label": "Operational",
+      "predicted_label": "Operational",
+      "confidence": 0.4477510154247284,
+      "true_label_probability": 0.4477510154247284,
+      "correct": true
+    },
+    {
+      "record_id": 6,
+      "text": "The Disputes application shall comply with the corporate standards for user interface creation for internally and externally used applications.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.38484272360801697,
+      "true_label_probability": 0.38484272360801697,
+      "correct": true
+    },
+    {
+      "record_id": 7,
+      "text": "The product shall respond fast to keep up-to-date data in the display.",
+      "true_label": "Performance",
+      "predicted_label": "Usability",
+      "confidence": 0.5625356435775757,
+      "true_label_probability": 0.12171328067779541,
+      "correct": false
+    },
+    {
+      "record_id": 8,
+      "text": "The product shall generate a CMA report in an acceptable time.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.9014522433280945,
+      "true_label_probability": 0.9014522433280945,
+      "correct": true
+    },
+    {
+      "record_id": 9,
+      "text": "Test environments should be built for the application to allow testing of the applications different functions.",
+      "true_label": "Maintainability",
+      "predicted_label": "Maintainability",
+      "confidence": 0.6546891927719116,
+      "true_label_probability": 0.6546891927719116,
+      "correct": true
+    },
+    {
+      "record_id": 10,
+      "text": "The product shall provide Error Tracking Services.The product shall help the System Administrators and DBAs to resolve transaction errors 99% of the time.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.6522786021232605,
+      "true_label_probability": 0.6522786021232605,
+      "correct": true
+    },
+    {
+      "record_id": 11,
+      "text": "The system shall automatically log out all customers after a period of inactivity.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8436018228530884,
+      "true_label_probability": 0.8436018228530884,
+      "correct": true
+    },
+    {
+      "record_id": 12,
+      "text": "The same hardware supporting the current website will be used to support the new system.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.83245450258255,
+      "true_label_probability": 0.07337275892496109,
+      "correct": false
+    },
+    {
+      "record_id": 13,
+      "text": "The appearance of the product shall appear professional",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.8548950552940369,
+      "true_label_probability": 0.8548950552940369,
+      "correct": true
+    },
+    {
+      "record_id": 14,
+      "text": "The product shall be used in office environments.",
+      "true_label": "Operational",
+      "predicted_label": "Operational",
+      "confidence": 0.7403385043144226,
+      "true_label_probability": 0.7403385043144226,
+      "correct": true
+    },
+    {
+      "record_id": 15,
+      "text": "The WCS system shall have the ability to include data for regions outside the United States and be accessed by users outside of the United States if approved by CCR management.",
+      "true_label": "Scalability",
+      "predicted_label": "Security",
+      "confidence": 0.8007847666740417,
+      "true_label_probability": 0.00998812448233366,
+      "correct": false
+    },
+    {
+      "record_id": 16,
+      "text": "The product shall give users feedback when necessary. 80% of the users surveyed report that the product accurately confirms their actions.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.824139416217804,
+      "true_label_probability": 0.824139416217804,
+      "correct": true
+    },
+    {
+      "record_id": 17,
+      "text": "The product shall be expected to operate within the maximum maintenance budget for a minimum of 2 years.",
+      "true_label": "Maintainability",
+      "predicted_label": "Availability",
+      "confidence": 0.670595109462738,
+      "true_label_probability": 0.013068287633359432,
+      "correct": false
+    },
+    {
+      "record_id": 18,
+      "text": "The data transaction between client and server must be encrypted using SSL technology.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.891211748123169,
+      "true_label_probability": 0.891211748123169,
+      "correct": true
+    },
+    {
+      "record_id": 19,
+      "text": "The system shall accommodate high number of items and users without any fault.",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Scalability",
+      "confidence": 0.8982242345809937,
+      "true_label_probability": 0.02315317466855049,
+      "correct": false
+    },
+    {
+      "record_id": 20,
+      "text": "The system shall be intuitive and self explanatory.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.7889910936355591,
+      "true_label_probability": 0.7889910936355591,
+      "correct": true
+    },
+    {
+      "record_id": 21,
+      "text": "It should not take more than 90 seconds for a registered user to place an order.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.6184714436531067,
+      "true_label_probability": 0.6184714436531067,
+      "correct": true
+    },
+    {
+      "record_id": 22,
+      "text": "The website must provide highest degree of security to the registered users. All the transactions that are made must be secured. The sensitive information passed to and from the website must be secured. Identity theft and other security related issues must be solved. Unauthorized transmission of sensitive information of the user to third party websites for reference must be avoided. On the basis of user agreement the information must be processed. All the information about the registered user must be securely stored in the central database.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.9137765765190125,
+      "true_label_probability": 0.9137765765190125,
+      "correct": true
+    },
+    {
+      "record_id": 23,
+      "text": "The product shall be robust with fault tolerance.The product shall have fault tolerance by using recovery technique compensatory transaction and routing around failures.",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.9125852584838867,
+      "true_label_probability": 0.9125852584838867,
+      "correct": true
+    },
+    {
+      "record_id": 24,
+      "text": "The product shall comply with City of Chicago Application Development Guide Framework.Application Development Framework will provide structured Graphical User Interface.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Maintainability",
+      "confidence": 0.4678339958190918,
+      "true_label_probability": 0.06537926942110062,
+      "correct": false
+    },
+    {
+      "record_id": 25,
+      "text": "If projected  the data must be readable.  On a 10x10 projection screen  90% of viewers must be able to read Event / Activity data from a viewing distance of 30",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.5669618248939514,
+      "true_label_probability": 0.5669618248939514,
+      "correct": true
+    },
+    {
+      "record_id": 26,
+      "text": "Product installations and upgrades shall be handled by the middleware technology team within established launch time frames.",
+      "true_label": "Operational",
+      "predicted_label": "Performance",
+      "confidence": 0.5567334294319153,
+      "true_label_probability": 0.15963396430015564,
+      "correct": false
+    },
+    {
+      "record_id": 27,
+      "text": "The product shall allow for intuitive searching of available conference rooms.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.7988356351852417,
+      "true_label_probability": 0.7988356351852417,
+      "correct": true
+    },
+    {
+      "record_id": 28,
+      "text": "The system should use the company colors and logos.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.9078545570373535,
+      "true_label_probability": 0.9078545570373535,
+      "correct": true
+    },
+    {
+      "record_id": 29,
+      "text": "The product shall prevent its data from incorrect data being introduced.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.7932827472686768,
+      "true_label_probability": 0.7932827472686768,
+      "correct": true
+    },
+    {
+      "record_id": 30,
+      "text": "When purchasing a streaming movie or pre-paid card via credit card  the processing time should have a maximum response time of 15 seconds.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8872730135917664,
+      "true_label_probability": 0.8872730135917664,
+      "correct": true
+    },
+    {
+      "record_id": 31,
+      "text": "The System shall allow for a minimum of  6 users to work at the same time.",
+      "true_label": "Performance",
+      "predicted_label": "Scalability",
+      "confidence": 0.8906949758529663,
+      "true_label_probability": 0.013557030819356441,
+      "correct": false
+    },
+    {
+      "record_id": 32,
+      "text": "The system shall allow the user to scroll the campus map from the campus map tab.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.7132441997528076,
+      "true_label_probability": 0.7132441997528076,
+      "correct": true
+    },
+    {
+      "record_id": 33,
+      "text": "The system shall use symbols and words that are naturally understandable by the user community.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.7949314713478088,
+      "true_label_probability": 0.7949314713478088,
+      "correct": true
+    },
+    {
+      "record_id": 34,
+      "text": "The interface shall be easy to use. 90% of users should be able to successfully use the system to generate a report on their first use. The interface should adhere to IBM usability standards.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.8388379812240601,
+      "true_label_probability": 0.8388379812240601,
+      "correct": true
+    },
+    {
+      "record_id": 35,
+      "text": "The product must be able to interface with any HTML browser.  The product shall transmit data between the user and the product without problems. The product shall display HTML properly in 80% of all HTML browsers tested (minimum is to test 8 browsers).",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.6919764876365662,
+      "true_label_probability": 0.15581679344177246,
+      "correct": false
+    },
+    {
+      "record_id": 36,
+      "text": "A surface computer shall not require a user to log in.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8935856819152832,
+      "true_label_probability": 0.8935856819152832,
+      "correct": true
+    },
+    {
+      "record_id": 37,
+      "text": "System shall let existing customers log into the website with their email address and password in under 5 seconds.",
+      "true_label": "Performance",
+      "predicted_label": "Usability",
+      "confidence": 0.4280683398246765,
+      "true_label_probability": 0.19999650120735168,
+      "correct": false
+    },
+    {
+      "record_id": 38,
+      "text": "All business rules specified in the Disputes System shall be in compliance with the Merchant Operating Regulations.",
+      "true_label": "Legal",
+      "predicted_label": "Legal",
+      "confidence": 0.9162049889564514,
+      "true_label_probability": 0.9162049889564514,
+      "correct": true
+    },
+    {
+      "record_id": 39,
+      "text": "The WCS system shall have the ability to connect other designated WCS databases currently not included in the system.",
+      "true_label": "Scalability",
+      "predicted_label": "Operational",
+      "confidence": 0.5437852740287781,
+      "true_label_probability": 0.011986256577074528,
+      "correct": false
+    },
+    {
+      "record_id": 40,
+      "text": "The product shall comply with insurance regulations regarding claims processing.",
+      "true_label": "Legal",
+      "predicted_label": "Legal",
+      "confidence": 0.924258291721344,
+      "true_label_probability": 0.924258291721344,
+      "correct": true
+    },
+    {
+      "record_id": 41,
+      "text": "The product shall free of computer viruses.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8664969205856323,
+      "true_label_probability": 0.8664969205856323,
+      "correct": true
+    },
+    {
+      "record_id": 42,
+      "text": "The software system needs a robust security mechanism in place so that unauthorized users are not allowed access to parts of the system.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.9153071641921997,
+      "true_label_probability": 0.9153071641921997,
+      "correct": true
+    },
+    {
+      "record_id": 43,
+      "text": "All movies shall be streamed on demand  at any time of the day.",
+      "true_label": "Availability",
+      "predicted_label": "Availability",
+      "confidence": 0.8600155711174011,
+      "true_label_probability": 0.8600155711174011,
+      "correct": true
+    },
+    {
+      "record_id": 44,
+      "text": "The response time shall be fast enough to maintain the flow of the game. The response time shall be no more than 2 seconds for 95% of responses and no more than 4% for the remaining responses.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8626102805137634,
+      "true_label_probability": 0.8626102805137634,
+      "correct": true
+    },
+    {
+      "record_id": 45,
+      "text": "Users shall be able to reach the \\91add\\92  \\91drop\\92  and \\91trade player\\92 pages with one click from the team owner\\92s page.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.6878319978713989,
+      "true_label_probability": 0.6878319978713989,
+      "correct": true
+    },
+    {
+      "record_id": 46,
+      "text": "It must be able to change and update information on the server.",
+      "true_label": "Operational",
+      "predicted_label": "Operational",
+      "confidence": 0.33164164423942566,
+      "true_label_probability": 0.33164164423942566,
+      "correct": true
+    },
+    {
+      "record_id": 47,
+      "text": "The product shall achieve a 98% uptime. The product shall not fail more than 2% of the available online time.",
+      "true_label": "Availability",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.5460266470909119,
+      "true_label_probability": 0.28098955750465393,
+      "correct": false
+    },
+    {
+      "record_id": 48,
+      "text": "System shall let customers register on the website as a \\93pay as you go\\94 user in under 5 minutes.",
+      "true_label": "Performance",
+      "predicted_label": "Usability",
+      "confidence": 0.8222523927688599,
+      "true_label_probability": 0.027660660445690155,
+      "correct": false
+    },
+    {
+      "record_id": 49,
+      "text": "System shall let administrator de-activate a customer account in under 1 minute. Customer will no longer be able to access the website.",
+      "true_label": "Performance",
+      "predicted_label": "Usability",
+      "confidence": 0.4419955015182495,
+      "true_label_probability": 0.09013910591602325,
+      "correct": false
+    },
+    {
+      "record_id": 50,
+      "text": "The product must support Internet Explorer 5.5 and above.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.8583900928497314,
+      "true_label_probability": 0.04430704936385155,
+      "correct": false
+    },
+    {
+      "record_id": 51,
+      "text": "Users shall be required to log into the system for all operations except the operations on the login page.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8777777552604675,
+      "true_label_probability": 0.8777777552604675,
+      "correct": true
+    },
+    {
+      "record_id": 52,
+      "text": "Each page shall contain a navigation menu which shows the index into which the current page is contained.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Usability",
+      "confidence": 0.6930769681930542,
+      "true_label_probability": 0.09518314898014069,
+      "correct": false
+    },
+    {
+      "record_id": 53,
+      "text": "The lead washing process will operate within the established physical web service structure.",
+      "true_label": "Operational",
+      "predicted_label": "Operational",
+      "confidence": 0.8446095585823059,
+      "true_label_probability": 0.8446095585823059,
+      "correct": true
+    },
+    {
+      "record_id": 54,
+      "text": "Washing parameters will be updated during scheduled maintenance hours.",
+      "true_label": "Maintainability",
+      "predicted_label": "Availability",
+      "confidence": 0.8104878067970276,
+      "true_label_probability": 0.017619535326957703,
+      "correct": false
+    },
+    {
+      "record_id": 55,
+      "text": "The website shall protect itself from intentional abuse  and notify the administrator at all occurrences.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.761418342590332,
+      "true_label_probability": 0.761418342590332,
+      "correct": true
+    },
+    {
+      "record_id": 56,
+      "text": "The product shall be capable of handling the existing 1000 users. This number is expected to grow 5 times within the next year.",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.9306306838989258,
+      "true_label_probability": 0.9306306838989258,
+      "correct": true
+    },
+    {
+      "record_id": 57,
+      "text": "If a user account is revoked  it can only be re-instantiated by the System Administrator.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8797187209129333,
+      "true_label_probability": 0.8797187209129333,
+      "correct": true
+    },
+    {
+      "record_id": 58,
+      "text": "Only managers are able to perform search queries for reservations by user.  100% of all search queries for reservations by user shall be from logons of only management logons.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.5722156167030334,
+      "true_label_probability": 0.5722156167030334,
+      "correct": true
+    },
+    {
+      "record_id": 59,
+      "text": "ABS shall handle all expected and unexpected errors in ways that prevent loss in information and long downtime period.",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.43958282470703125,
+      "true_label_probability": 0.43958282470703125,
+      "correct": true
+    },
+    {
+      "record_id": 60,
+      "text": "The Disputes System shall generate a User Report that details any new users that have been added and any changes to an existing user\\92s access level. The report will be reviewed for auditing purposes.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8590482473373413,
+      "true_label_probability": 0.8590482473373413,
+      "correct": true
+    },
+    {
+      "record_id": 61,
+      "text": "Only users who have been authorized for home access to the corporate Intranet may use the COS from non-company locations.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.9169421792030334,
+      "true_label_probability": 0.9169421792030334,
+      "correct": true
+    },
+    {
+      "record_id": 62,
+      "text": "The website shall be capable of supporting 100 000 customers.",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.926441490650177,
+      "true_label_probability": 0.926441490650177,
+      "correct": true
+    },
+    {
+      "record_id": 63,
+      "text": "The product shall be easy to use by Adjusters and Collision Estimators.  95% of Adjusters and Collision Estimators shall find the product easy to use.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.8256191611289978,
+      "true_label_probability": 0.8256191611289978,
+      "correct": true
+    },
+    {
+      "record_id": 64,
+      "text": "The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability.",
+      "true_label": "Availability",
+      "predicted_label": "Availability",
+      "confidence": 0.8949776887893677,
+      "true_label_probability": 0.8949776887893677,
+      "correct": true
+    },
+    {
+      "record_id": 65,
+      "text": "Movies shall be encoded and streamed via Windows Media Player 9.0.",
+      "true_label": "Operational",
+      "predicted_label": "Operational",
+      "confidence": 0.5693424940109253,
+      "true_label_probability": 0.5693424940109253,
+      "correct": true
+    },
+    {
+      "record_id": 66,
+      "text": "All customer information will be stored on a secure database  accessible only to authorized personnel.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.9180195927619934,
+      "true_label_probability": 0.9180195927619934,
+      "correct": true
+    },
+    {
+      "record_id": 67,
+      "text": "The response shall be fast enough to avoid interrupting the user\\92s flow of thought.  90% of tasks shall complete within 5 seconds.  98% of tasks shall complete within 8 seconds.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8224380016326904,
+      "true_label_probability": 0.8224380016326904,
+      "correct": true
+    },
+    {
+      "record_id": 68,
+      "text": "The system shall show a tabbed display (or equivalent functionality) with the campus map on one tab and info on the most recently announced building on the other.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.744319498538971,
+      "true_label_probability": 0.744319498538971,
+      "correct": true
+    },
+    {
+      "record_id": 69,
+      "text": "All Web pages generated by the system shall be fully downloadable in no more than 10 seconds over a 40KBps modem connection.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8871793150901794,
+      "true_label_probability": 0.8871793150901794,
+      "correct": true
+    },
+    {
+      "record_id": 70,
+      "text": "The product shall be able to be installed in any operating environment within 2 days.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.582861065864563,
+      "true_label_probability": 0.18343684077262878,
+      "correct": false
+    },
+    {
+      "record_id": 71,
+      "text": "The system will fully function in major browsers.",
+      "true_label": "Portability",
+      "predicted_label": "Portability",
+      "confidence": 0.905216634273529,
+      "true_label_probability": 0.905216634273529,
+      "correct": true
+    },
+    {
+      "record_id": 72,
+      "text": "The website should have an African feel  but should not alienate non-Africans.  The website should use animation on pages which are describing the services  to grab the users attention and encourage them to sign up.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Usability",
+      "confidence": 0.7164643406867981,
+      "true_label_probability": 0.12648004293441772,
+      "correct": false
+    },
+    {
+      "record_id": 73,
+      "text": "The product is expected to integrate with multiple database management systems. The product will operate with Oracle  SQL Server  DB2  MySQL  HSQL  and MS Access.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.7917547821998596,
+      "true_label_probability": 0.10465161502361298,
+      "correct": false
+    },
+    {
+      "record_id": 74,
+      "text": "Aside from server failure  the software product shall achieve 99.99% up time.",
+      "true_label": "Availability",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.730026364326477,
+      "true_label_probability": 0.114229217171669,
+      "correct": false
+    },
+    {
+      "record_id": 75,
+      "text": "Customers must have a valid login id to enter into the site.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8903691172599792,
+      "true_label_probability": 0.8903691172599792,
+      "correct": true
+    },
+    {
+      "record_id": 76,
+      "text": "The Commissioner will be the only authorized user per league to adjust league settings.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8162118792533875,
+      "true_label_probability": 0.8162118792533875,
+      "correct": true
+    },
+    {
+      "record_id": 77,
+      "text": "The system shall only be accessed by authorized Corporate Community Grants (CCR) employees. Users must be authenticated using their IBM intranet user name and password.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.9213306903839111,
+      "true_label_probability": 0.9213306903839111,
+      "correct": true
+    },
+    {
+      "record_id": 78,
+      "text": "A new user shall be able to navigate through the league and team pages within 30 seconds of reaching the start-up page.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.8513985872268677,
+      "true_label_probability": 0.8513985872268677,
+      "correct": true
+    },
+    {
+      "record_id": 79,
+      "text": "The Web interface should be compatible with standards in order to be usable via all major Web browsers in a wide variety of environments.",
+      "true_label": "Portability",
+      "predicted_label": "Portability",
+      "confidence": 0.9196076989173889,
+      "true_label_probability": 0.9196076989173889,
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,1112 @@
+{
+  "model": "roberta_optimized_v5_a",
+  "validation_dataset": "nfr_category_validation_fresh_v5.json",
+  "total_records": 88,
+  "correct_predictions": 81,
+  "incorrect_predictions": 7,
+  "accuracy": 0.9204545454545454,
+  "macro_precision": 0.9254656959202413,
+  "macro_recall": 0.9203069657615113,
+  "macro_f1": 0.9141290621377872,
+  "weighted_precision": 0.9301587301587301,
+  "weighted_recall": 0.9204545454545454,
+  "weighted_f1": 0.9173207468486108,
+  "labels": [
+    "Availability",
+    "Fault Tolerance",
+    "Legal",
+    "Look and Feel",
+    "Maintainability",
+    "Operational",
+    "Performance",
+    "Portability",
+    "Scalability",
+    "Security",
+    "Usability"
+  ],
+  "confusion_matrix": [
+    [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      2,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  ],
+  "classification_report": {
+    "Availability": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "Fault Tolerance": {
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "f1-score": 0.9411764705882353,
+      "support": 8.0
+    },
+    "Legal": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 6.0
+    },
+    "Look and Feel": {
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1-score": 0.875,
+      "support": 8.0
+    },
+    "Maintainability": {
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.8333333333333334,
+      "support": 7.0
+    },
+    "Operational": {
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1-score": 0.7692307692307693,
+      "support": 8.0
+    },
+    "Performance": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "Portability": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 6.0
+    },
+    "Scalability": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1-score": 0.9473684210526315,
+      "support": 9.0
+    },
+    "Security": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "Usability": {
+      "precision": 0.9090909090909091,
+      "recall": 0.9090909090909091,
+      "f1-score": 0.9090909090909091,
+      "support": 11.0
+    },
+    "accuracy": 0.9204545454545454,
+    "macro avg": {
+      "precision": 0.9254656959202413,
+      "recall": 0.9203069657615113,
+      "f1-score": 0.9141290621377872,
+      "support": 88.0
+    },
+    "weighted avg": {
+      "precision": 0.9301587301587301,
+      "recall": 0.9204545454545454,
+      "f1-score": 0.9173207468486108,
+      "support": 88.0
+    }
+  },
+  "misclassified_records": [
+    {
+      "record_id": 27,
+      "text": "All layout shall be according to the TU/e corporate identity, unless in conflict with the guidelines of requirements UCOR003-UCOR006.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Legal",
+      "confidence": 0.6792285442352295,
+      "true_label_probability": 0.09636639058589935,
+      "correct": false
+    },
+    {
+      "record_id": 31,
+      "text": "All system error and debug messages shall be categorized in a logical fashion such that message traffic can be filtered as to content, detail, and message rate.",
+      "true_label": "Maintainability",
+      "predicted_label": "Usability",
+      "confidence": 0.4418441951274872,
+      "true_label_probability": 0.044087063521146774,
+      "correct": false
+    },
+    {
+      "record_id": 32,
+      "text": "All software processes shall be killable, restartable, debuggable and testable with minimal impact on normal system operations. ",
+      "true_label": "Maintainability",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.6513274908065796,
+      "true_label_probability": 0.02931620180606842,
+      "correct": false
+    },
+    {
+      "record_id": 37,
+      "text": "The system shall support multicast protocols for sending multicast messages, requiring compatible routers, network cards, and operating systems.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.8907989859580994,
+      "true_label_probability": 0.03553071990609169,
+      "correct": false
+    },
+    {
+      "record_id": 38,
+      "text": "System shall ensure seamless integration with external tools and services, such as Twitter and Google Calendar.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.5615758895874023,
+      "true_label_probability": 0.2829800546169281,
+      "correct": false
+    },
+    {
+      "record_id": 42,
+      "text": "The system shall have a minimum of 1 GB of RAM available.",
+      "true_label": "Operational",
+      "predicted_label": "Scalability",
+      "confidence": 0.3231986165046692,
+      "true_label_probability": 0.08643139153718948,
+      "correct": false
+    },
+    {
+      "record_id": 84,
+      "text": "The software interface shall be designed to provide a more intuitive and natural drawing experience for users with a touch-screen enabled tablet/monitor.",
+      "true_label": "Usability",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.5490049719810486,
+      "true_label_probability": 0.24803461134433746,
+      "correct": false
+    }
+  ],
+  "predictions": [
+    {
+      "record_id": 1,
+      "text": "User shall access the system reliably with an uptime of at least 99% over a 30-day period.",
+      "true_label": "Availability",
+      "predicted_label": "Availability",
+      "confidence": 0.8869492411613464,
+      "true_label_probability": 0.8869492411613464,
+      "correct": true
+    },
+    {
+      "record_id": 2,
+      "text": "The system shall be available at all times, allowing user access via a web browser, except during server downtime.",
+      "true_label": "Availability",
+      "predicted_label": "Availability",
+      "confidence": 0.8992829918861389,
+      "true_label_probability": 0.8992829918861389,
+      "correct": true
+    },
+    {
+      "record_id": 3,
+      "text": "The system shall function as a high availability computer for real-time tasks including correlation, hardware management, and remote updates.",
+      "true_label": "Availability",
+      "predicted_label": "Availability",
+      "confidence": 0.3858184516429901,
+      "true_label_probability": 0.3858184516429901,
+      "correct": true
+    },
+    {
+      "record_id": 4,
+      "text": "The ATM shall provide customers with 24-hour service for consistent availability.",
+      "true_label": "Availability",
+      "predicted_label": "Availability",
+      "confidence": 0.91949063539505,
+      "true_label_probability": 0.91949063539505,
+      "correct": true
+    },
+    {
+      "record_id": 5,
+      "text": "The Khan Academy platform shall be reliable and available for use during school hours.",
+      "true_label": "Availability",
+      "predicted_label": "Availability",
+      "confidence": 0.9138463735580444,
+      "true_label_probability": 0.9138463735580444,
+      "correct": true
+    },
+    {
+      "record_id": 6,
+      "text": "The hardware part of the system shall be able to perform indefinitely without complete loss of service, except in the event of total failure of primary and backup power. ",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.9099145531654358,
+      "true_label_probability": 0.9099145531654358,
+      "correct": true
+    },
+    {
+      "record_id": 7,
+      "text": "System shall maintain efficiency even in the event of system failure, with recovery expected within an hour or less.",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.7985252141952515,
+      "true_label_probability": 0.7985252141952515,
+      "correct": true
+    },
+    {
+      "record_id": 8,
+      "text": "The system shall log every state and state change of action, tablet and display to provision recovery from system failure.",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.8862938284873962,
+      "true_label_probability": 0.8862938284873962,
+      "correct": true
+    },
+    {
+      "record_id": 9,
+      "text": "In case of extensive database damage, a backup method will restore a previous copy of the database and switch to backup servers to keep the site operational.",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.9012725949287415,
+      "true_label_probability": 0.9012725949287415,
+      "correct": true
+    },
+    {
+      "record_id": 10,
+      "text": "The system shall be capable of flagging and marking corrupted data segments and proceeding without interruption or effect on other data. ",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.7625349164009094,
+      "true_label_probability": 0.7625349164009094,
+      "correct": true
+    },
+    {
+      "record_id": 11,
+      "text": "User shall benefit from MySQL's support for replication to ensure data redundancy and fault tolerance.",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.36949068307876587,
+      "true_label_probability": 0.36949068307876587,
+      "correct": true
+    },
+    {
+      "record_id": 12,
+      "text": "Backup data shall/will be stored in a geographically separate location to ensure recovery in case of a catastrophic event.",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.6105590462684631,
+      "true_label_probability": 0.6105590462684631,
+      "correct": true
+    },
+    {
+      "record_id": 13,
+      "text": "The BE shall trap, flag and repair infs, NaNs, underflows, overflows and other computation errors.",
+      "true_label": "Fault Tolerance",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.7168889045715332,
+      "true_label_probability": 0.7168889045715332,
+      "correct": true
+    },
+    {
+      "record_id": 14,
+      "text": "System shall require users to comply with applicable laws and regulations governing data privacy, security, and intellectual property rights, including legal notices related to licensing, copyrights, trademarks, and usage restrictions in production environments.",
+      "true_label": "Legal",
+      "predicted_label": "Legal",
+      "confidence": 0.9039310216903687,
+      "true_label_probability": 0.9039310216903687,
+      "correct": true
+    },
+    {
+      "record_id": 15,
+      "text": "System shall comply with data protection and privacy laws, such as GDPR or HIPAA, as applicable.",
+      "true_label": "Legal",
+      "predicted_label": "Legal",
+      "confidence": 0.9183842539787292,
+      "true_label_probability": 0.9183842539787292,
+      "correct": true
+    },
+    {
+      "record_id": 16,
+      "text": "System shall comply with healthcare regulations as defined by the Government of India.",
+      "true_label": "Legal",
+      "predicted_label": "Legal",
+      "confidence": 0.9210554957389832,
+      "true_label_probability": 0.9210554957389832,
+      "correct": true
+    },
+    {
+      "record_id": 17,
+      "text": "User shall use MySQL subject to the terms of the GNU General Public License (GPL), with options for commercial licenses for additional features, support, and legal assurances.",
+      "true_label": "Legal",
+      "predicted_label": "Legal",
+      "confidence": 0.8243213891983032,
+      "true_label_probability": 0.8243213891983032,
+      "correct": true
+    },
+    {
+      "record_id": 18,
+      "text": "The system shall adhere to relevant banking and financial industry regulations, including Know Your Customer (KYC) and Anti-Money Laundering (AML) requirements.",
+      "true_label": "Legal",
+      "predicted_label": "Legal",
+      "confidence": 0.8889820575714111,
+      "true_label_probability": 0.8889820575714111,
+      "correct": true
+    },
+    {
+      "record_id": 19,
+      "text": "For copyright safety, all files shall include at least the copyright line.",
+      "true_label": "Legal",
+      "predicted_label": "Legal",
+      "confidence": 0.7988412380218506,
+      "true_label_probability": 0.7988412380218506,
+      "correct": true
+    },
+    {
+      "record_id": 20,
+      "text": "User shall experience a consistent look and feel across all web pages of the e-store.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.7183080911636353,
+      "true_label_probability": 0.7183080911636353,
+      "correct": true
+    },
+    {
+      "record_id": 21,
+      "text": "System interfaces must allow customization, including menu contents, screen layout, function keys, colors, and fonts.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.8989698886871338,
+      "true_label_probability": 0.8989698886871338,
+      "correct": true
+    },
+    {
+      "record_id": 22,
+      "text": "System shall utilize consistent symbols and colors for notifications.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.9057284593582153,
+      "true_label_probability": 0.9057284593582153,
+      "correct": true
+    },
+    {
+      "record_id": 23,
+      "text": "The icons shall be according to the Android Icon Guidelines.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.8819290995597839,
+      "true_label_probability": 0.8819290995597839,
+      "correct": true
+    },
+    {
+      "record_id": 24,
+      "text": "The system shall render its layout adaptively to different screen sizes, including automatic font size and image adjustments.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.7902941703796387,
+      "true_label_probability": 0.7902941703796387,
+      "correct": true
+    },
+    {
+      "record_id": 25,
+      "text": "All graphics will be in 16 bit colour.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.8401480913162231,
+      "true_label_probability": 0.8401480913162231,
+      "correct": true
+    },
+    {
+      "record_id": 26,
+      "text": "The system shall provide a high-quality display with accurate color reproduction and high resolution.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.8642771244049072,
+      "true_label_probability": 0.8642771244049072,
+      "correct": true
+    },
+    {
+      "record_id": 27,
+      "text": "All layout shall be according to the TU/e corporate identity, unless in conflict with the guidelines of requirements UCOR003-UCOR006.",
+      "true_label": "Look and Feel",
+      "predicted_label": "Legal",
+      "confidence": 0.6792285442352295,
+      "true_label_probability": 0.09636639058589935,
+      "correct": false
+    },
+    {
+      "record_id": 28,
+      "text": "Documentation for all system modules shall be provided for maintainability.",
+      "true_label": "Maintainability",
+      "predicted_label": "Maintainability",
+      "confidence": 0.8695700168609619,
+      "true_label_probability": 0.8695700168609619,
+      "correct": true
+    },
+    {
+      "record_id": 29,
+      "text": "The software design shall prioritize modularity to facilitate efficient maintainability.",
+      "true_label": "Maintainability",
+      "predicted_label": "Maintainability",
+      "confidence": 0.8783242702484131,
+      "true_label_probability": 0.8783242702484131,
+      "correct": true
+    },
+    {
+      "record_id": 30,
+      "text": "Operating system software shall either have source code available or come with sufficient diagnostics and customer support.",
+      "true_label": "Maintainability",
+      "predicted_label": "Maintainability",
+      "confidence": 0.5880320072174072,
+      "true_label_probability": 0.5880320072174072,
+      "correct": true
+    },
+    {
+      "record_id": 31,
+      "text": "All system error and debug messages shall be categorized in a logical fashion such that message traffic can be filtered as to content, detail, and message rate.",
+      "true_label": "Maintainability",
+      "predicted_label": "Usability",
+      "confidence": 0.4418441951274872,
+      "true_label_probability": 0.044087063521146774,
+      "correct": false
+    },
+    {
+      "record_id": 32,
+      "text": "All software processes shall be killable, restartable, debuggable and testable with minimal impact on normal system operations. ",
+      "true_label": "Maintainability",
+      "predicted_label": "Fault Tolerance",
+      "confidence": 0.6513274908065796,
+      "true_label_probability": 0.02931620180606842,
+      "correct": false
+    },
+    {
+      "record_id": 33,
+      "text": "All software modules shall be designed for easy debugging by allowing simulation of inputs and outputs.",
+      "true_label": "Maintainability",
+      "predicted_label": "Maintainability",
+      "confidence": 0.8502011299133301,
+      "true_label_probability": 0.8502011299133301,
+      "correct": true
+    },
+    {
+      "record_id": 34,
+      "text": "The application shall be extensible, allowing skilled Java Android programmers to add new sub-applications with launchers to the main interface.",
+      "true_label": "Maintainability",
+      "predicted_label": "Maintainability",
+      "confidence": 0.6394712924957275,
+      "true_label_probability": 0.6394712924957275,
+      "correct": true
+    },
+    {
+      "record_id": 35,
+      "text": "System shall facilitate integration with institutional repositories and data catalogues.",
+      "true_label": "Operational",
+      "predicted_label": "Operational",
+      "confidence": 0.6751646399497986,
+      "true_label_probability": 0.6751646399497986,
+      "correct": true
+    },
+    {
+      "record_id": 36,
+      "text": "System shall integrate with existing University systems such as LDAP for cost-effective administration.",
+      "true_label": "Operational",
+      "predicted_label": "Operational",
+      "confidence": 0.7321406602859497,
+      "true_label_probability": 0.7321406602859497,
+      "correct": true
+    },
+    {
+      "record_id": 37,
+      "text": "The system shall support multicast protocols for sending multicast messages, requiring compatible routers, network cards, and operating systems.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.8907989859580994,
+      "true_label_probability": 0.03553071990609169,
+      "correct": false
+    },
+    {
+      "record_id": 38,
+      "text": "System shall ensure seamless integration with external tools and services, such as Twitter and Google Calendar.",
+      "true_label": "Operational",
+      "predicted_label": "Portability",
+      "confidence": 0.5615758895874023,
+      "true_label_probability": 0.2829800546169281,
+      "correct": false
+    },
+    {
+      "record_id": 39,
+      "text": "System shall integrate with Primo for unified search functionality across books, articles, and datasets.",
+      "true_label": "Operational",
+      "predicted_label": "Operational",
+      "confidence": 0.38611555099487305,
+      "true_label_probability": 0.38611555099487305,
+      "correct": true
+    },
+    {
+      "record_id": 40,
+      "text": "Science analysis software shall be integrated into the NASA approved data repository. \n",
+      "true_label": "Operational",
+      "predicted_label": "Operational",
+      "confidence": 0.8372838497161865,
+      "true_label_probability": 0.8372838497161865,
+      "correct": true
+    },
+    {
+      "record_id": 41,
+      "text": "Adobe Illustrator shall not be installed on a volume with a case-sensitive file system.",
+      "true_label": "Operational",
+      "predicted_label": "Operational",
+      "confidence": 0.6787168979644775,
+      "true_label_probability": 0.6787168979644775,
+      "correct": true
+    },
+    {
+      "record_id": 42,
+      "text": "The system shall have a minimum of 1 GB of RAM available.",
+      "true_label": "Operational",
+      "predicted_label": "Scalability",
+      "confidence": 0.3231986165046692,
+      "true_label_probability": 0.08643139153718948,
+      "correct": false
+    },
+    {
+      "record_id": 43,
+      "text": "The system shall be able to email customer and vendor in less than 1 second.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8935418128967285,
+      "true_label_probability": 0.8935418128967285,
+      "correct": true
+    },
+    {
+      "record_id": 44,
+      "text": "System shall process up to 50 tasks per second to maintain operational efficiency.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8965999484062195,
+      "true_label_probability": 0.8965999484062195,
+      "correct": true
+    },
+    {
+      "record_id": 45,
+      "text": "The student registration process shall complete in 10 seconds or less, company registration and job posting shall each take no more than 15 seconds, and student applications for jobs shall be processed within 20 seconds.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8816850185394287,
+      "true_label_probability": 0.8816850185394287,
+      "correct": true
+    },
+    {
+      "record_id": 46,
+      "text": "Acknowledgement of roll received must be returned within 8 seconds.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.9133617877960205,
+      "true_label_probability": 0.9133617877960205,
+      "correct": true
+    },
+    {
+      "record_id": 47,
+      "text": "The system shall be able to ensure a response time of 1 minute or less for Commanding Officer (CO) actions in both single and multiplayer modes.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.7463122606277466,
+      "true_label_probability": 0.7463122606277466,
+      "correct": true
+    },
+    {
+      "record_id": 48,
+      "text": "System shall be able to ensure that common operations on an equivalent document are completed within 0.2 seconds.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8067105412483215,
+      "true_label_probability": 0.8067105412483215,
+      "correct": true
+    },
+    {
+      "record_id": 49,
+      "text": "PIN verification time must not exceed 0.3 seconds under normal workload and 0.5 seconds under peak workload.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8977503776550293,
+      "true_label_probability": 0.8977503776550293,
+      "correct": true
+    },
+    {
+      "record_id": 50,
+      "text": "User shall be able to render the scene at a minimum of 30 frames per second.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8976926803588867,
+      "true_label_probability": 0.8976926803588867,
+      "correct": true
+    },
+    {
+      "record_id": 51,
+      "text": "The system shall be able to retrieve and display a recently accessed (within the last 2 months) case within 5-8 seconds, regardless of storage capacity or the number of cases in the system.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8585036396980286,
+      "true_label_probability": 0.8585036396980286,
+      "correct": true
+    },
+    {
+      "record_id": 52,
+      "text": "User shall expect Weeble to load within 20 seconds for 90% of the time.",
+      "true_label": "Performance",
+      "predicted_label": "Performance",
+      "confidence": 0.8881546258926392,
+      "true_label_probability": 0.8881546258926392,
+      "correct": true
+    },
+    {
+      "record_id": 53,
+      "text": "System shall be extremely portable via USB drive.",
+      "true_label": "Portability",
+      "predicted_label": "Portability",
+      "confidence": 0.39066922664642334,
+      "true_label_probability": 0.39066922664642334,
+      "correct": true
+    },
+    {
+      "record_id": 54,
+      "text": "The system shall be compatible with Intel-based Mac computers and Windows 10/11 ARM-based PCs.",
+      "true_label": "Portability",
+      "predicted_label": "Portability",
+      "confidence": 0.9084769487380981,
+      "true_label_probability": 0.9084769487380981,
+      "correct": true
+    },
+    {
+      "record_id": 55,
+      "text": "The application should be installable on Microsoft or Unix platforms and compatible with browsers such as IE, Firefox, Chrome, Opera, or Safari.",
+      "true_label": "Portability",
+      "predicted_label": "Portability",
+      "confidence": 0.9035429954528809,
+      "true_label_probability": 0.9035429954528809,
+      "correct": true
+    },
+    {
+      "record_id": 56,
+      "text": "The system shall be compatible with a variety of phone models (e.g., specify Android and/or iOS).",
+      "true_label": "Portability",
+      "predicted_label": "Portability",
+      "confidence": 0.9119843244552612,
+      "true_label_probability": 0.9119843244552612,
+      "correct": true
+    },
+    {
+      "record_id": 57,
+      "text": "Crafty kids corner will provide cross-platform support to ensure a consistent user experience across different operating systems.",
+      "true_label": "Portability",
+      "predicted_label": "Portability",
+      "confidence": 0.9068613648414612,
+      "true_label_probability": 0.9068613648414612,
+      "correct": true
+    },
+    {
+      "record_id": 58,
+      "text": "The application shall be HTML and scripting language-based, allowing end users to use the system on any web browser and any hardware platform available now or in the future.",
+      "true_label": "Portability",
+      "predicted_label": "Portability",
+      "confidence": 0.9037277698516846,
+      "true_label_probability": 0.9037277698516846,
+      "correct": true
+    },
+    {
+      "record_id": 59,
+      "text": "The system shall ensure scalability to accommodate an increasing number of users, accounts, and transactions.",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.9296260476112366,
+      "true_label_probability": 0.9296260476112366,
+      "correct": true
+    },
+    {
+      "record_id": 60,
+      "text": "System shall handle concurrent usage by multiple professors during peak times (9:00 AM to 2:00 PM).",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.8763830661773682,
+      "true_label_probability": 0.8763830661773682,
+      "correct": true
+    },
+    {
+      "record_id": 61,
+      "text": "System shall offer scalability to accommodate varying project sizes and complexities.",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.867992639541626,
+      "true_label_probability": 0.867992639541626,
+      "correct": true
+    },
+    {
+      "record_id": 62,
+      "text": "The SQL database must have scalable capacity.",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.8631067872047424,
+      "true_label_probability": 0.8631067872047424,
+      "correct": true
+    },
+    {
+      "record_id": 63,
+      "text": "User shall experience support for both horizontal and vertical scaling in MySQL to accommodate growing data volumes and user loads.",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.926301121711731,
+      "true_label_probability": 0.926301121711731,
+      "correct": true
+    },
+    {
+      "record_id": 64,
+      "text": "The system shall be able to support concurrent multiplayer Mahjong games for up to 10 tables with a maximum of 40 players.",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.9266874194145203,
+      "true_label_probability": 0.9266874194145203,
+      "correct": true
+    },
+    {
+      "record_id": 65,
+      "text": "The system shall be scalable to accommodate police stations of all sizes and caseloads.",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.9215468764305115,
+      "true_label_probability": 0.9215468764305115,
+      "correct": true
+    },
+    {
+      "record_id": 66,
+      "text": "The Teams app shall be designed to scale based on the size of the organization.",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.9131323099136353,
+      "true_label_probability": 0.9131323099136353,
+      "correct": true
+    },
+    {
+      "record_id": 67,
+      "text": "I/O, communications, and processing hardware shall be easily expandable, reconfigurable, augmentable and replaceable to meet increasing data traffic and processing demands imposed by EVLA science, Correlator changes, and availability of new hardware.\n",
+      "true_label": "Scalability",
+      "predicted_label": "Scalability",
+      "confidence": 0.8938533663749695,
+      "true_label_probability": 0.8938533663749695,
+      "correct": true
+    },
+    {
+      "record_id": 68,
+      "text": "System shall guarantee security by not sharing or selling any personal information to third-party companies.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8500064015388489,
+      "true_label_probability": 0.8500064015388489,
+      "correct": true
+    },
+    {
+      "record_id": 69,
+      "text": "Users shall be limited to three attempts to enter their password.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8948742747306824,
+      "true_label_probability": 0.8948742747306824,
+      "correct": true
+    },
+    {
+      "record_id": 70,
+      "text": "Login communication must be 100% encrypted to prevent usernames and passwords from being intercepted during data exchange between the application and server.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.9137361645698547,
+      "true_label_probability": 0.9137361645698547,
+      "correct": true
+    },
+    {
+      "record_id": 71,
+      "text": "The system shall be secure and protect scanned documents from unauthorized access using encryption and access controls.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.9130113124847412,
+      "true_label_probability": 0.9130113124847412,
+      "correct": true
+    },
+    {
+      "record_id": 72,
+      "text": "Wireless communication throughout the system will be encrypted using SSLv3  at the application layer and WPA2-PSK at the data link layer.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8558206558227539,
+      "true_label_probability": 0.8558206558227539,
+      "correct": true
+    },
+    {
+      "record_id": 73,
+      "text": "The FAU class ensures security-relevant events are logged and identifies what information should be included in those logs.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8989332914352417,
+      "true_label_probability": 0.8989332914352417,
+      "correct": true
+    },
+    {
+      "record_id": 74,
+      "text": "API keys utilized by the application shall remain confidential and not be exposed as open source.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8511602282524109,
+      "true_label_probability": 0.8511602282524109,
+      "correct": true
+    },
+    {
+      "record_id": 75,
+      "text": "Security audits shall be conducted quarterly to identify potential vulnerabilities.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.7567341327667236,
+      "true_label_probability": 0.7567341327667236,
+      "correct": true
+    },
+    {
+      "record_id": 76,
+      "text": "The system shall prioritize traveler privacy regarding location tracking within the mobility domain.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.6438966393470764,
+      "true_label_probability": 0.6438966393470764,
+      "correct": true
+    },
+    {
+      "record_id": 77,
+      "text": "System shall restrict access to modules based on user roles, preventing students from updating marks.",
+      "true_label": "Security",
+      "predicted_label": "Security",
+      "confidence": 0.8898192644119263,
+      "true_label_probability": 0.8898192644119263,
+      "correct": true
+    },
+    {
+      "record_id": 78,
+      "text": "The system shall present information on the screen in a user-friendly way using short sentences, clear sections, and bullet points for easy reading and understanding.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.7620665431022644,
+      "true_label_probability": 0.7620665431022644,
+      "correct": true
+    },
+    {
+      "record_id": 79,
+      "text": "The system shall provide self-descriptive navigation, allowing users to understand their location, history, and future options within the application.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.823369026184082,
+      "true_label_probability": 0.823369026184082,
+      "correct": true
+    },
+    {
+      "record_id": 80,
+      "text": "Usability of the system shall be achieved through online help pages and an introductory training session for all instructors upon installation.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.833515465259552,
+      "true_label_probability": 0.833515465259552,
+      "correct": true
+    },
+    {
+      "record_id": 81,
+      "text": "Accessibility features, such as keyboard navigation and screen reader compatibility, shall be implemented to cater to users with disabilities.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.6186676621437073,
+      "true_label_probability": 0.6186676621437073,
+      "correct": true
+    },
+    {
+      "record_id": 82,
+      "text": "The design of Webble shall ensure that at least 90% of users can navigate and understand the application after training.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.8438213467597961,
+      "true_label_probability": 0.8438213467597961,
+      "correct": true
+    },
+    {
+      "record_id": 83,
+      "text": "The search feature shall be prominent and easy for the user to find, enabling efficient navigation.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.8336346745491028,
+      "true_label_probability": 0.8336346745491028,
+      "correct": true
+    },
+    {
+      "record_id": 84,
+      "text": "The software interface shall be designed to provide a more intuitive and natural drawing experience for users with a touch-screen enabled tablet/monitor.",
+      "true_label": "Usability",
+      "predicted_label": "Look and Feel",
+      "confidence": 0.5490049719810486,
+      "true_label_probability": 0.24803461134433746,
+      "correct": false
+    },
+    {
+      "record_id": 85,
+      "text": "System shall ensure that the V Mart website is user-friendly for non-technical users, regardless of its size.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.8034723997116089,
+      "true_label_probability": 0.8034723997116089,
+      "correct": true
+    },
+    {
+      "record_id": 86,
+      "text": "Map results should be clear and user-friendly, allowing selection of any pin with a single click.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.8338990807533264,
+      "true_label_probability": 0.8338990807533264,
+      "correct": true
+    },
+    {
+      "record_id": 87,
+      "text": "The Khan Academy platform shall be easy to use for students and teachers with varying levels of technical experience.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.8216863870620728,
+      "true_label_probability": 0.8216863870620728,
+      "correct": true
+    },
+    {
+      "record_id": 88,
+      "text": "The system shall have descriptive and easily understandable error messages.",
+      "true_label": "Usability",
+      "predicted_label": "Usability",
+      "confidence": 0.8143144845962524,
+      "true_label_probability": 0.8143144845962524,
+      "correct": true
+    }
+  ]
+}
