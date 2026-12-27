@@ -442,7 +442,7 @@ def train_model(
     # LOAD ORIGINAL TRAINING DATA
     original_train_records = load_json(
         DATA_DIR
-        / "nfr_category_train.json"
+        / "nfr_category_train_optimized_v4.json"
     )
 
 
@@ -590,7 +590,7 @@ def train_model(
     output_dir = (
         MODEL_OUTPUT_DIR
         / "nfr_category"
-        / f"{model_key}_balanced_augmented"
+        / f"{model_key}_optimized_v4"
     )
 
     output_dir.mkdir(
