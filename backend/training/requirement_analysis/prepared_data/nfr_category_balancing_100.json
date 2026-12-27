@@ -1,0 +1,2018 @@
+[
+  {
+    "text": "The customer portal shall maintain at least 99.1% availability during each published service period for scenario 1.",
+    "label": "Availability"
+  },
+  {
+    "text": "The booking service shall maintain at least 99.2% availability during each published service period for scenario 2.",
+    "label": "Availability"
+  },
+  {
+    "text": "The payment platform shall maintain at least 99.3% availability during each published service period for scenario 3.",
+    "label": "Availability"
+  },
+  {
+    "text": "The student system shall maintain at least 99.4% availability during each published service period for scenario 4.",
+    "label": "Availability"
+  },
+  {
+    "text": "The inventory system shall maintain at least 99.5% availability during each published service period for scenario 5.",
+    "label": "Availability"
+  },
+  {
+    "text": "The reporting service shall maintain at least 99.6% availability during each published service period for scenario 6.",
+    "label": "Availability"
+  },
+  {
+    "text": "The mobile backend shall maintain at least 99.7% availability during each published service period for scenario 7.",
+    "label": "Availability"
+  },
+  {
+    "text": "The order service shall maintain at least 99.8% availability during each published service period for scenario 8.",
+    "label": "Availability"
+  },
+  {
+    "text": "The employee portal shall maintain at least 99.9% availability during each published service period for scenario 9.",
+    "label": "Availability"
+  },
+  {
+    "text": "The public API shall maintain at least 99.0% availability during each published service period for scenario 10.",
+    "label": "Availability"
+  },
+  {
+    "text": "The billing system shall maintain at least 99.1% availability during each published service period for scenario 11.",
+    "label": "Availability"
+  },
+  {
+    "text": "The learning platform shall maintain at least 99.2% availability during each published service period for scenario 12.",
+    "label": "Availability"
+  },
+  {
+    "text": "The warehouse service shall maintain at least 99.3% availability during each published service period for scenario 13.",
+    "label": "Availability"
+  },
+  {
+    "text": "The authentication service shall maintain at least 99.4% availability during each published service period for scenario 14.",
+    "label": "Availability"
+  },
+  {
+    "text": "The analytics platform shall maintain at least 99.5% availability during each published service period for scenario 15.",
+    "label": "Availability"
+  },
+  {
+    "text": "The document service shall maintain at least 99.6% availability during each published service period for scenario 16.",
+    "label": "Availability"
+  },
+  {
+    "text": "The appointment system shall maintain at least 99.7% availability during each published service period for scenario 17.",
+    "label": "Availability"
+  },
+  {
+    "text": "The notification service shall maintain at least 99.8% availability during each published service period for scenario 18.",
+    "label": "Availability"
+  },
+  {
+    "text": "The e-commerce platform shall maintain at least 99.9% availability during each published service period for scenario 19.",
+    "label": "Availability"
+  },
+  {
+    "text": "The support portal shall maintain at least 99.0% availability during each published service period for scenario 20.",
+    "label": "Availability"
+  },
+  {
+    "text": "The customer portal shall maintain at least 99.1% availability during each published service period for scenario 21.",
+    "label": "Availability"
+  },
+  {
+    "text": "The booking service shall maintain at least 99.2% availability during each published service period for scenario 22.",
+    "label": "Availability"
+  },
+  {
+    "text": "The payment platform shall maintain at least 99.3% availability during each published service period for scenario 23.",
+    "label": "Availability"
+  },
+  {
+    "text": "The student system shall maintain at least 99.4% availability during each published service period for scenario 24.",
+    "label": "Availability"
+  },
+  {
+    "text": "The inventory system shall maintain at least 99.5% availability during each published service period for scenario 25.",
+    "label": "Availability"
+  },
+  {
+    "text": "The reporting service shall maintain at least 99.6% availability during each published service period for scenario 26.",
+    "label": "Availability"
+  },
+  {
+    "text": "The mobile backend shall maintain at least 99.7% availability during each published service period for scenario 27.",
+    "label": "Availability"
+  },
+  {
+    "text": "The order service shall maintain at least 99.8% availability during each published service period for scenario 28.",
+    "label": "Availability"
+  },
+  {
+    "text": "The employee portal shall maintain at least 99.9% availability during each published service period for scenario 29.",
+    "label": "Availability"
+  },
+  {
+    "text": "The public API shall maintain at least 99.0% availability during each published service period for scenario 30.",
+    "label": "Availability"
+  },
+  {
+    "text": "The billing system shall maintain at least 99.1% availability during each published service period for scenario 31.",
+    "label": "Availability"
+  },
+  {
+    "text": "The learning platform shall maintain at least 99.2% availability during each published service period for scenario 32.",
+    "label": "Availability"
+  },
+  {
+    "text": "The warehouse service shall maintain at least 99.3% availability during each published service period for scenario 33.",
+    "label": "Availability"
+  },
+  {
+    "text": "The authentication service shall maintain at least 99.4% availability during each published service period for scenario 34.",
+    "label": "Availability"
+  },
+  {
+    "text": "The analytics platform shall maintain at least 99.5% availability during each published service period for scenario 35.",
+    "label": "Availability"
+  },
+  {
+    "text": "The document service shall maintain at least 99.6% availability during each published service period for scenario 36.",
+    "label": "Availability"
+  },
+  {
+    "text": "The appointment system shall maintain at least 99.7% availability during each published service period for scenario 37.",
+    "label": "Availability"
+  },
+  {
+    "text": "The notification service shall maintain at least 99.8% availability during each published service period for scenario 38.",
+    "label": "Availability"
+  },
+  {
+    "text": "The e-commerce platform shall maintain at least 99.9% availability during each published service period for scenario 39.",
+    "label": "Availability"
+  },
+  {
+    "text": "The support portal shall maintain at least 99.0% availability during each published service period for scenario 40.",
+    "label": "Availability"
+  },
+  {
+    "text": "The customer portal shall maintain at least 99.1% availability during each published service period for scenario 41.",
+    "label": "Availability"
+  },
+  {
+    "text": "The booking service shall maintain at least 99.2% availability during each published service period for scenario 42.",
+    "label": "Availability"
+  },
+  {
+    "text": "The payment platform shall maintain at least 99.3% availability during each published service period for scenario 43.",
+    "label": "Availability"
+  },
+  {
+    "text": "The student system shall maintain at least 99.4% availability during each published service period for scenario 44.",
+    "label": "Availability"
+  },
+  {
+    "text": "The inventory system shall maintain at least 99.5% availability during each published service period for scenario 45.",
+    "label": "Availability"
+  },
+  {
+    "text": "The reporting service shall maintain at least 99.6% availability during each published service period for scenario 46.",
+    "label": "Availability"
+  },
+  {
+    "text": "The mobile backend shall maintain at least 99.7% availability during each published service period for scenario 47.",
+    "label": "Availability"
+  },
+  {
+    "text": "The order service shall maintain at least 99.8% availability during each published service period for scenario 48.",
+    "label": "Availability"
+  },
+  {
+    "text": "The employee portal shall maintain at least 99.9% availability during each published service period for scenario 49.",
+    "label": "Availability"
+  },
+  {
+    "text": "The public API shall maintain at least 99.0% availability during each published service period for scenario 50.",
+    "label": "Availability"
+  },
+  {
+    "text": "The customer portal shall automatically fail over to a standby instance for scenario 1.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The booking service shall resume from the last valid checkpoint for scenario 2.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The payment platform shall preserve committed transactions during a node failure for scenario 3.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The student system shall retry failed message delivery without losing the message for scenario 4.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The inventory system shall continue core operations when one noncritical component fails for scenario 5.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The reporting service shall restore service from the latest valid backup for scenario 6.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The mobile backend shall redirect requests away from unhealthy instances for scenario 7.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The order service shall recover interrupted jobs after a worker restart for scenario 8.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The employee portal shall retain pending requests during a temporary dependency outage for scenario 9.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The public API shall switch to a redundant storage or network path after failure for scenario 10.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The billing system shall automatically fail over to a standby instance for scenario 11.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The learning platform shall resume from the last valid checkpoint for scenario 12.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The warehouse service shall preserve committed transactions during a node failure for scenario 13.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The authentication service shall retry failed message delivery without losing the message for scenario 14.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The analytics platform shall continue core operations when one noncritical component fails for scenario 15.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The document service shall restore service from the latest valid backup for scenario 16.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The appointment system shall redirect requests away from unhealthy instances for scenario 17.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The notification service shall recover interrupted jobs after a worker restart for scenario 18.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The e-commerce platform shall retain pending requests during a temporary dependency outage for scenario 19.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The support portal shall switch to a redundant storage or network path after failure for scenario 20.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The customer portal shall automatically fail over to a standby instance for scenario 21.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The booking service shall resume from the last valid checkpoint for scenario 22.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The payment platform shall preserve committed transactions during a node failure for scenario 23.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The student system shall retry failed message delivery without losing the message for scenario 24.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The inventory system shall continue core operations when one noncritical component fails for scenario 25.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The reporting service shall restore service from the latest valid backup for scenario 26.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The mobile backend shall redirect requests away from unhealthy instances for scenario 27.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The order service shall recover interrupted jobs after a worker restart for scenario 28.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The employee portal shall retain pending requests during a temporary dependency outage for scenario 29.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The public API shall switch to a redundant storage or network path after failure for scenario 30.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The billing system shall automatically fail over to a standby instance for scenario 31.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The learning platform shall resume from the last valid checkpoint for scenario 32.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The warehouse service shall preserve committed transactions during a node failure for scenario 33.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The authentication service shall retry failed message delivery without losing the message for scenario 34.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The analytics platform shall continue core operations when one noncritical component fails for scenario 35.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The document service shall restore service from the latest valid backup for scenario 36.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The appointment system shall redirect requests away from unhealthy instances for scenario 37.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The notification service shall recover interrupted jobs after a worker restart for scenario 38.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The e-commerce platform shall retain pending requests during a temporary dependency outage for scenario 39.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The support portal shall switch to a redundant storage or network path after failure for scenario 40.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The customer portal shall automatically fail over to a standby instance for scenario 41.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The booking service shall resume from the last valid checkpoint for scenario 42.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The payment platform shall preserve committed transactions during a node failure for scenario 43.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The student system shall retry failed message delivery without losing the message for scenario 44.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The inventory system shall continue core operations when one noncritical component fails for scenario 45.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The reporting service shall restore service from the latest valid backup for scenario 46.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The mobile backend shall redirect requests away from unhealthy instances for scenario 47.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The order service shall recover interrupted jobs after a worker restart for scenario 48.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The employee portal shall retain pending requests during a temporary dependency outage for scenario 49.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The public API shall switch to a redundant storage or network path after failure for scenario 50.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The customer portal shall comply with applicable data-protection legislation for scenario 1.",
+    "label": "Legal"
+  },
+  {
+    "text": "The booking service shall retain required records for the statutory retention period for scenario 2.",
+    "label": "Legal"
+  },
+  {
+    "text": "The payment platform shall obtain user consent where legally required for scenario 3.",
+    "label": "Legal"
+  },
+  {
+    "text": "The student system shall support lawful personal-data access requests for scenario 4.",
+    "label": "Legal"
+  },
+  {
+    "text": "The inventory system shall comply with applicable electronic-transaction regulations for scenario 5.",
+    "label": "Legal"
+  },
+  {
+    "text": "The reporting service shall enforce third-party software licensing restrictions for scenario 6.",
+    "label": "Legal"
+  },
+  {
+    "text": "The mobile backend shall preserve audit records required by financial regulations for scenario 7.",
+    "label": "Legal"
+  },
+  {
+    "text": "The order service shall comply with applicable accessibility legislation for scenario 8.",
+    "label": "Legal"
+  },
+  {
+    "text": "The employee portal shall support legally required withdrawal of consent for scenario 9.",
+    "label": "Legal"
+  },
+  {
+    "text": "The public API shall comply with applicable records-management obligations for scenario 10.",
+    "label": "Legal"
+  },
+  {
+    "text": "The billing system shall comply with applicable data-protection legislation for scenario 11.",
+    "label": "Legal"
+  },
+  {
+    "text": "The learning platform shall retain required records for the statutory retention period for scenario 12.",
+    "label": "Legal"
+  },
+  {
+    "text": "The warehouse service shall obtain user consent where legally required for scenario 13.",
+    "label": "Legal"
+  },
+  {
+    "text": "The authentication service shall support lawful personal-data access requests for scenario 14.",
+    "label": "Legal"
+  },
+  {
+    "text": "The analytics platform shall comply with applicable electronic-transaction regulations for scenario 15.",
+    "label": "Legal"
+  },
+  {
+    "text": "The document service shall enforce third-party software licensing restrictions for scenario 16.",
+    "label": "Legal"
+  },
+  {
+    "text": "The appointment system shall preserve audit records required by financial regulations for scenario 17.",
+    "label": "Legal"
+  },
+  {
+    "text": "The notification service shall comply with applicable accessibility legislation for scenario 18.",
+    "label": "Legal"
+  },
+  {
+    "text": "The e-commerce platform shall support legally required withdrawal of consent for scenario 19.",
+    "label": "Legal"
+  },
+  {
+    "text": "The support portal shall comply with applicable records-management obligations for scenario 20.",
+    "label": "Legal"
+  },
+  {
+    "text": "The customer portal shall comply with applicable data-protection legislation for scenario 21.",
+    "label": "Legal"
+  },
+  {
+    "text": "The booking service shall retain required records for the statutory retention period for scenario 22.",
+    "label": "Legal"
+  },
+  {
+    "text": "The payment platform shall obtain user consent where legally required for scenario 23.",
+    "label": "Legal"
+  },
+  {
+    "text": "The student system shall support lawful personal-data access requests for scenario 24.",
+    "label": "Legal"
+  },
+  {
+    "text": "The inventory system shall comply with applicable electronic-transaction regulations for scenario 25.",
+    "label": "Legal"
+  },
+  {
+    "text": "The reporting service shall enforce third-party software licensing restrictions for scenario 26.",
+    "label": "Legal"
+  },
+  {
+    "text": "The mobile backend shall preserve audit records required by financial regulations for scenario 27.",
+    "label": "Legal"
+  },
+  {
+    "text": "The order service shall comply with applicable accessibility legislation for scenario 28.",
+    "label": "Legal"
+  },
+  {
+    "text": "The employee portal shall support legally required withdrawal of consent for scenario 29.",
+    "label": "Legal"
+  },
+  {
+    "text": "The public API shall comply with applicable records-management obligations for scenario 30.",
+    "label": "Legal"
+  },
+  {
+    "text": "The billing system shall comply with applicable data-protection legislation for scenario 31.",
+    "label": "Legal"
+  },
+  {
+    "text": "The learning platform shall retain required records for the statutory retention period for scenario 32.",
+    "label": "Legal"
+  },
+  {
+    "text": "The warehouse service shall obtain user consent where legally required for scenario 33.",
+    "label": "Legal"
+  },
+  {
+    "text": "The authentication service shall support lawful personal-data access requests for scenario 34.",
+    "label": "Legal"
+  },
+  {
+    "text": "The analytics platform shall comply with applicable electronic-transaction regulations for scenario 35.",
+    "label": "Legal"
+  },
+  {
+    "text": "The document service shall enforce third-party software licensing restrictions for scenario 36.",
+    "label": "Legal"
+  },
+  {
+    "text": "The appointment system shall preserve audit records required by financial regulations for scenario 37.",
+    "label": "Legal"
+  },
+  {
+    "text": "The notification service shall comply with applicable accessibility legislation for scenario 38.",
+    "label": "Legal"
+  },
+  {
+    "text": "The e-commerce platform shall support legally required withdrawal of consent for scenario 39.",
+    "label": "Legal"
+  },
+  {
+    "text": "The support portal shall comply with applicable records-management obligations for scenario 40.",
+    "label": "Legal"
+  },
+  {
+    "text": "The customer portal shall comply with applicable data-protection legislation for scenario 41.",
+    "label": "Legal"
+  },
+  {
+    "text": "The booking service shall retain required records for the statutory retention period for scenario 42.",
+    "label": "Legal"
+  },
+  {
+    "text": "The payment platform shall obtain user consent where legally required for scenario 43.",
+    "label": "Legal"
+  },
+  {
+    "text": "The student system shall support lawful personal-data access requests for scenario 44.",
+    "label": "Legal"
+  },
+  {
+    "text": "The inventory system shall comply with applicable electronic-transaction regulations for scenario 45.",
+    "label": "Legal"
+  },
+  {
+    "text": "The reporting service shall enforce third-party software licensing restrictions for scenario 46.",
+    "label": "Legal"
+  },
+  {
+    "text": "The mobile backend shall preserve audit records required by financial regulations for scenario 47.",
+    "label": "Legal"
+  },
+  {
+    "text": "The order service shall comply with applicable accessibility legislation for scenario 48.",
+    "label": "Legal"
+  },
+  {
+    "text": "The employee portal shall support legally required withdrawal of consent for scenario 49.",
+    "label": "Legal"
+  },
+  {
+    "text": "The public API shall comply with applicable records-management obligations for scenario 50.",
+    "label": "Legal"
+  },
+  {
+    "text": "The customer portal shall use a consistent color palette across all screens for scenario 1.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The booking service shall use approved corporate fonts and branding for scenario 2.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The payment platform shall present a clean and professional visual appearance for scenario 3.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The student system shall maintain consistent spacing and alignment for scenario 4.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The inventory system shall use a consistent icon style throughout the interface for scenario 5.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The reporting service shall use consistent visual treatment for buttons and controls for scenario 6.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The mobile backend shall follow the approved visual style guide for scenario 7.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The order service shall use consistent typography across pages for scenario 8.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The employee portal shall visually distinguish warnings, errors, and information messages for scenario 9.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The public API shall maintain a consistent theme across all major workflows for scenario 10.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The billing system shall use a consistent color palette across all screens for scenario 11.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The learning platform shall use approved corporate fonts and branding for scenario 12.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The warehouse service shall present a clean and professional visual appearance for scenario 13.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The authentication service shall maintain consistent spacing and alignment for scenario 14.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The analytics platform shall use a consistent icon style throughout the interface for scenario 15.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The document service shall use consistent visual treatment for buttons and controls for scenario 16.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The appointment system shall follow the approved visual style guide for scenario 17.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The notification service shall use consistent typography across pages for scenario 18.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The e-commerce platform shall visually distinguish warnings, errors, and information messages for scenario 19.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The support portal shall maintain a consistent theme across all major workflows for scenario 20.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The customer portal shall use a consistent color palette across all screens for scenario 21.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The booking service shall use approved corporate fonts and branding for scenario 22.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The payment platform shall present a clean and professional visual appearance for scenario 23.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The student system shall maintain consistent spacing and alignment for scenario 24.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The inventory system shall use a consistent icon style throughout the interface for scenario 25.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The reporting service shall use consistent visual treatment for buttons and controls for scenario 26.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The mobile backend shall follow the approved visual style guide for scenario 27.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The order service shall use consistent typography across pages for scenario 28.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The employee portal shall visually distinguish warnings, errors, and information messages for scenario 29.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The public API shall maintain a consistent theme across all major workflows for scenario 30.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The billing system shall use a consistent color palette across all screens for scenario 31.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The learning platform shall use approved corporate fonts and branding for scenario 32.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The warehouse service shall present a clean and professional visual appearance for scenario 33.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The authentication service shall maintain consistent spacing and alignment for scenario 34.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The analytics platform shall use a consistent icon style throughout the interface for scenario 35.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The document service shall use consistent visual treatment for buttons and controls for scenario 36.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The appointment system shall follow the approved visual style guide for scenario 37.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The notification service shall use consistent typography across pages for scenario 38.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The e-commerce platform shall visually distinguish warnings, errors, and information messages for scenario 39.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The support portal shall maintain a consistent theme across all major workflows for scenario 40.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The customer portal shall use a consistent color palette across all screens for scenario 41.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The booking service shall use approved corporate fonts and branding for scenario 42.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The payment platform shall present a clean and professional visual appearance for scenario 43.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The student system shall maintain consistent spacing and alignment for scenario 44.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The inventory system shall use a consistent icon style throughout the interface for scenario 45.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The reporting service shall use consistent visual treatment for buttons and controls for scenario 46.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The mobile backend shall follow the approved visual style guide for scenario 47.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The order service shall use consistent typography across pages for scenario 48.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The employee portal shall visually distinguish warnings, errors, and information messages for scenario 49.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The public API shall maintain a consistent theme across all major workflows for scenario 50.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The customer portal shall be divided into modules that can be modified independently for scenario 1.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The booking service shall externalize configuration so routine changes do not require source-code edits for scenario 2.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The payment platform shall use documented coding standards for scenario 3.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The student system shall support replacing individual components with minimal impact on others for scenario 4.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The inventory system shall maintain developer documentation for public interfaces for scenario 5.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The reporting service shall minimize duplicated business logic for scenario 6.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The mobile backend shall use clear module boundaries for scenario 7.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The order service shall include automated tests for critical modules for scenario 8.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The employee portal shall isolate vendor-specific logic behind adapters for scenario 9.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The public API shall support extension through well-defined interfaces for scenario 10.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The billing system shall be divided into modules that can be modified independently for scenario 11.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The learning platform shall externalize configuration so routine changes do not require source-code edits for scenario 12.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The warehouse service shall use documented coding standards for scenario 13.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The authentication service shall support replacing individual components with minimal impact on others for scenario 14.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The analytics platform shall maintain developer documentation for public interfaces for scenario 15.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The document service shall minimize duplicated business logic for scenario 16.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The appointment system shall use clear module boundaries for scenario 17.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The notification service shall include automated tests for critical modules for scenario 18.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The e-commerce platform shall isolate vendor-specific logic behind adapters for scenario 19.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The support portal shall support extension through well-defined interfaces for scenario 20.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The customer portal shall be divided into modules that can be modified independently for scenario 21.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The booking service shall externalize configuration so routine changes do not require source-code edits for scenario 22.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The payment platform shall use documented coding standards for scenario 23.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The student system shall support replacing individual components with minimal impact on others for scenario 24.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The inventory system shall maintain developer documentation for public interfaces for scenario 25.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The reporting service shall minimize duplicated business logic for scenario 26.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The mobile backend shall use clear module boundaries for scenario 27.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The order service shall include automated tests for critical modules for scenario 28.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The employee portal shall isolate vendor-specific logic behind adapters for scenario 29.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The public API shall support extension through well-defined interfaces for scenario 30.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The billing system shall be divided into modules that can be modified independently for scenario 31.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The learning platform shall externalize configuration so routine changes do not require source-code edits for scenario 32.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The warehouse service shall use documented coding standards for scenario 33.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The authentication service shall support replacing individual components with minimal impact on others for scenario 34.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The analytics platform shall maintain developer documentation for public interfaces for scenario 35.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The document service shall minimize duplicated business logic for scenario 36.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The appointment system shall use clear module boundaries for scenario 37.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The notification service shall include automated tests for critical modules for scenario 38.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The e-commerce platform shall isolate vendor-specific logic behind adapters for scenario 39.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The support portal shall support extension through well-defined interfaces for scenario 40.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The customer portal shall be divided into modules that can be modified independently for scenario 41.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The booking service shall externalize configuration so routine changes do not require source-code edits for scenario 42.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The payment platform shall use documented coding standards for scenario 43.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The student system shall support replacing individual components with minimal impact on others for scenario 44.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The inventory system shall maintain developer documentation for public interfaces for scenario 45.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The reporting service shall minimize duplicated business logic for scenario 46.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The mobile backend shall use clear module boundaries for scenario 47.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The order service shall include automated tests for critical modules for scenario 48.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The employee portal shall isolate vendor-specific logic behind adapters for scenario 49.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The public API shall support extension through well-defined interfaces for scenario 50.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The customer portal shall integrate with the approved enterprise identity provider for scenario 1.",
+    "label": "Operational"
+  },
+  {
+    "text": "The booking service shall send email through the organization SMTP service for scenario 2.",
+    "label": "Operational"
+  },
+  {
+    "text": "The payment platform shall publish operational events to the approved message broker for scenario 3.",
+    "label": "Operational"
+  },
+  {
+    "text": "The student system shall write logs to the centralized logging platform for scenario 4.",
+    "label": "Operational"
+  },
+  {
+    "text": "The inventory system shall send metrics to the enterprise monitoring service for scenario 5.",
+    "label": "Operational"
+  },
+  {
+    "text": "The reporting service shall exchange data with the external billing API for scenario 6.",
+    "label": "Operational"
+  },
+  {
+    "text": "The mobile backend shall run scheduled jobs through the enterprise scheduler for scenario 7.",
+    "label": "Operational"
+  },
+  {
+    "text": "The order service shall store documents in the approved document repository for scenario 8.",
+    "label": "Operational"
+  },
+  {
+    "text": "The employee portal shall use the corporate secrets-management service for scenario 9.",
+    "label": "Operational"
+  },
+  {
+    "text": "The public API shall synchronize reference data with the master-data service for scenario 10.",
+    "label": "Operational"
+  },
+  {
+    "text": "The billing system shall integrate with the approved enterprise identity provider for scenario 11.",
+    "label": "Operational"
+  },
+  {
+    "text": "The learning platform shall send email through the organization SMTP service for scenario 12.",
+    "label": "Operational"
+  },
+  {
+    "text": "The warehouse service shall publish operational events to the approved message broker for scenario 13.",
+    "label": "Operational"
+  },
+  {
+    "text": "The authentication service shall write logs to the centralized logging platform for scenario 14.",
+    "label": "Operational"
+  },
+  {
+    "text": "The analytics platform shall send metrics to the enterprise monitoring service for scenario 15.",
+    "label": "Operational"
+  },
+  {
+    "text": "The document service shall exchange data with the external billing API for scenario 16.",
+    "label": "Operational"
+  },
+  {
+    "text": "The appointment system shall run scheduled jobs through the enterprise scheduler for scenario 17.",
+    "label": "Operational"
+  },
+  {
+    "text": "The notification service shall store documents in the approved document repository for scenario 18.",
+    "label": "Operational"
+  },
+  {
+    "text": "The e-commerce platform shall use the corporate secrets-management service for scenario 19.",
+    "label": "Operational"
+  },
+  {
+    "text": "The support portal shall synchronize reference data with the master-data service for scenario 20.",
+    "label": "Operational"
+  },
+  {
+    "text": "The customer portal shall integrate with the approved enterprise identity provider for scenario 21.",
+    "label": "Operational"
+  },
+  {
+    "text": "The booking service shall send email through the organization SMTP service for scenario 22.",
+    "label": "Operational"
+  },
+  {
+    "text": "The payment platform shall publish operational events to the approved message broker for scenario 23.",
+    "label": "Operational"
+  },
+  {
+    "text": "The student system shall write logs to the centralized logging platform for scenario 24.",
+    "label": "Operational"
+  },
+  {
+    "text": "The inventory system shall send metrics to the enterprise monitoring service for scenario 25.",
+    "label": "Operational"
+  },
+  {
+    "text": "The reporting service shall exchange data with the external billing API for scenario 26.",
+    "label": "Operational"
+  },
+  {
+    "text": "The mobile backend shall run scheduled jobs through the enterprise scheduler for scenario 27.",
+    "label": "Operational"
+  },
+  {
+    "text": "The order service shall store documents in the approved document repository for scenario 28.",
+    "label": "Operational"
+  },
+  {
+    "text": "The employee portal shall use the corporate secrets-management service for scenario 29.",
+    "label": "Operational"
+  },
+  {
+    "text": "The public API shall synchronize reference data with the master-data service for scenario 30.",
+    "label": "Operational"
+  },
+  {
+    "text": "The billing system shall integrate with the approved enterprise identity provider for scenario 31.",
+    "label": "Operational"
+  },
+  {
+    "text": "The learning platform shall send email through the organization SMTP service for scenario 32.",
+    "label": "Operational"
+  },
+  {
+    "text": "The warehouse service shall publish operational events to the approved message broker for scenario 33.",
+    "label": "Operational"
+  },
+  {
+    "text": "The authentication service shall write logs to the centralized logging platform for scenario 34.",
+    "label": "Operational"
+  },
+  {
+    "text": "The analytics platform shall send metrics to the enterprise monitoring service for scenario 35.",
+    "label": "Operational"
+  },
+  {
+    "text": "The document service shall exchange data with the external billing API for scenario 36.",
+    "label": "Operational"
+  },
+  {
+    "text": "The appointment system shall run scheduled jobs through the enterprise scheduler for scenario 37.",
+    "label": "Operational"
+  },
+  {
+    "text": "The notification service shall store documents in the approved document repository for scenario 38.",
+    "label": "Operational"
+  },
+  {
+    "text": "The e-commerce platform shall use the corporate secrets-management service for scenario 39.",
+    "label": "Operational"
+  },
+  {
+    "text": "The support portal shall synchronize reference data with the master-data service for scenario 40.",
+    "label": "Operational"
+  },
+  {
+    "text": "The customer portal shall integrate with the approved enterprise identity provider for scenario 41.",
+    "label": "Operational"
+  },
+  {
+    "text": "The booking service shall send email through the organization SMTP service for scenario 42.",
+    "label": "Operational"
+  },
+  {
+    "text": "The payment platform shall publish operational events to the approved message broker for scenario 43.",
+    "label": "Operational"
+  },
+  {
+    "text": "The student system shall write logs to the centralized logging platform for scenario 44.",
+    "label": "Operational"
+  },
+  {
+    "text": "The inventory system shall send metrics to the enterprise monitoring service for scenario 45.",
+    "label": "Operational"
+  },
+  {
+    "text": "The reporting service shall exchange data with the external billing API for scenario 46.",
+    "label": "Operational"
+  },
+  {
+    "text": "The mobile backend shall run scheduled jobs through the enterprise scheduler for scenario 47.",
+    "label": "Operational"
+  },
+  {
+    "text": "The order service shall store documents in the approved document repository for scenario 48.",
+    "label": "Operational"
+  },
+  {
+    "text": "The employee portal shall use the corporate secrets-management service for scenario 49.",
+    "label": "Operational"
+  },
+  {
+    "text": "The public API shall synchronize reference data with the master-data service for scenario 50.",
+    "label": "Operational"
+  },
+  {
+    "text": "The customer portal shall return 95% of standard requests within 500 milliseconds for scenario 1.",
+    "label": "Performance"
+  },
+  {
+    "text": "The booking service shall complete standard searches within two seconds for scenario 2.",
+    "label": "Performance"
+  },
+  {
+    "text": "The payment platform shall load the main dashboard within three seconds for scenario 3.",
+    "label": "Performance"
+  },
+  {
+    "text": "The student system shall process at least 200 transactions per second under normal load for scenario 4.",
+    "label": "Performance"
+  },
+  {
+    "text": "The inventory system shall generate a standard report within ten seconds for scenario 5.",
+    "label": "Performance"
+  },
+  {
+    "text": "The reporting service shall acknowledge submitted requests within one second for scenario 6.",
+    "label": "Performance"
+  },
+  {
+    "text": "The mobile backend shall process 10,000 records within five minutes for scenario 7.",
+    "label": "Performance"
+  },
+  {
+    "text": "The order service shall display saved changes within two seconds for scenario 8.",
+    "label": "Performance"
+  },
+  {
+    "text": "The employee portal shall maintain average API latency below 800 milliseconds for scenario 9.",
+    "label": "Performance"
+  },
+  {
+    "text": "The public API shall complete authentication requests within two seconds for scenario 10.",
+    "label": "Performance"
+  },
+  {
+    "text": "The billing system shall return 95% of standard requests within 500 milliseconds for scenario 11.",
+    "label": "Performance"
+  },
+  {
+    "text": "The learning platform shall complete standard searches within two seconds for scenario 12.",
+    "label": "Performance"
+  },
+  {
+    "text": "The warehouse service shall load the main dashboard within three seconds for scenario 13.",
+    "label": "Performance"
+  },
+  {
+    "text": "The authentication service shall process at least 200 transactions per second under normal load for scenario 14.",
+    "label": "Performance"
+  },
+  {
+    "text": "The analytics platform shall generate a standard report within ten seconds for scenario 15.",
+    "label": "Performance"
+  },
+  {
+    "text": "The document service shall acknowledge submitted requests within one second for scenario 16.",
+    "label": "Performance"
+  },
+  {
+    "text": "The appointment system shall process 10,000 records within five minutes for scenario 17.",
+    "label": "Performance"
+  },
+  {
+    "text": "The notification service shall display saved changes within two seconds for scenario 18.",
+    "label": "Performance"
+  },
+  {
+    "text": "The e-commerce platform shall maintain average API latency below 800 milliseconds for scenario 19.",
+    "label": "Performance"
+  },
+  {
+    "text": "The support portal shall complete authentication requests within two seconds for scenario 20.",
+    "label": "Performance"
+  },
+  {
+    "text": "The customer portal shall return 95% of standard requests within 500 milliseconds for scenario 21.",
+    "label": "Performance"
+  },
+  {
+    "text": "The booking service shall complete standard searches within two seconds for scenario 22.",
+    "label": "Performance"
+  },
+  {
+    "text": "The payment platform shall load the main dashboard within three seconds for scenario 23.",
+    "label": "Performance"
+  },
+  {
+    "text": "The student system shall process at least 200 transactions per second under normal load for scenario 24.",
+    "label": "Performance"
+  },
+  {
+    "text": "The inventory system shall generate a standard report within ten seconds for scenario 25.",
+    "label": "Performance"
+  },
+  {
+    "text": "The reporting service shall acknowledge submitted requests within one second for scenario 26.",
+    "label": "Performance"
+  },
+  {
+    "text": "The mobile backend shall process 10,000 records within five minutes for scenario 27.",
+    "label": "Performance"
+  },
+  {
+    "text": "The order service shall display saved changes within two seconds for scenario 28.",
+    "label": "Performance"
+  },
+  {
+    "text": "The employee portal shall maintain average API latency below 800 milliseconds for scenario 29.",
+    "label": "Performance"
+  },
+  {
+    "text": "The public API shall complete authentication requests within two seconds for scenario 30.",
+    "label": "Performance"
+  },
+  {
+    "text": "The billing system shall return 95% of standard requests within 500 milliseconds for scenario 31.",
+    "label": "Performance"
+  },
+  {
+    "text": "The learning platform shall complete standard searches within two seconds for scenario 32.",
+    "label": "Performance"
+  },
+  {
+    "text": "The warehouse service shall load the main dashboard within three seconds for scenario 33.",
+    "label": "Performance"
+  },
+  {
+    "text": "The authentication service shall process at least 200 transactions per second under normal load for scenario 34.",
+    "label": "Performance"
+  },
+  {
+    "text": "The analytics platform shall generate a standard report within ten seconds for scenario 35.",
+    "label": "Performance"
+  },
+  {
+    "text": "The document service shall acknowledge submitted requests within one second for scenario 36.",
+    "label": "Performance"
+  },
+  {
+    "text": "The appointment system shall process 10,000 records within five minutes for scenario 37.",
+    "label": "Performance"
+  },
+  {
+    "text": "The notification service shall display saved changes within two seconds for scenario 38.",
+    "label": "Performance"
+  },
+  {
+    "text": "The e-commerce platform shall maintain average API latency below 800 milliseconds for scenario 39.",
+    "label": "Performance"
+  },
+  {
+    "text": "The support portal shall complete authentication requests within two seconds for scenario 40.",
+    "label": "Performance"
+  },
+  {
+    "text": "The customer portal shall return 95% of standard requests within 500 milliseconds for scenario 41.",
+    "label": "Performance"
+  },
+  {
+    "text": "The booking service shall complete standard searches within two seconds for scenario 42.",
+    "label": "Performance"
+  },
+  {
+    "text": "The payment platform shall load the main dashboard within three seconds for scenario 43.",
+    "label": "Performance"
+  },
+  {
+    "text": "The student system shall process at least 200 transactions per second under normal load for scenario 44.",
+    "label": "Performance"
+  },
+  {
+    "text": "The inventory system shall generate a standard report within ten seconds for scenario 45.",
+    "label": "Performance"
+  },
+  {
+    "text": "The reporting service shall acknowledge submitted requests within one second for scenario 46.",
+    "label": "Performance"
+  },
+  {
+    "text": "The mobile backend shall process 10,000 records within five minutes for scenario 47.",
+    "label": "Performance"
+  },
+  {
+    "text": "The order service shall display saved changes within two seconds for scenario 48.",
+    "label": "Performance"
+  },
+  {
+    "text": "The employee portal shall maintain average API latency below 800 milliseconds for scenario 49.",
+    "label": "Performance"
+  },
+  {
+    "text": "The public API shall complete authentication requests within two seconds for scenario 50.",
+    "label": "Performance"
+  },
+  {
+    "text": "The customer portal shall run on both Windows and Linux operating systems for scenario 1.",
+    "label": "Portability"
+  },
+  {
+    "text": "The booking service shall support deployment on both on-premises and cloud environments for scenario 2.",
+    "label": "Portability"
+  },
+  {
+    "text": "The payment platform shall operate on current Chrome, Firefox, Edge, and Safari browsers for scenario 3.",
+    "label": "Portability"
+  },
+  {
+    "text": "The student system shall run on supported x86-64 and ARM64 architectures for scenario 4.",
+    "label": "Portability"
+  },
+  {
+    "text": "The inventory system shall support migration between supported cloud providers without business-logic changes for scenario 5.",
+    "label": "Portability"
+  },
+  {
+    "text": "The reporting service shall operate on both Android and iOS platforms for scenario 6.",
+    "label": "Portability"
+  },
+  {
+    "text": "The mobile backend shall support deployment in virtual-machine and container environments for scenario 7.",
+    "label": "Portability"
+  },
+  {
+    "text": "The order service shall avoid dependencies on a single operating system for scenario 8.",
+    "label": "Portability"
+  },
+  {
+    "text": "The employee portal shall support both PostgreSQL and MySQL through configurable drivers for scenario 9.",
+    "label": "Portability"
+  },
+  {
+    "text": "The public API shall operate across supported desktop operating environments for scenario 10.",
+    "label": "Portability"
+  },
+  {
+    "text": "The billing system shall run on both Windows and Linux operating systems for scenario 11.",
+    "label": "Portability"
+  },
+  {
+    "text": "The learning platform shall support deployment on both on-premises and cloud environments for scenario 12.",
+    "label": "Portability"
+  },
+  {
+    "text": "The warehouse service shall operate on current Chrome, Firefox, Edge, and Safari browsers for scenario 13.",
+    "label": "Portability"
+  },
+  {
+    "text": "The authentication service shall run on supported x86-64 and ARM64 architectures for scenario 14.",
+    "label": "Portability"
+  },
+  {
+    "text": "The analytics platform shall support migration between supported cloud providers without business-logic changes for scenario 15.",
+    "label": "Portability"
+  },
+  {
+    "text": "The document service shall operate on both Android and iOS platforms for scenario 16.",
+    "label": "Portability"
+  },
+  {
+    "text": "The appointment system shall support deployment in virtual-machine and container environments for scenario 17.",
+    "label": "Portability"
+  },
+  {
+    "text": "The notification service shall avoid dependencies on a single operating system for scenario 18.",
+    "label": "Portability"
+  },
+  {
+    "text": "The e-commerce platform shall support both PostgreSQL and MySQL through configurable drivers for scenario 19.",
+    "label": "Portability"
+  },
+  {
+    "text": "The support portal shall operate across supported desktop operating environments for scenario 20.",
+    "label": "Portability"
+  },
+  {
+    "text": "The customer portal shall run on both Windows and Linux operating systems for scenario 21.",
+    "label": "Portability"
+  },
+  {
+    "text": "The booking service shall support deployment on both on-premises and cloud environments for scenario 22.",
+    "label": "Portability"
+  },
+  {
+    "text": "The payment platform shall operate on current Chrome, Firefox, Edge, and Safari browsers for scenario 23.",
+    "label": "Portability"
+  },
+  {
+    "text": "The student system shall run on supported x86-64 and ARM64 architectures for scenario 24.",
+    "label": "Portability"
+  },
+  {
+    "text": "The inventory system shall support migration between supported cloud providers without business-logic changes for scenario 25.",
+    "label": "Portability"
+  },
+  {
+    "text": "The reporting service shall operate on both Android and iOS platforms for scenario 26.",
+    "label": "Portability"
+  },
+  {
+    "text": "The mobile backend shall support deployment in virtual-machine and container environments for scenario 27.",
+    "label": "Portability"
+  },
+  {
+    "text": "The order service shall avoid dependencies on a single operating system for scenario 28.",
+    "label": "Portability"
+  },
+  {
+    "text": "The employee portal shall support both PostgreSQL and MySQL through configurable drivers for scenario 29.",
+    "label": "Portability"
+  },
+  {
+    "text": "The public API shall operate across supported desktop operating environments for scenario 30.",
+    "label": "Portability"
+  },
+  {
+    "text": "The billing system shall run on both Windows and Linux operating systems for scenario 31.",
+    "label": "Portability"
+  },
+  {
+    "text": "The learning platform shall support deployment on both on-premises and cloud environments for scenario 32.",
+    "label": "Portability"
+  },
+  {
+    "text": "The warehouse service shall operate on current Chrome, Firefox, Edge, and Safari browsers for scenario 33.",
+    "label": "Portability"
+  },
+  {
+    "text": "The authentication service shall run on supported x86-64 and ARM64 architectures for scenario 34.",
+    "label": "Portability"
+  },
+  {
+    "text": "The analytics platform shall support migration between supported cloud providers without business-logic changes for scenario 35.",
+    "label": "Portability"
+  },
+  {
+    "text": "The document service shall operate on both Android and iOS platforms for scenario 36.",
+    "label": "Portability"
+  },
+  {
+    "text": "The appointment system shall support deployment in virtual-machine and container environments for scenario 37.",
+    "label": "Portability"
+  },
+  {
+    "text": "The notification service shall avoid dependencies on a single operating system for scenario 38.",
+    "label": "Portability"
+  },
+  {
+    "text": "The e-commerce platform shall support both PostgreSQL and MySQL through configurable drivers for scenario 39.",
+    "label": "Portability"
+  },
+  {
+    "text": "The support portal shall operate across supported desktop operating environments for scenario 40.",
+    "label": "Portability"
+  },
+  {
+    "text": "The customer portal shall run on both Windows and Linux operating systems for scenario 41.",
+    "label": "Portability"
+  },
+  {
+    "text": "The booking service shall support deployment on both on-premises and cloud environments for scenario 42.",
+    "label": "Portability"
+  },
+  {
+    "text": "The payment platform shall operate on current Chrome, Firefox, Edge, and Safari browsers for scenario 43.",
+    "label": "Portability"
+  },
+  {
+    "text": "The student system shall run on supported x86-64 and ARM64 architectures for scenario 44.",
+    "label": "Portability"
+  },
+  {
+    "text": "The inventory system shall support migration between supported cloud providers without business-logic changes for scenario 45.",
+    "label": "Portability"
+  },
+  {
+    "text": "The reporting service shall operate on both Android and iOS platforms for scenario 46.",
+    "label": "Portability"
+  },
+  {
+    "text": "The mobile backend shall support deployment in virtual-machine and container environments for scenario 47.",
+    "label": "Portability"
+  },
+  {
+    "text": "The order service shall avoid dependencies on a single operating system for scenario 48.",
+    "label": "Portability"
+  },
+  {
+    "text": "The employee portal shall support both PostgreSQL and MySQL through configurable drivers for scenario 49.",
+    "label": "Portability"
+  },
+  {
+    "text": "The public API shall operate across supported desktop operating environments for scenario 50.",
+    "label": "Portability"
+  },
+  {
+    "text": "The customer portal shall support at least 5,000 concurrent users for scenario 1.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The booking service shall scale to 20,000 concurrent sessions during peak periods for scenario 2.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The payment platform shall support doubling transaction volume without architectural redesign for scenario 3.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The student system shall allow additional application instances to be added as demand grows for scenario 4.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The inventory system shall support horizontal scaling across multiple server nodes for scenario 5.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The reporting service shall handle a fivefold increase in registered users for scenario 6.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The mobile backend shall support at least 10,000 concurrent API connections for scenario 7.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The order service shall allow worker capacity to increase as queue volume grows for scenario 8.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The employee portal shall support growth to one million stored customer records for scenario 9.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The public API shall support workload distribution across multiple processing nodes for scenario 10.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The billing system shall support at least 5,000 concurrent users for scenario 11.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The learning platform shall scale to 20,000 concurrent sessions during peak periods for scenario 12.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The warehouse service shall support doubling transaction volume without architectural redesign for scenario 13.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The authentication service shall allow additional application instances to be added as demand grows for scenario 14.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The analytics platform shall support horizontal scaling across multiple server nodes for scenario 15.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The document service shall handle a fivefold increase in registered users for scenario 16.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The appointment system shall support at least 10,000 concurrent API connections for scenario 17.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The notification service shall allow worker capacity to increase as queue volume grows for scenario 18.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The e-commerce platform shall support growth to one million stored customer records for scenario 19.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The support portal shall support workload distribution across multiple processing nodes for scenario 20.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The customer portal shall support at least 5,000 concurrent users for scenario 21.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The booking service shall scale to 20,000 concurrent sessions during peak periods for scenario 22.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The payment platform shall support doubling transaction volume without architectural redesign for scenario 23.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The student system shall allow additional application instances to be added as demand grows for scenario 24.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The inventory system shall support horizontal scaling across multiple server nodes for scenario 25.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The reporting service shall handle a fivefold increase in registered users for scenario 26.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The mobile backend shall support at least 10,000 concurrent API connections for scenario 27.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The order service shall allow worker capacity to increase as queue volume grows for scenario 28.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The employee portal shall support growth to one million stored customer records for scenario 29.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The public API shall support workload distribution across multiple processing nodes for scenario 30.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The billing system shall support at least 5,000 concurrent users for scenario 31.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The learning platform shall scale to 20,000 concurrent sessions during peak periods for scenario 32.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The warehouse service shall support doubling transaction volume without architectural redesign for scenario 33.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The authentication service shall allow additional application instances to be added as demand grows for scenario 34.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The analytics platform shall support horizontal scaling across multiple server nodes for scenario 35.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The document service shall handle a fivefold increase in registered users for scenario 36.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The appointment system shall support at least 10,000 concurrent API connections for scenario 37.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The notification service shall allow worker capacity to increase as queue volume grows for scenario 38.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The e-commerce platform shall support growth to one million stored customer records for scenario 39.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The support portal shall support workload distribution across multiple processing nodes for scenario 40.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The customer portal shall support at least 5,000 concurrent users for scenario 41.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The booking service shall scale to 20,000 concurrent sessions during peak periods for scenario 42.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The payment platform shall support doubling transaction volume without architectural redesign for scenario 43.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The student system shall allow additional application instances to be added as demand grows for scenario 44.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The inventory system shall support horizontal scaling across multiple server nodes for scenario 45.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The reporting service shall handle a fivefold increase in registered users for scenario 46.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The mobile backend shall support at least 10,000 concurrent API connections for scenario 47.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The order service shall allow worker capacity to increase as queue volume grows for scenario 48.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The employee portal shall support growth to one million stored customer records for scenario 49.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The public API shall support workload distribution across multiple processing nodes for scenario 50.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The customer portal shall require multi-factor authentication for administrator accounts for scenario 1.",
+    "label": "Security"
+  },
+  {
+    "text": "The booking service shall encrypt sensitive data at rest for scenario 2.",
+    "label": "Security"
+  },
+  {
+    "text": "The payment platform shall encrypt sensitive data in transit for scenario 3.",
+    "label": "Security"
+  },
+  {
+    "text": "The student system shall enforce role-based access control for scenario 4.",
+    "label": "Security"
+  },
+  {
+    "text": "The inventory system shall lock accounts after repeated failed login attempts for scenario 5.",
+    "label": "Security"
+  },
+  {
+    "text": "The reporting service shall store passwords only as salted cryptographic hashes for scenario 6.",
+    "label": "Security"
+  },
+  {
+    "text": "The mobile backend shall record security-relevant authentication events for scenario 7.",
+    "label": "Security"
+  },
+  {
+    "text": "The order service shall expire inactive authenticated sessions for scenario 8.",
+    "label": "Security"
+  },
+  {
+    "text": "The employee portal shall restrict administrative functions to authorized roles for scenario 9.",
+    "label": "Security"
+  },
+  {
+    "text": "The public API shall prevent users from accessing records belonging to unauthorized accounts for scenario 10.",
+    "label": "Security"
+  },
+  {
+    "text": "The billing system shall require multi-factor authentication for administrator accounts for scenario 11.",
+    "label": "Security"
+  },
+  {
+    "text": "The learning platform shall encrypt sensitive data at rest for scenario 12.",
+    "label": "Security"
+  },
+  {
+    "text": "The warehouse service shall encrypt sensitive data in transit for scenario 13.",
+    "label": "Security"
+  },
+  {
+    "text": "The authentication service shall enforce role-based access control for scenario 14.",
+    "label": "Security"
+  },
+  {
+    "text": "The customer portal shall allow first-time users to complete the primary workflow without external assistance for scenario 1.",
+    "label": "Usability"
+  },
+  {
+    "text": "The booking service shall provide clear validation messages for invalid input for scenario 2.",
+    "label": "Usability"
+  },
+  {
+    "text": "The payment platform shall allow users to reach any primary function within three interactions for scenario 3.",
+    "label": "Usability"
+  },
+  {
+    "text": "The student system shall provide contextual help for complex fields for scenario 4.",
+    "label": "Usability"
+  },
+  {
+    "text": "The inventory system shall use terminology understandable to the intended user group for scenario 5.",
+    "label": "Usability"
+  },
+  {
+    "text": "The reporting service shall provide clear confirmation after successful actions for scenario 6.",
+    "label": "Usability"
+  },
+  {
+    "text": "The mobile backend shall allow users to recover from common input errors without restarting the workflow for scenario 7.",
+    "label": "Usability"
+  },
+  {
+    "text": "The order service shall provide descriptive labels for primary controls for scenario 8.",
+    "label": "Usability"
+  },
+  {
+    "text": "The employee portal shall minimize the number of steps required for common tasks for scenario 9.",
+    "label": "Usability"
+  },
+  {
+    "text": "The public API shall provide understandable error messages instead of technical codes for scenario 10.",
+    "label": "Usability"
+  },
+  {
+    "text": "The billing system shall allow first-time users to complete the primary workflow without external assistance for scenario 11.",
+    "label": "Usability"
+  },
+  {
+    "text": "The learning platform shall provide clear validation messages for invalid input for scenario 12.",
+    "label": "Usability"
+  },
+  {
+    "text": "The warehouse service shall allow users to reach any primary function within three interactions for scenario 13.",
+    "label": "Usability"
+  },
+  {
+    "text": "The authentication service shall provide contextual help for complex fields for scenario 14.",
+    "label": "Usability"
+  },
+  {
+    "text": "The analytics platform shall use terminology understandable to the intended user group for scenario 15.",
+    "label": "Usability"
+  },
+  {
+    "text": "The document service shall provide clear confirmation after successful actions for scenario 16.",
+    "label": "Usability"
+  },
+  {
+    "text": "The appointment system shall allow users to recover from common input errors without restarting the workflow for scenario 17.",
+    "label": "Usability"
+  },
+  {
+    "text": "The notification service shall provide descriptive labels for primary controls for scenario 18.",
+    "label": "Usability"
+  },
+  {
+    "text": "The e-commerce platform shall minimize the number of steps required for common tasks for scenario 19.",
+    "label": "Usability"
+  },
+  {
+    "text": "The support portal shall provide understandable error messages instead of technical codes for scenario 20.",
+    "label": "Usability"
+  },
+  {
+    "text": "The customer portal shall allow first-time users to complete the primary workflow without external assistance for scenario 21.",
+    "label": "Usability"
+  },
+  {
+    "text": "The booking service shall provide clear validation messages for invalid input for scenario 22.",
+    "label": "Usability"
+  },
+  {
+    "text": "The payment platform shall allow users to reach any primary function within three interactions for scenario 23.",
+    "label": "Usability"
+  },
+  {
+    "text": "The student system shall provide contextual help for complex fields for scenario 24.",
+    "label": "Usability"
+  },
+  {
+    "text": "The inventory system shall use terminology understandable to the intended user group for scenario 25.",
+    "label": "Usability"
+  },
+  {
+    "text": "The reporting service shall provide clear confirmation after successful actions for scenario 26.",
+    "label": "Usability"
+  },
+  {
+    "text": "The mobile backend shall allow users to recover from common input errors without restarting the workflow for scenario 27.",
+    "label": "Usability"
+  },
+  {
+    "text": "The order service shall provide descriptive labels for primary controls for scenario 28.",
+    "label": "Usability"
+  },
+  {
+    "text": "The employee portal shall minimize the number of steps required for common tasks for scenario 29.",
+    "label": "Usability"
+  },
+  {
+    "text": "The public API shall provide understandable error messages instead of technical codes for scenario 30.",
+    "label": "Usability"
+  },
+  {
+    "text": "The billing system shall allow first-time users to complete the primary workflow without external assistance for scenario 31.",
+    "label": "Usability"
+  },
+  {
+    "text": "The learning platform shall provide clear validation messages for invalid input for scenario 32.",
+    "label": "Usability"
+  },
+  {
+    "text": "The warehouse service shall allow users to reach any primary function within three interactions for scenario 33.",
+    "label": "Usability"
+  },
+  {
+    "text": "The authentication service shall provide contextual help for complex fields for scenario 34.",
+    "label": "Usability"
+  },
+  {
+    "text": "The analytics platform shall use terminology understandable to the intended user group for scenario 35.",
+    "label": "Usability"
+  },
+  {
+    "text": "The document service shall provide clear confirmation after successful actions for scenario 36.",
+    "label": "Usability"
+  },
+  {
+    "text": "The appointment system shall allow users to recover from common input errors without restarting the workflow for scenario 37.",
+    "label": "Usability"
+  },
+  {
+    "text": "The notification service shall provide descriptive labels for primary controls for scenario 38.",
+    "label": "Usability"
+  },
+  {
+    "text": "The e-commerce platform shall minimize the number of steps required for common tasks for scenario 39.",
+    "label": "Usability"
+  },
+  {
+    "text": "The support portal shall provide understandable error messages instead of technical codes for scenario 40.",
+    "label": "Usability"
+  }
+]

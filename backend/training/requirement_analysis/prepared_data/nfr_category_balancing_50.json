@@ -1,0 +1,978 @@
+[
+  {
+    "text": "The system shall maintain 99.9% uptime during each calendar month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The application shall remain available to users 24 hours a day, seven days a week.",
+    "label": "Availability"
+  },
+  {
+    "text": "The customer portal shall remain accessible at least 99.5% of scheduled service hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The booking service shall remain available during normal business hours from 08:00 to 18:00.",
+    "label": "Availability"
+  },
+  {
+    "text": "The platform shall remain available every day of the year except during announced maintenance.",
+    "label": "Availability"
+  },
+  {
+    "text": "The payment service shall remain available at least 99.9% of each month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The student portal shall remain available from 06:00 until 23:00 every day.",
+    "label": "Availability"
+  },
+  {
+    "text": "The monitoring dashboard shall remain available continuously during production operations.",
+    "label": "Availability"
+  },
+  {
+    "text": "The online store shall maintain 99.99% availability during promotional campaigns.",
+    "label": "Availability"
+  },
+  {
+    "text": "The authentication service shall remain reachable at least 99.95% of each month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The mobile backend shall remain available at least 99.9% of the time.",
+    "label": "Availability"
+  },
+  {
+    "text": "The reservation platform shall remain available throughout weekends and public holidays.",
+    "label": "Availability"
+  },
+  {
+    "text": "The employee portal shall remain available from 05:00 to 23:59 on working days.",
+    "label": "Availability"
+  },
+  {
+    "text": "The production environment shall remain available for user access at least 99.9% of scheduled time.",
+    "label": "Availability"
+  },
+  {
+    "text": "The order management service shall remain available throughout warehouse operating hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall limit unplanned downtime to no more than 30 minutes per month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The service shall limit scheduled maintenance downtime to four hours per month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The application shall not experience more than two hours of total downtime per quarter.",
+    "label": "Availability"
+  },
+  {
+    "text": "The service shall remain accessible during peak business periods without planned outages.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall meet a monthly availability target of 99.8%.",
+    "label": "Availability"
+  },
+  {
+    "text": "The customer support portal shall remain accessible outside office hours for self-service use.",
+    "label": "Availability"
+  },
+  {
+    "text": "The service shall remain available continuously during end-of-month financial processing.",
+    "label": "Availability"
+  },
+  {
+    "text": "The application shall provide uninterrupted access during examination registration periods.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall keep the public website available at least 99.95% of the year.",
+    "label": "Availability"
+  },
+  {
+    "text": "The application shall provide service availability on all weekdays between 07:00 and 22:00.",
+    "label": "Availability"
+  },
+  {
+    "text": "The cloud-hosted platform shall achieve at least 99.9% service availability each billing month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The API service shall be available 99.95% of the time excluding approved maintenance windows.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall provide continuous access during all published service hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The service shall remain accessible for at least 23 hours and 55 minutes each day.",
+    "label": "Availability"
+  },
+  {
+    "text": "The public portal shall remain available during all published customer-service hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall continue processing requests if one application server fails.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall automatically switch to a standby database when the primary database becomes unavailable.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall recover its last consistent state after an unexpected shutdown.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall preserve committed transactions during a server failure.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall automatically restart failed background services without manual intervention.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall continue operating when one node in the cluster is offline.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall retry failed message deliveries without losing the original message.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall restore user sessions after a temporary service interruption.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall use redundant storage so that a single disk failure does not stop service.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall fail over to a secondary service instance when the active instance crashes.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall recover queued jobs after a worker process terminates unexpectedly.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The database layer shall maintain service when one replica becomes unavailable.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall preserve unsent form data if the network connection is temporarily lost.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall resume processing from the last successful checkpoint after failure.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall continue accepting read requests if a noncritical reporting component fails.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall isolate a failed microservice so that unrelated services continue operating.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall automatically reconnect to the database after a temporary connection failure.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall recover in-progress file transfers after a brief network outage.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall retain messages until a temporarily unavailable consumer becomes operational again.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall redirect traffic away from unhealthy server instances automatically.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall preserve audit records even if the main application process crashes.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall continue core operations when an optional notification service is unavailable.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall maintain a secondary copy of critical configuration for recovery after corruption.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall restore business data from the most recent valid backup following data-store failure.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall detect failed jobs and reschedule them automatically.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall prevent a single component failure from causing complete system shutdown.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall retain user preferences after an application crash and restart.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall continue serving cached content when the upstream content service fails.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall recover automatically from temporary loss of connectivity to an external service.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall roll back incomplete transactions when a processing failure occurs.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall use redundant network paths so that one network-link failure does not interrupt service.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall automatically replace an unhealthy container instance with a healthy instance.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall maintain data consistency when a worker node fails during processing.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall restart interrupted scheduled tasks from a safe recovery point.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall continue critical operations if a noncritical logging service fails.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall retain pending requests during a brief dependency outage and process them after recovery.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall comply with General Data Protection Regulation when handling personal data processing.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with applicable national data protection legislation when handling storage and processing of customer information.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with software licensing terms when handling third-party components.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with applicable electronic transaction legislation when handling online contracts.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with consumer-protection requirements when handling online purchases.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with employment-record regulations when handling employee records.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with accessibility legislation when handling digital services.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with copyright and intellectual-property restrictions when handling licensed content.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with health-data regulations when handling health-related personal data.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with electronic invoicing regulations when handling financial invoices.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with records-management legislation when handling business records.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with customer identity verification regulations when handling regulated customer onboarding.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with cross-border data-transfer regulations when handling personal data transfers.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with financial reporting regulations when handling regulated transaction reporting.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with data-breach notification laws when handling security incidents.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with consumer refund laws when handling customer refunds.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with tax-record retention laws when handling tax-related records.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with payment regulations when handling payment-card information.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with privacy-notice requirements when handling collection of personal information.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall retain financial records for the legally required retention period.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall obtain user consent before processing personal data where consent is legally required.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall support lawful data deletion requests.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall display the current end-user license agreement before first use.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall record user acceptance of legally binding terms and conditions.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall maintain audit records required by financial regulations.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall enforce age restrictions required by law for regulated content.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall preserve records needed for legally mandated external audits.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall not distribute licensed media outside territories permitted by the license agreement.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall support lawful requests for access to personal data.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall ensure mandatory legal disclaimers are displayed where required.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall comply with contractual data-residency obligations for customer records.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall preserve audit trails required by industry regulations.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall enforce licensing restrictions for third-party digital content.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall support legally required withdrawal of user consent.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall store legally required evidence of user acceptance of service terms.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall respect license-expiration conditions for externally licensed content.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall retain transaction evidence for the period required by applicable law.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with statutory requirements governing retention of payroll records.",
+    "label": "Legal"
+  },
+  {
+    "text": "The user interface shall use a consistent color palette across all screens.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall use the organization’s approved fonts and visual branding.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The dashboard shall present a clean and professional visual appearance.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The website shall use consistent spacing and alignment across pages.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The interface shall follow the corporate visual style guide.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall use the approved company logo in the header.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "Primary action buttons shall use a visually consistent style throughout the system.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The website shall maintain consistent icon styles across all modules.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The interface shall use the approved brand colors for navigation elements.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall present forms using a consistent visual layout.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The dashboard shall use clear visual grouping for related information.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system shall maintain consistent typography across desktop and mobile views.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The website shall use a modern visual design appropriate for a professional audience.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The interface shall visually distinguish warnings, errors, and informational messages.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall use consistent border, shadow, and card styles throughout the user interface.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The login page shall match the visual identity of the organization.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system shall use visually consistent charts and legends across reports.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The interface shall avoid unnecessary decorative elements that reduce visual clarity.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall preserve the same visual theme across all major workflows.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The website shall use a responsive layout that preserves the intended visual hierarchy.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The user interface shall maintain consistent visual treatment for selected, disabled, and active controls.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall be organized into modules that can be modified independently.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Business rules shall be configurable without changing unrelated source code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall use documented coding standards for all maintained source code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall allow individual components to be replaced with minimal impact on other components.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Configuration values shall be externalized so routine changes do not require source-code modification.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The codebase shall include developer documentation for major modules and interfaces.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall support adding new business rules without redesigning the entire application.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall use clear module boundaries to simplify future changes.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The source code shall use consistent naming conventions to improve maintainability.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall include automated tests for critical modules to support safe code changes.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall allow new notification channels to be added without modifying core business logic.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Database access logic shall be isolated so persistence changes affect a limited part of the codebase.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall separate presentation logic from business logic to simplify maintenance.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall provide configuration files for environment-specific settings.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The source code shall be stored in version control with traceable change history.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall include clear technical documentation for deployment and maintenance procedures.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall minimize duplicated business logic across modules.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The codebase shall be structured so defects can be isolated to specific components.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall support extension through well-defined interfaces.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall allow report templates to be changed without modifying transaction-processing logic.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The source code shall include comments for complex business rules that are not self-explanatory.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall support updating one service without requiring changes to unrelated services.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall use centralized configuration management for maintainable operational changes.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The codebase shall use reusable components for functionality shared by multiple modules.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall support adding new data fields with minimal changes to existing modules.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall provide migration scripts for controlled database schema changes.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall maintain backward-compatible interfaces where practical to reduce maintenance impact.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall expose clear error logs that help developers diagnose defects.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The codebase shall include dependency documentation to simplify future upgrades.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall support feature toggles so new features can be enabled without major code restructuring.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall use automated static analysis to identify maintainability issues in source code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall allow scheduled business parameters to be changed through configuration rather than code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application architecture shall support replacing external integrations with minimal changes to internal modules.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall maintain up-to-date developer documentation whenever public interfaces change.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall communicate with the external billing system through a REST interface.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall send email notifications through the organization’s SMTP server.",
+    "label": "Operational"
+  },
+  {
+    "text": "The application shall run within the approved containerized production environment.",
+    "label": "Operational"
+  },
+  {
+    "text": "The platform shall integrate with the corporate identity provider for user authentication.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall exchange data with the warehouse system once every hour.",
+    "label": "Operational"
+  },
+  {
+    "text": "The application shall support deployment to the organization’s approved cloud environment.",
+    "label": "Operational"
+  },
+  {
+    "text": "The service shall consume customer records from the existing enterprise message queue.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall export operational reports to the organization’s shared file repository.",
+    "label": "Operational"
+  },
+  {
+    "text": "The application shall connect to the approved centralized logging service.",
+    "label": "Operational"
+  },
+  {
+    "text": "The platform shall use the organization’s standard monitoring infrastructure in production.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall synchronize reference data with the external master-data service each night.",
+    "label": "Operational"
+  },
+  {
+    "text": "The application shall communicate with the payment gateway using the provider’s supported API.",
+    "label": "Operational"
+  },
+  {
+    "text": "The platform shall run behind the organization’s approved reverse proxy.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall use the enterprise scheduler for nightly batch jobs.",
+    "label": "Operational"
+  },
+  {
+    "text": "The API shall return 95% of requests within 500 milliseconds under normal load.",
+    "label": "Performance"
+  },
+  {
+    "text": "The search function shall return results within two seconds for 95% of queries.",
+    "label": "Performance"
+  },
+  {
+    "text": "The dashboard shall load within three seconds on the supported network connection.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall process at least 200 transactions per second under normal operating conditions.",
+    "label": "Performance"
+  },
+  {
+    "text": "The application shall complete report generation within 10 seconds for standard reports.",
+    "label": "Performance"
+  },
+  {
+    "text": "The service shall acknowledge submitted requests within one second.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall process a batch of 10,000 records within five minutes.",
+    "label": "Performance"
+  },
+  {
+    "text": "The application shall display saved changes to the user within two seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The API shall maintain an average response time below 800 milliseconds during normal usage.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall complete authentication requests within two seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The application shall render the main navigation screen within three seconds after login.",
+    "label": "Performance"
+  },
+  {
+    "text": "The application shall run on both Windows and Linux operating systems.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall support deployment on both on-premises servers and supported cloud platforms.",
+    "label": "Portability"
+  },
+  {
+    "text": "The web application shall operate correctly on current versions of Chrome, Firefox, Edge, and Safari.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall run on x86-64 and ARM64 server architectures.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall support deployment to different cloud providers without changes to business logic.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall operate on both Android and iOS mobile platforms.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall support migration between supported relational database products with minimal code changes.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall be deployable in both virtual-machine and container environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The web client shall function correctly on Windows, macOS, and Linux desktop systems.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support execution in development, test, and production environments through configuration.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall operate with any standards-compliant modern web browser.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support deployment on multiple Kubernetes distributions.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall be transferable from one supported server operating system to another without redesign.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support both PostgreSQL and MySQL database environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The client application shall adapt to supported desktop and tablet devices.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall avoid dependencies that restrict deployment to a single operating system.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support installation in both private-cloud and public-cloud environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The service shall run on any supported platform that provides the required Java runtime.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall preserve core functionality when deployed on different supported hardware configurations.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall support migration between supported container runtimes without source-code changes.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall operate correctly in both IPv4 and IPv6 network environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The web interface shall support the organization’s approved browser families.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall be deployable on both physical servers and virtual machines.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support relocation between data centers without application redesign.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall use platform-independent file formats for exported business data.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support supported versions of both Windows Server and Linux distributions.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall allow environment-specific deployment settings to be changed without modifying application code.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall maintain equivalent core behavior across supported operating environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall support at least 5,000 concurrent users.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall scale to 20,000 concurrent sessions during peak periods.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support doubling transaction volume without architectural redesign.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall allow additional application instances to be added as demand increases.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall support horizontal scaling across multiple server instances.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall handle a fivefold increase in registered users over three years.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support at least 10,000 concurrent API connections.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall allow compute capacity to be increased without interrupting active users.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall support growth from 100,000 to 1,000,000 stored customer records.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall support increasing daily transaction volume to 2 million transactions.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall automatically add processing capacity during predictable traffic peaks.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall support distribution of workload across multiple worker nodes.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall handle at least three times the current request volume after adding server capacity.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall support expansion to 50 branch offices without redesigning the core system.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support 2,000 simultaneous file-upload operations when sufficient resources are provisioned.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall allow database read replicas to be added as query demand grows.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall support increasing the number of active tenants from 100 to 1,000.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall handle seasonal traffic growth by adding application nodes.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support a tenfold increase in message volume through additional consumers.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall support expansion from one region to multiple deployment regions.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall handle 25,000 concurrent users after horizontal capacity is increased.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall support growing product catalogs from 10,000 to 500,000 items.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support adding worker processes to increase background-job throughput.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall support increasing storage capacity without redesigning the application.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall support future growth to 100,000 registered customers per tenant.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall allow additional web servers to be introduced as usage grows.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support increasing concurrent transactions by allocating additional processing nodes.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall support workload partitioning across multiple database shards as data volume grows.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall handle a fourfold increase in daily requests by scaling infrastructure resources.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall support additional tenants without requiring a separate codebase for each tenant.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support expansion to 100 simultaneous batch-processing workers.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall allow capacity to scale out during peak demand and scale in afterward.",
+    "label": "Scalability"
+  }
+]

@@ -1,0 +1,4402 @@
+[
+  {
+    "text": "The calculations performed by the system must comply according to the norms set by the user and should not vary unless explicitly changed by the user.",
+    "label": "Legal"
+  },
+  {
+    "text": "Users shall feel satisfied using the product. 85% of all users will be satisfied with the product.",
+    "label": "Usability"
+  },
+  {
+    "text": "Promotional updates to the website should take a day to update.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "All the passwords that are generated or accepted must be stored in database in an encrypted form.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall interface CSR and Datastream.The product shall exchange messages between CSR and EAM on a real time basis without any direct interfaces between two systems.",
+    "label": "Operational"
+  },
+  {
+    "text": "Each team owner will need to use a username and password in order to be authenticated to reach the team owner's page",
+    "label": "Security"
+  },
+  {
+    "text": "We must be able to interface with any HTML browser.",
+    "label": "Portability"
+  },
+  {
+    "text": "The product shall be able to process all transactions.The product shall process minimum of 1 million transactions per year.",
+    "label": "Scalability"
+  },
+  {
+    "text": "A secondary database will be used to store historical statistics and data.",
+    "label": "Operational"
+  },
+  {
+    "text": "The performance shall depend upon hardware components of the client/customer.",
+    "label": "Performance"
+  },
+  {
+    "text": "The Disputes applications shall interface with the Merchant Information Database. The Merchant Information Database provides detailed information with regard to the merchant. All merchant detail information shall be obtained from the Merchant Information Database.",
+    "label": "Operational"
+  },
+  {
+    "text": "When a ship is sunk the product shall simulate the sound of a sinking ship.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The product shall have a consistent color scheme and fonts.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The product shall be able to display calendar dates and times according to the user's locale. 90% of survey respondents from each target market country will find that the date and time formatting of the product is correct.",
+    "label": "Usability"
+  },
+  {
+    "text": "The website design should be modern clean and concise.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "All network transactions that involve financial information or personally identifiable information shall be encrypted.",
+    "label": "Security"
+  },
+  {
+    "text": "The Disputes application shall ensure that only users with the appropriate access level are allowed to initiate dispute requests.",
+    "label": "Security"
+  },
+  {
+    "text": "Website must be fully operational with MSN TV2.",
+    "label": "Portability"
+  },
+  {
+    "text": "If projected the data must be understandable. On a 10x10 projection screen 90% of viewers must be able to determine that Events or Activities are occuring in current time from a viewing distance of 100",
+    "label": "Usability"
+  },
+  {
+    "text": "The system must be quickly accessible by both managers and chefs.",
+    "label": "Usability"
+  },
+  {
+    "text": "The interface must summarize the data in a fashion that's appealing to CCR management. Every report type must have at least one high level summary shown in the results dashboard/interface",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system shall be used by realtors with no training.",
+    "label": "Usability"
+  },
+  {
+    "text": "The system shall have high availability every day of the year.The system must be available for use between 12:00AM and 6:00PM all days of the year.",
+    "label": "Availability"
+  },
+  {
+    "text": "The product must work with most database management systems (DBMS) on the market whether the DBMS is colocated with the product on the same machine or is located on a different machine on the computer network.",
+    "label": "Portability"
+  },
+  {
+    "text": "The intranet pages should display appropriately in all resolutions from 800x600 and higher. The display of all the pages will be correct in 95% of the resolutions prior to implementation. The remaining 5% will be corrected within a week of notification of the incorrect display.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "95% of users will not need to read the user manual to be able to use the application.",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall allow for customization of start page and views preferences.",
+    "label": "Usability"
+  },
+  {
+    "text": "System will use secured database.",
+    "label": "Security"
+  },
+  {
+    "text": "It should not take more than 120 seconds for a new user to register for an account.",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall be robust.The product shall have fault avoidance based on standards adoption.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "Any page of the application should not take more than 6 seconds to load on a DSL broadband connection.",
+    "label": "Performance"
+  },
+  {
+    "text": "The product shall display each type of ship in a grid using an image of the specific type of ship.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The product shall conform to the Americans with Disabilities Act.",
+    "label": "Legal"
+  },
+  {
+    "text": "All actions that modify an existing dispute case must be recorded in the case history.",
+    "label": "Legal"
+  },
+  {
+    "text": "Maintenance releases will be offered to customers once a year. The releases shall take no longer than 5 minutes for 80% of the customer base to install.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The search for the preferred repair facility shall take no longer than 8 seconds. The preferred repair facility is returned within 8 seconds",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall utilise periodic 30-second keep-alive messages between tablets and the server to monitor tablet operational status.",
+    "label": "Operational"
+  },
+  {
+    "text": "The website should use Flash to provide animation on the home page.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The Disputes application shall manipulate and view business data. Users will not have direct access to data files or databases.",
+    "label": "Security"
+  },
+  {
+    "text": "Data integrity scripts will be run on a weekly basis to verify the integrity of the database.",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall be compatible with IIS6.0 and above or Apache 2.0 and above.",
+    "label": "Portability"
+  },
+  {
+    "text": "A new user must be able to be added to the system within 10 minutes. 90% of new users are able to log into the system within 10 minutes.",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall be available for distribution via the Internet as a binary or ZIP file.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall be built such that it is as secure as possible from malicious interference.",
+    "label": "Security"
+  },
+  {
+    "text": "User authentication and privileges are defined outside the scope of the sytem by the Microsoft Active Directroy Server.",
+    "label": "Security"
+  },
+  {
+    "text": "All users of the system shall login using some form of unique identification.",
+    "label": "Security"
+  },
+  {
+    "text": "The application should be able to support 100 concurrent users without any performance degradation.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The product shall retain the customer's buying preferences and information.",
+    "label": "Usability"
+  },
+  {
+    "text": "The number of mistakes noted by the students shall be decreased by 50% in the first year.",
+    "label": "Usability"
+  },
+  {
+    "text": "Everyone (stakeholders and guests) can have access to the system and the catalogue. Every client must have secure and private access to his/her data. The and the service man can have access to every part of the system. All these accesses (except the “guest tour” access) require identification through ID and password.",
+    "label": "Security"
+  },
+  {
+    "text": "A customer can only stream a movie if they purchased it and are within the 2 day viewing period.",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall be available 99.5% of the time.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall have a help system that offers tips and explanation for each screen and each item on the screens upon demand.",
+    "label": "Usability"
+  },
+  {
+    "text": "A waiter that attempts to log into a second tablet while already logged into another tablet shall be rejected and notified through both tablets.",
+    "label": "Security"
+  },
+  {
+    "text": "Out of 1000 accesses to the system the system is available 999 times.",
+    "label": "Availability"
+  },
+  {
+    "text": "The product shall use symbols and words that are naturally understandable by users familiar with websites",
+    "label": "Usability"
+  },
+  {
+    "text": "All the functions of the system must be available to the user every time the system is turned on.",
+    "label": "Availability"
+  },
+  {
+    "text": "All additions of new users and modifications to user's access shall be recorded on the User Report.",
+    "label": "Security"
+  },
+  {
+    "text": "Every user of the software is provided a unique login ID and a password which is stored in the database hashed by SHA2 algorithm.",
+    "label": "Security"
+  },
+  {
+    "text": "Secure data transfer over the Internet could be provided using SSL encryption that will be configured by the host system administrator.",
+    "label": "Security"
+  },
+  {
+    "text": "For estimators the product shall be able to be operated in a repair facility during dirty and noisy conditions.",
+    "label": "Operational"
+  },
+  {
+    "text": "We must be able to interface with the following browsers: IE 5.X 6.0 Netscape 6.x 7.x 8.x and Firefox 1.0.",
+    "label": "Portability"
+  },
+  {
+    "text": "The product shall be able to support multiple remote users",
+    "label": "Scalability"
+  },
+  {
+    "text": "An employee will be able to successfully use the product within a few minutes. After informally navigating the product for less than 15 minutes users shall be able to successfully setup meetings and reserve conference rooms.",
+    "label": "Usability"
+  },
+  {
+    "text": "The list of dispute cases that are displayed after a search is performed must be color coded for easy identification of dispute cases based upon the dispute case status.",
+    "label": "Usability"
+  },
+  {
+    "text": "A tablet shall require a user to log in using a username and password.",
+    "label": "Security"
+  },
+  {
+    "text": "Since the software must run on several popular hardware platforms and the goal is to achieve a reasonable level of platform independence.",
+    "label": "Portability"
+  },
+  {
+    "text": "System security and access levels are provided in the online system. There are varying levels of system access and functional authority. Each student’s access is limited to his/her own registration records. Only authorized system administrator(s) has access to all student registration records.",
+    "label": "Security"
+  },
+  {
+    "text": "Recreation of Inventory Quantity Adjustment for the period of previous 30 days shall take no more than 30min.",
+    "label": "Performance"
+  },
+  {
+    "text": "The product shall run on the existing hardware for all environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The PHP code will comply with PEAR standards.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The product shall be able to be installed in the specified environment within 1 working day.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall have basic data integrity checking to reduce the possibility of incorrect or invalid data being introduced.",
+    "label": "Security"
+  },
+  {
+    "text": "The website shall prevent its data from being corrupted when incorrect data is entered in.",
+    "label": "Security"
+  },
+  {
+    "text": "To prevent attacks the system should generate random word and ask the user to enter it correctly for multiple tryings.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall make the users want to use it. 80% of the users surveyed report they are regularly using the product after the first 2 weeks post-launch.",
+    "label": "Usability"
+  },
+  {
+    "text": "On a 56k connection the system response time for all operations must be no more than 6 seconds 90% of the time.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall be easy to use by callers and supervisors. Callers and supervisors must be able to accomplish any system task within 2 minutes.",
+    "label": "Usability"
+  },
+  {
+    "text": "Only administrators can activate a pre-paid card.",
+    "label": "Security"
+  },
+  {
+    "text": "Only registered customers can purchase streaming movies.",
+    "label": "Security"
+  },
+  {
+    "text": "System shall let administrator add/remove movies on the website in under 5 minutes. Entered movie information will be stored in the database and will now be available on the website.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall use the SMTP mail protocol.",
+    "label": "Operational"
+  },
+  {
+    "text": "One insurance company shall not be able to view another insurance companys claim data.",
+    "label": "Security"
+  },
+  {
+    "text": "The users should be able to easily use the system to successfully complete their budgets within the stipulated time for completion. With a week of training prior to product implementation 98% of the users shall complete their budgets within the stipulated time.",
+    "label": "Usability"
+  },
+  {
+    "text": "New System version releases shall be released at the beginning of each NFL season.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The product shall be internet browser independent.The product must run using Internet Explorer and Netscape Navigator.",
+    "label": "Portability"
+  },
+  {
+    "text": "The product shall be easy to learn by Adjusters and Collision Estimators. The product shall be learned with two days onsite training",
+    "label": "Usability"
+  },
+  {
+    "text": "The system shall operate on Unix and Windows operating systems.",
+    "label": "Portability"
+  },
+  {
+    "text": "The customer shall be able to easily integrate new building maps with the product throughout the product's lifecycle. Integration of new maps with the product shall be possible with little to no support from product support staff.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system must use a point and click interface. 100% of all selection and navigation functionality must be able to be activated/selected by either a mouse or a keyboard",
+    "label": "Usability"
+  },
+  {
+    "text": "The system may be throttled or slowed down on heavy loads to ensure service for everybody. By throttling is meant that certain functionality may be unavailable during heavy server load.",
+    "label": "Performance"
+  },
+  {
+    "text": "System shall let customers cancel their account process shall take no longer than 2 minutes. Database will mark the account as inactive and user will not be able to log into the website.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system must be intuitive and simple in the way it displays all relevant data and relationships.",
+    "label": "Usability"
+  },
+  {
+    "text": "Only authorized user shall access the RFS system. ONLY users that exist in the UAS system with the RFS system assigned to their role(s) shall access the RFS system and use it.",
+    "label": "Security"
+  },
+  {
+    "text": "100% of cardmember services representatives shall be able to successfully create a dispute case on the first encounter after completing the training course.",
+    "label": "Usability"
+  },
+  {
+    "text": "The system shall support up to 10000 simultaneous users against the central database at any given time and up to 5000 simultaneous users against the local servers at any one time. The performance of the website must be optimal incase of huge loads and hence appropriate load balancing must be done to achieve this. There can be any number of mirror servers readily available in case of huge loads without the user getting any delay.",
+    "label": "Scalability"
+  },
+  {
+    "text": "For leads that process longer than 25 seconds the system will record the event and duration",
+    "label": "Performance"
+  },
+  {
+    "text": "The Brio portion of the WCS system must be able to export files in spreadsheet form (Microsoft Excel and Lotus 1-2-3 formats). Brio will provide buttons in the user interface that produce/export reports in .xls or .123 file formats.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall adhere to the corporate Architecture guidelines",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall process messages within 2 seconds.The product shall have a maximum message processing time of 2 seconds",
+    "label": "Performance"
+  },
+  {
+    "text": "The interface shall be appealing to callers and supervisors. In the interface and usability survey 80% of beta testers must report that the interface is appealing.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The Disputes application must conform to the legal requirements as specified by the Merchant Operating Regulations.",
+    "label": "Legal"
+  },
+  {
+    "text": "The maintenance of the product will fall within the established corporate maintenance windows.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall interface with the ChoiceParts system once per day at approximately 1:00 AM.",
+    "label": "Operational"
+  },
+  {
+    "text": "An anonymous survey will show that 70% of customers are comfortable purchasing streaming movies after 2 weeks using the website.",
+    "label": "Usability"
+  },
+  {
+    "text": "The average number of recycled parts records per day shall be 50 000.",
+    "label": "Scalability"
+  },
+  {
+    "text": "Izogn Administrator must be able to add new products to the website within 2 minutes.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system must be easy to use by both managers and chefs such that they do not need to read an extensive amount of manuals.",
+    "label": "Usability"
+  },
+  {
+    "text": "2 out of 3 Program Administrators/Nursing Staff Members shall successfully be able to use the system to manage the scheduling of classes and clinicals.",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall be platform independent.The product shall enable access to any type of development environment and platform.",
+    "label": "Portability"
+  },
+  {
+    "text": "The product shall be available for use 24 hours per day 365 days per year",
+    "label": "Availability"
+  },
+  {
+    "text": "Each account must securely store all of its data.",
+    "label": "Security"
+  },
+  {
+    "text": "Responses to queries shall take no longer than 7 seconds to load onto the screen after the user submits the query.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system should be easy enough to maintain that someone else could do it with a manual and a few hours training.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The response time of general student management tasks shall take no longer than 5 seconds and the response time of schedule generation shall take no longer than 30 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The application shall run on a web application server.",
+    "label": "Operational"
+  },
+  {
+    "text": "System will use secured database",
+    "label": "Security"
+  },
+  {
+    "text": "The streaming server will support 50 simultaneous streaming connections.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall be able to display a menu at all times to facilitate manual order taking should the need arise.",
+    "label": "Usability"
+  },
+  {
+    "text": "The Disputes application shall interface with the Cardmember Information Database. The Cardmember Information Database provides detailed information with regard to a cardmember. All cardmember detail information must be obtained from the Cardmember Information Database.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall ensure that the database's data corresponds to the data entered by the user. Each conference room reservation in the system will contain the same information as was entered by the user.",
+    "label": "Security"
+  },
+  {
+    "text": "Only authorized users shall have access to the portion of the system that interfaces with CampusConnect.",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall be easy to learn by callers and supervisors. Callers and supervisors shall learn how to use the system within 10 minutes.",
+    "label": "Usability"
+  },
+  {
+    "text": "The system shall use IBM and CCR branding standards. The interface must have one IBM logo and one CCR logo.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The System shall maintain consistent security. Any changes in user passwords and/or permissions should take affect in all parts of the System.",
+    "label": "Security"
+  },
+  {
+    "text": "The preferred repair facility ratings shall be saved within 5 seconds. The save shall occur within 5 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall flag tablets that fail to send timely keep-alive messages as non-operational and disassociate the assigned waiter from the tablet.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "100% of saved user preferences shall be restored when system comes back online.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "A waiter shall only be able to log into one tablet at any given instance of time.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall be available 99% of the time. Rationale: To avoid service interruption during busiest customer service response periods. The product shall be available 99.99% of the time for regular business days.",
+    "label": "Availability"
+  },
+  {
+    "text": "The product's Look and Feel shall be able to incorporate aspects of the customer's organization such as logo branding and identity",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The product shall have security.The product shall provide authentication and authorization.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall be available for distribution as a packaged CD.",
+    "label": "Operational"
+  },
+  {
+    "text": "Reports must be easy to generate. Reports must be generated within one button click and exported within one button click (after selecting the report)",
+    "label": "Usability"
+  },
+  {
+    "text": "All source code and development related documents shall be controlled under a version control system.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The product shall be easy for a realtor to learn.",
+    "label": "Usability"
+  },
+  {
+    "text": "The system should warn ECA users about the malfunction of the system.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The product shall be able to process 10 000 transactions per hour within two years of its launch. This number will increase to 20 000 by Release 2.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The product shall be able to handle up to 1500 simultaneous users. The system shall perform with 1500 users as a time.",
+    "label": "Scalability"
+  },
+  {
+    "text": "Only adjusters can request recycled parts audit reports. No users without an adjuster role shall request recycled parts audits.",
+    "label": "Security"
+  },
+  {
+    "text": "The user shall easily locate instructions while using the product. User help can be found within 90% of the system.",
+    "label": "Usability"
+  },
+  {
+    "text": "The website shall achieve 99.5% up time.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system should be simple to use",
+    "label": "Usability"
+  },
+  {
+    "text": "Only registered realtors shall be able to access the system.",
+    "label": "Security"
+  },
+  {
+    "text": "The Disputes application shall be available 24x7x365 with the exception of the following scheduled maintenance windows. Monday - Saturday 3:00am to 4:00am EST Sunday 1:00amd to 5:00am EST",
+    "label": "Availability"
+  },
+  {
+    "text": "The product shall use symbols and words that are naturally understandable by the realtor community.",
+    "label": "Usability"
+  },
+  {
+    "text": "A waiter password used for tablet login must be changed every three months.",
+    "label": "Security"
+  },
+  {
+    "text": "The RFS system should be able to easily interface with the BDW environment in order to load the data. - 7 data files shall be received from the BDW and loaded into the RFS system within 3 hours one day prior to the start of budgeting process every year. The data will be as of October month-end. Test files (7) shall be loaded up to 5 times throughout the year from the BDW.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall be capable of restoring itself to its previous state in the event of failure (e.g. a system crash or power loss).",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "When the offensive player takes a shot the product shall simulate the sound of a ship at sea.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "Changes made to the Manage My ID website can be adopted without altering the iOS application.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The product shall display the grids within a circle as a view from a periscope.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The product shall operate in offline mode whenever internet connection is unavailable.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "Changes to revenue and expense formulae must be applied to the RFS system every year prior to the budgeting process start. Revenue and expense formulae will be updated within one week of their receipt after which 2 weeks will be allotted to testing of the budget calculations to be conducted jointly by the project development team and PCG Finance.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall achieve 95% up time.",
+    "label": "Availability"
+  },
+  {
+    "text": "Unauthorised users can only read data without modifying anything.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall comply with corporate color scheme",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system shall cater to 10 simultaneous users from 9am to 5pm.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The website shall continue to operate if the streaming server goes down.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "All data entry forms for the application should match their Microsoft Excel hardcopy counterparts as closely as possible. Hardcopies of these forms were provided to the design team during the second requirements interview.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "An anonymous survey will show that 95% of customers are comfortable using and purchasing pre-paid cards after a month of using the system.",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall have audit capabilities.The product shall store messages for a minimum of one year for audit and transaction tracking purposes.",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall protect private information in accordance with the organization's information policy.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall be available during normal business hours. As long as the user has access to the client PC the system will be available 99% of the time during the first six months of operation.",
+    "label": "Availability"
+  },
+  {
+    "text": "Fit Criterion: Dr Susan Poslusny and Karen Sysol are the only people who shall have access to the final class section scheduling for the system that interfaces with CampusConnect.",
+    "label": "Security"
+  },
+  {
+    "text": "Patrons shall log in according to the restricted computer system access policy.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall be easy for customers with novice skills on the Internet to purchase and watch streaming movies. Customers should be able to purchase and watch a pre-determined movie in under 3 minutes.",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall operate with every platform.The product shall accommodate any new technology without any change in its architecture.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system must automatically log out all customers after a period of inactivity.",
+    "label": "Security"
+  },
+  {
+    "text": "The System shall meet all applicable accounting standards. The final version of the System must successfully pass independent audit performed by a certified auditor.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall use the organization's standard virus protection software to help monitor threats to itself.",
+    "label": "Security"
+  },
+  {
+    "text": "The product interface should be fast. The response time of the product interface should not exceed 2 seconds 90% of the time. For 10% of the time the response time should not be more than 10 seconds.not be more than 10 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system’s back-end servers shall never display a customer’s password. The customer’s password may be reset but never shown.",
+    "label": "Security"
+  },
+  {
+    "text": "Only adjusters with a supervisor role can update preferred repair facility ratings. Users without the supervisor role cannot access the repair facility ratings.",
+    "label": "Security"
+  },
+  {
+    "text": "Customer shall be able to check the status of their prepaid card by entering in the PIN number in under 5 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The product must comply with Sarbanes-Oxley.",
+    "label": "Legal"
+  },
+  {
+    "text": "The System shall not require additional third party licenses resulting in royalty fees.",
+    "label": "Legal"
+  },
+  {
+    "text": "The website shall continue to operate if the payment gateway goes down.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The product shall synchronize with the office system every hour.",
+    "label": "Operational"
+  },
+  {
+    "text": "All screens created as part of the Disputes application must comply with corporate standards for interface creation.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "A secure server will be required to ensure confidentiality of customer’s credit card and other details.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall ensure that only supervisors can advertise empty time slots.The product must ensure that supervisors are allowed to access advertise empty time slots.",
+    "label": "Security"
+  },
+  {
+    "text": "The entire website must be user-friendly and easily navigable. The website must be provided with a site map for quick access to a particular link according to the requirement specification. The user must be able to find what he/she wants from the site without any difficulty. The website must adhere to branding schemes and the layout of the web pages must be uniform throughout",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall ensure that only supervisors can view schedule of all callers.The product must ensure that supervisors are allowed to access advertise empty time slots.",
+    "label": "Security"
+  },
+  {
+    "text": "Logout must be automatic after 1 hour of inactivity.",
+    "label": "Security"
+  },
+  {
+    "text": "The system will use a single password per user to login to the E-Store System.",
+    "label": "Security"
+  },
+  {
+    "text": "The application should be connected to the GPS device.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall be able to handle 10 000 concurrent users within 2 years of the initial launch.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The product shall protect the identity of the players. The product shall provide players no access to information that might reveal the identity of another player.",
+    "label": "Security"
+  },
+  {
+    "text": "Users should be able to access their streaming movies in under 2 clicks after logging into the website.",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall interface with the Choice Parts System. This provides the feed of recycled parts data.",
+    "label": "Operational"
+  },
+  {
+    "text": "A waiter password used for tablet login must have a bit-strength of at least 64 bits.",
+    "label": "Security"
+  },
+  {
+    "text": "Programmers and application developers will have access to source code to address bugs or system enhancements as deemed necessary. Network Administrator and DBA support is also required to maintain a 24x7 system uptime.",
+    "label": "Availability"
+  },
+  {
+    "text": "User access should be limited to the permissions granted to their role(s) Each level in the PCG hierarchy will be assigned a role and users will be assigned to these roles. Access to functionality within RFS system is dependent on the privileges/permission assigned to the role..",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall provide a way to return to the startup screen.",
+    "label": "Usability"
+  },
+  {
+    "text": "Every user of the system shall be authenticated and authorized.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall ensure that only supervisors can enter a caller's schedule.The product must ensure that supervisors are allowed to access advertise empty time slots.",
+    "label": "Security"
+  },
+  {
+    "text": "All updates to data files or database must be initiated from the Disputes System.",
+    "label": "Security"
+  },
+  {
+    "text": "The application should be connected to the Internet.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system use SSL (secured socket layer) in all transactions that include any confidential customer information.",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall use a text-based interface to display a listing of available mail.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "All transactions at the Flea Market require a valid user ID and password.",
+    "label": "Security"
+  },
+  {
+    "text": "Personal information security is defined outside the scope of the SDMS by the database server.",
+    "label": "Security"
+  },
+  {
+    "text": "The recycled parts audit report shall be returned to the user within 10 seconds. The audit report shall be returned within 10 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall interface with the student master server.",
+    "label": "Operational"
+  },
+  {
+    "text": "Defect reports will be available to technical units on a 24x7 basis.",
+    "label": "Availability"
+  },
+  {
+    "text": "The campus map shall provide visual clues regarding what areas have prepared audio and therefore may be selected.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system’s back-end databases shall be encrypted.",
+    "label": "Security"
+  },
+  {
+    "text": "The customer’s web browser shall never display a customer’s credit card number after retrieving from the database. It shall always be shown with just the last 4 digits of the credit card number.",
+    "label": "Security"
+  },
+  {
+    "text": "Total lead cycle time must be completed in 5 minutes for 90% of lead volume between the business hours of 8AM CST to 8PM CST; then 3 minutes for 99% of lead volume during off business hours.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall be available for use between the hours of 8am and 6pm.",
+    "label": "Availability"
+  },
+  {
+    "text": "A database management system such as Oracle DB2 MySql or HSQL will need to be integrated with the product.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall use a standard navigation menu familiar to most web users.",
+    "label": "Usability"
+  },
+  {
+    "text": "The system should be portable to various operating environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The server will support a maximum of 1 000 simultaneous users.",
+    "label": "Scalability"
+  },
+  {
+    "text": "Movies shall be encoded for 56k and 256k streams.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall provide a uniform look and feel between all the web pages.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "Flea Market system will interface with the web server and RDBMS software using APIs provided by the implementation language",
+    "label": "Operational"
+  },
+  {
+    "text": "The campus map shall have a pause/resume button. The pause and resume button will allow the user to scroll and select other buildings without being interrupted by the automatic search and announce feature.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "A display shall not require a user to log in.",
+    "label": "Security"
+  },
+  {
+    "text": "The application must log the user out when it is exited.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall poll the system for messages every second.The product shall poll the system for new messages at a maximum of every 1 second.",
+    "label": "Performance"
+  },
+  {
+    "text": "Only users with Update access must be able to initiate dispute requests.",
+    "label": "Security"
+  },
+  {
+    "text": "The Disputes application must maintain a detailed history of every action that a user takes on a dispute case. This ensures a complete audit trail if questions arise later on with regard to a particular dispute case.",
+    "label": "Legal"
+  },
+  {
+    "text": "System will have different types of users and every user has access constraints.",
+    "label": "Security"
+  },
+  {
+    "text": "The available server must be reliable and the network connectivity in the supermarket should be proper for smooth flow of all operations and data.",
+    "label": "Availability"
+  },
+  {
+    "text": "A primary database will be used to store cached data for active users.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall able to handle a large number of games simultaneously.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The search for recycled parts shall take no longer than 15 seconds. The search results shall be returned in under 15 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The product shall have a conservative and professional appearance.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The product shall provide Asynchronous Messaging.The product shall provide asynchronous messaging to enable parallel processing and reduce the overhead in communications",
+    "label": "Performance"
+  },
+  {
+    "text": "The system should be able to manage all the information incoming from the database and the catalogue.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall produce search results in an acceptable time",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall be intuitive to the Program Administrators/Nursing Staff Members.",
+    "label": "Usability"
+  },
+  {
+    "text": "All changes updates and additions to the WCS system shall be updated in the WCS Developer and WCS User Guides. Every change must be reflected in WCS system documentation",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The product is expected to run on Windows CE and Palm operating systems.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall be compatible with the Microsoft Windows Operating System.",
+    "label": "Portability"
+  },
+  {
+    "text": "The software is available for use from the supermarket opening time to the closing time.",
+    "label": "Availability"
+  },
+  {
+    "text": "Only authorized users shall have access to students' personal information.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall be intuitive and self-explanatory. Nine out ten users shall be able to successfully complete a game with no training.",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall simulate the look of ships at sea.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system will support mobile users in some way.",
+    "label": "Portability"
+  },
+  {
+    "text": "The product shall be supported using the corporate support center.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product must comply with the intranet page standards and requirements of ENET Securities. 95% of the product look & feel will be approved by the Architecture group prior to implementation. The remaining 5% will be corrected and approved within one month of product release.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall ask the user to confirm dropping a player or trading a player before performing the action.",
+    "label": "Usability"
+  },
+  {
+    "text": "The system shall be capable of processing 100% of nursing students and their classes for the next 10 years.",
+    "label": "Scalability"
+  },
+  {
+    "text": "Every registered user will have access to the product's support site via the Internet. 70% of registered users shall find a solution to their problem within 5 minutes of using the support site.",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall provide Monitoring Services.The product shall be easy for System Administrators and DBAs to use after two weeks of usage.",
+    "label": "Usability"
+  },
+  {
+    "text": "On a 112k connection or faster the system response time for all operations must be no more than 3 seconds 90% of the time.",
+    "label": "Performance"
+  },
+  {
+    "text": "For the system to successfully operate the registration system should be integrated with other IT services and the portal.",
+    "label": "Operational"
+  },
+  {
+    "text": "The streaming server will have anti-virus software to prevent infection of malicious viruses.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall provide Portals.The product shall help System Administrators to analyze the transactions with ad-hoc reporting and KPIs (Key Performance Indicators)",
+    "label": "Usability"
+  },
+  {
+    "text": "The product is Web based therefore it will be used in any environment that allows Web access.",
+    "label": "Portability"
+  },
+  {
+    "text": "New branches/complexes/districts/regions and revenue/expense accounts added to the BDW must be reflected in the RFS system. 100% of the entities (mentioned above) available as of October month-end will be loaded into the RFS system prior to the budget start process.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "System shall let administrators generate unique pre-paid pins in under 2 minutes and generate an Excel file with the generated PINs.",
+    "label": "Performance"
+  },
+  {
+    "text": "The product shall synchronize contacts and appointments in an acceptable time.",
+    "label": "Performance"
+  },
+  {
+    "text": "The customer’s web browser shall never display a customer’s password. It shall always be echoed with special characters representing typed characters.",
+    "label": "Security"
+  },
+  {
+    "text": "The system interface will use CCR nomenclature. The system must use the same nomenclature used in the existing WCS system and reports",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The WCS system shall be run in a Windows environment. The WCS shall be accessed by users through the Internet on an IBM computer running a Windows 2000 or above operating system.",
+    "label": "Portability"
+  },
+  {
+    "text": "A user shall be able to use the system without instruction after a short amount of time. After one use a user should understand and remember 90% of the system usage and navigation.",
+    "label": "Usability"
+  },
+  {
+    "text": "It must only update the parts that have changed when connecting to the server.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product will function alongside server software on any operating system where the Java runtime can be installed.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall display confirmation messages to users within 4 seconds after the user submits information to the system.",
+    "label": "Performance"
+  },
+  {
+    "text": "The product shall create an exception log of problems encountered within the product for transmission to our company for analysis and resolution.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The website shall be available for use 24 hours per day 365 days per year.",
+    "label": "Availability"
+  },
+  {
+    "text": "The product shall provide Multi-threading and Load Balancing.The product shall provide multi-threading technology as well as load balancing to overcome data load spikes and traffic.",
+    "label": "Scalability"
+  },
+  {
+    "text": "All authorized users once authenticated must be able to logon to the Disputes System",
+    "label": "Security"
+  },
+  {
+    "text": "Izogn Administrator must be able to update the category listings on the website within 2 minutes.",
+    "label": "Performance"
+  },
+  {
+    "text": "The response time shall be fast enough to maintain the flow of the game. The response time shall be no more than 2 seconds for 95% of responses and no more than 4% for the remaining responses.",
+    "label": "Performance"
+  },
+  {
+    "text": "The product shall be based on web and has to be run from a web server.",
+    "label": "Operational"
+  },
+  {
+    "text": "System shall let the administrator add/remove categories on the website in under 5 minutes.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall provide a contractual agreement with an internet service provider who can provide 99.999% availability through their network facilities onto the internet.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system will develop a security system that will reduce to the minimum the possibility of corruption from systems and/or humans.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall be available to players who understand English Spanish and French. The product shall allow the user to select the language upon accessing the product.",
+    "label": "Usability"
+  },
+  {
+    "text": "When a shot is marked as a miss the product shall simulate the sound of a shot missing its target.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "All of the users shall be able to use the system after one day of training.",
+    "label": "Usability"
+  },
+  {
+    "text": "Only authorized users shall have access to clinical site information.",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall be used within the specifications defined by the computers used by the Program Administrators/Nursing Staff Members.",
+    "label": "Portability"
+  },
+  {
+    "text": "Sensitive data will be encrypted before being sent over insecure connections like the internet.",
+    "label": "Security"
+  },
+  {
+    "text": "The system should be able to scale up to 500 concurrent users (if there is a need in the future) by installing additional hardware components.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall provide use of icons and toolbars.",
+    "label": "Usability"
+  },
+  {
+    "text": "System shall let customers register on the website as a \"unlimited movie subscriber\" user in under 10 minutes.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system provides storage of all databases on redundant computers with automatic switchover.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The Disputes application shall interface with the Letters application. This will allow the Disputes application to request letters as part of the dispute initiation and dispute follow up process. All letter requests must be sent to the Print Letter Utility application.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall be installed by an untrained realtor without recourse to separately-printed instructions.",
+    "label": "Usability"
+  },
+  {
+    "text": "The process must fit within the processing time conditions set forth by the Auto Rep Assignment process in which a lead is assigned within 3 minutes of the total life cycle.",
+    "label": "Performance"
+  },
+  {
+    "text": "The client should agree to EULA before using our software.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall be responsive. At the DePaul TeleServices Center when a supervisor uses the system to view a callers schedule the system response time must be no more than 2 seconds 90% of the time and no more than 5 seconds the rest of the time.",
+    "label": "Performance"
+  },
+  {
+    "text": "The System shall be able to automatically backup business data and restore them on demand.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The Disputes application must conform to the legal requirements as specified by Regulation E and Regulation Z that govern credit card disputes processing.",
+    "label": "Legal"
+  },
+  {
+    "text": "When a shot is marked as a hit the product shall simulate the sound of a shot hitting its target.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system should need to be entirely self-supporting since the users would be using it only to register courses.",
+    "label": "Usability"
+  },
+  {
+    "text": "The system shall confirm all transactions with the customer’s web browser.",
+    "label": "Usability"
+  },
+  {
+    "text": "The user interface shall have standard menus buttons for navigation",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The product and/or dependent databases/filesystems shall remain operational as a result of the input of malicious data. The product and/or dependent databases/filesystems shall not crash 100% of the time that malicious data is input into the product.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The website will provide a help section with answers and solutions to common problems.",
+    "label": "Usability"
+  },
+  {
+    "text": "The website shall be attractive to all audiences. The website shall appear to be fun and the colors should be bright and vibrant.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "98% of the user workstations shall meet the minimum hardware requirements prior to implementation. Minimum Hard Disk Space: 400MB.",
+    "label": "Portability"
+  },
+  {
+    "text": "It should give a drill-down view of all data in the medical record after logging in.",
+    "label": "Usability"
+  },
+  {
+    "text": "User passwords will be stored in the database in an encrypted format.",
+    "label": "Security"
+  },
+  {
+    "text": "The system shall run on Windows Server 2003.",
+    "label": "Portability"
+  },
+  {
+    "text": "Information transmission should be securely transmitted to server without any changes in information.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall ensure that it can only be accessed by authorized users. The product will be able to distinguish between authorized and unauthorized users in all access attempts",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall comply with corporate User Interface Guidelines",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system’s back-end servers shall only be accessible to authenticated administrators.",
+    "label": "Security"
+  },
+  {
+    "text": "The meeting scheduler shall be accessed from the Web.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall be easy to use by the Program Administrators/Nursing Staff Members.",
+    "label": "Usability"
+  },
+  {
+    "text": "The website is available whenever the users want to use it.",
+    "label": "Availability"
+  },
+  {
+    "text": "The product shall take initial load time depending on internet connection strength which also depends on the media from which the product is run.",
+    "label": "Performance"
+  },
+  {
+    "text": "The product should be able to be used by 90% of novice users on the Internet.",
+    "label": "Usability"
+  },
+  {
+    "text": "Application updates shall occur between 3AM and 6 AM CST on Wednesday morning during the middle of the NFL season.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall match the color of the schema set forth by Department of Homeland Security",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system shall reveal private information only in compliance with the organization's information policy.",
+    "label": "Security"
+  },
+  {
+    "text": "The system should not leave any cookies on the customer’s computer containing the user’s password.",
+    "label": "Security"
+  },
+  {
+    "text": "100% of merchant services representatives shall be able to successfully perform a follow up action on a dispute case on the first encounter after completing the training course.",
+    "label": "Usability"
+  },
+  {
+    "text": "All credit card information will be secured on the server and only accessible by authorized Izogn administrators. Information will be encrypted in the database.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall adhere to the corporate online availability schedule. The application is brought down only within 98% of the scheduled outages per the availability schedule.",
+    "label": "Availability"
+  },
+  {
+    "text": "High level of performance requires high speed network and high level of connectivity.",
+    "label": "Performance"
+  },
+  {
+    "text": "The product shall have the ability to receive automatic software updates as new threats emerge. 100% of customers will be able to receive automatic software updates transmitted to the installed product.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall comply with the estimatics laws relating to recycled parts usage.",
+    "label": "Legal"
+  },
+  {
+    "text": "All credit card information will be encrypted in the database.",
+    "label": "Security"
+  },
+  {
+    "text": "Administrator shall be able to activate a pre-paid card via the Administration section in under 5 seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The product must be able to interface with various email servers. The product shall be able to send email.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall provide Dynamic Change Support and Transparent resource addition.The product shall support Transparent Resource addition and Dynamic Change support to provide scalability and avoid service interruptions of more than 1 day.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The WCS system must run queries to the WCS databases once again (on a specified day) to update the available data available to CCR users. Queries must be made to external databases for data refresh once a week.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "IzognMovies shall meet the licensing requirements set forth by the appropriate organizations in order to stream African movies.",
+    "label": "Legal"
+  },
+  {
+    "text": "The product must be developed with the J2SE/J2EE programming language libraries",
+    "label": "Operational"
+  },
+  {
+    "text": "Any interface between a user and the automated system shall have a maximum response time of 5 seconds unless noted by an exception below.",
+    "label": "Performance"
+  },
+  {
+    "text": "The WCS system shall not allow automatic logins by any user. Cookies containing WCS login information about a user will not be stored on a user's computer.",
+    "label": "Security"
+  },
+  {
+    "text": "System shall let Izogn Manager access sales and usage statistics in under 2 minutes.",
+    "label": "Performance"
+  },
+  {
+    "text": "The Disputes application shall support 350 concurrent users without any degradation of performance in the application.",
+    "label": "Performance"
+  },
+  {
+    "text": "The IP addresses where the transaction was made from will be logged.",
+    "label": "Security"
+  },
+  {
+    "text": "Only authorized personnel can access customer records in the database.",
+    "label": "Security"
+  },
+  {
+    "text": "system shall be able to handle all of the user requests/usage during business hours.",
+    "label": "Scalability"
+  },
+  {
+    "text": "Be intuitive even to first time users",
+    "label": "Usability"
+  },
+  {
+    "text": "98% of the user workstations shall meet the minimum software requirements prior to implementation: Microsoft Internet Explorer 5.0. Microsoft .NET Framework 1.1. Microsoft Internet Explorer Web Controls",
+    "label": "Portability"
+  },
+  {
+    "text": "Users should only have to navigate through a maximum of 4 pages to create an account with the website.",
+    "label": "Usability"
+  },
+  {
+    "text": "When streaming a movie the buffering time should take no longer than 10 seconds (plus any latency on the user's connection.)",
+    "label": "Performance"
+  },
+  {
+    "text": "The product will require collaboration with a database management system (DBMS). The DBMS may be located on the same machine as the product or on a separate machine residing on the same computer network.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product must be able to interface with various database management systems. The product shall communicate successfully with the database management system on 100% of all transactions.",
+    "label": "Operational"
+  },
+  {
+    "text": "The product shall be easy to use. 90% of users will be able to successfully reserve a conference room within 5 minutes of product use.",
+    "label": "Usability"
+  },
+  {
+    "text": "The application should be easy to extend. The code should be written in a way that it favors implementation of new functions.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall not leave any cookies on the customer’s computer containing any of the user’s confidential information.",
+    "label": "Security"
+  },
+  {
+    "text": "All source code shall adhere to an agreed upon and well-defined set of coding standards for each development language used.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The product shall be translated into foreign languages other than the target market countries' languages in future releases. For each emerging target market it shall take no more than 5 days to configure the product for that market's language.",
+    "label": "Usability"
+  },
+  {
+    "text": "The product shall be capable of handling up to 1 000 concurrent requests. This number will increase to 2 000 by Release 2. The concurrency capacity must be able to handle peak scheduling times such as early morning and late afternoon hours.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The product shall retain user preferences in the event of a failure.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "Full data backups must be created daily.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall prevent malicious attacks including denial of service.",
+    "label": "Security"
+  },
+  {
+    "text": "The product shall ensure that only company employees or external users with company-approved user IDs may have product access. 100% of all logons shall be by either company employees or external users with company-approved user IDs.",
+    "label": "Security"
+  },
+  {
+    "text": "The product must be highly configurable for use with various database management systems for the end users. 80% of end users are able to integrate new database management systems with the product without changing the product's software code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system must be available for use between 7:00AM and 11:59PM all days of the year.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall maintain 99.9% uptime during each calendar month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The application shall remain available to users 24 hours a day, seven days a week.",
+    "label": "Availability"
+  },
+  {
+    "text": "The customer portal shall remain accessible at least 99.5% of scheduled service hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The booking service shall remain available during normal business hours from 08:00 to 18:00.",
+    "label": "Availability"
+  },
+  {
+    "text": "The platform shall remain available every day of the year except during announced maintenance.",
+    "label": "Availability"
+  },
+  {
+    "text": "The payment service shall remain available at least 99.9% of each month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The student portal shall remain available from 06:00 until 23:00 every day.",
+    "label": "Availability"
+  },
+  {
+    "text": "The monitoring dashboard shall remain available continuously during production operations.",
+    "label": "Availability"
+  },
+  {
+    "text": "The online store shall maintain 99.99% availability during promotional campaigns.",
+    "label": "Availability"
+  },
+  {
+    "text": "The authentication service shall remain reachable at least 99.95% of each month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The mobile backend shall remain available at least 99.9% of the time.",
+    "label": "Availability"
+  },
+  {
+    "text": "The reservation platform shall remain available throughout weekends and public holidays.",
+    "label": "Availability"
+  },
+  {
+    "text": "The employee portal shall remain available from 05:00 to 23:59 on working days.",
+    "label": "Availability"
+  },
+  {
+    "text": "The production environment shall remain available for user access at least 99.9% of scheduled time.",
+    "label": "Availability"
+  },
+  {
+    "text": "The order management service shall remain available throughout warehouse operating hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall limit unplanned downtime to no more than 30 minutes per month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The service shall limit scheduled maintenance downtime to four hours per month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The application shall not experience more than two hours of total downtime per quarter.",
+    "label": "Availability"
+  },
+  {
+    "text": "The service shall remain accessible during peak business periods without planned outages.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall meet a monthly availability target of 99.8%.",
+    "label": "Availability"
+  },
+  {
+    "text": "The customer support portal shall remain accessible outside office hours for self-service use.",
+    "label": "Availability"
+  },
+  {
+    "text": "The service shall remain available continuously during end-of-month financial processing.",
+    "label": "Availability"
+  },
+  {
+    "text": "The application shall provide uninterrupted access during examination registration periods.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall keep the public website available at least 99.95% of the year.",
+    "label": "Availability"
+  },
+  {
+    "text": "The application shall provide service availability on all weekdays between 07:00 and 22:00.",
+    "label": "Availability"
+  },
+  {
+    "text": "The cloud-hosted platform shall achieve at least 99.9% service availability each billing month.",
+    "label": "Availability"
+  },
+  {
+    "text": "The API service shall be available 99.95% of the time excluding approved maintenance windows.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall provide continuous access during all published service hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The service shall remain accessible for at least 23 hours and 55 minutes each day.",
+    "label": "Availability"
+  },
+  {
+    "text": "The public portal shall remain available during all published customer-service hours.",
+    "label": "Availability"
+  },
+  {
+    "text": "The system shall continue processing requests if one application server fails.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall automatically switch to a standby database when the primary database becomes unavailable.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall recover its last consistent state after an unexpected shutdown.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall preserve committed transactions during a server failure.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall automatically restart failed background services without manual intervention.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall continue operating when one node in the cluster is offline.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall retry failed message deliveries without losing the original message.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall restore user sessions after a temporary service interruption.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall use redundant storage so that a single disk failure does not stop service.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall fail over to a secondary service instance when the active instance crashes.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall recover queued jobs after a worker process terminates unexpectedly.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The database layer shall maintain service when one replica becomes unavailable.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall preserve unsent form data if the network connection is temporarily lost.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall resume processing from the last successful checkpoint after failure.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall continue accepting read requests if a noncritical reporting component fails.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall isolate a failed microservice so that unrelated services continue operating.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall automatically reconnect to the database after a temporary connection failure.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall recover in-progress file transfers after a brief network outage.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall retain messages until a temporarily unavailable consumer becomes operational again.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall redirect traffic away from unhealthy server instances automatically.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall preserve audit records even if the main application process crashes.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall continue core operations when an optional notification service is unavailable.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall maintain a secondary copy of critical configuration for recovery after corruption.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall restore business data from the most recent valid backup following data-store failure.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall detect failed jobs and reschedule them automatically.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall prevent a single component failure from causing complete system shutdown.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall retain user preferences after an application crash and restart.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall continue serving cached content when the upstream content service fails.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall recover automatically from temporary loss of connectivity to an external service.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall roll back incomplete transactions when a processing failure occurs.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall use redundant network paths so that one network-link failure does not interrupt service.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall automatically replace an unhealthy container instance with a healthy instance.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The application shall maintain data consistency when a worker node fails during processing.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall restart interrupted scheduled tasks from a safe recovery point.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The platform shall continue critical operations if a noncritical logging service fails.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The service shall retain pending requests during a brief dependency outage and process them after recovery.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The system shall comply with General Data Protection Regulation when handling personal data processing.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with applicable national data protection legislation when handling storage and processing of customer information.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with software licensing terms when handling third-party components.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with applicable electronic transaction legislation when handling online contracts.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with consumer-protection requirements when handling online purchases.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with employment-record regulations when handling employee records.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with accessibility legislation when handling digital services.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with copyright and intellectual-property restrictions when handling licensed content.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with health-data regulations when handling health-related personal data.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with electronic invoicing regulations when handling financial invoices.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with records-management legislation when handling business records.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with customer identity verification regulations when handling regulated customer onboarding.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with cross-border data-transfer regulations when handling personal data transfers.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with financial reporting regulations when handling regulated transaction reporting.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with data-breach notification laws when handling security incidents.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with consumer refund laws when handling customer refunds.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with tax-record retention laws when handling tax-related records.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with payment regulations when handling payment-card information.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with privacy-notice requirements when handling collection of personal information.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall retain financial records for the legally required retention period.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall obtain user consent before processing personal data where consent is legally required.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall support lawful data deletion requests.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall display the current end-user license agreement before first use.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall record user acceptance of legally binding terms and conditions.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall maintain audit records required by financial regulations.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall enforce age restrictions required by law for regulated content.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall preserve records needed for legally mandated external audits.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall not distribute licensed media outside territories permitted by the license agreement.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall support lawful requests for access to personal data.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall ensure mandatory legal disclaimers are displayed where required.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall comply with contractual data-residency obligations for customer records.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall preserve audit trails required by industry regulations.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall enforce licensing restrictions for third-party digital content.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall support legally required withdrawal of user consent.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall store legally required evidence of user acceptance of service terms.",
+    "label": "Legal"
+  },
+  {
+    "text": "The application shall respect license-expiration conditions for externally licensed content.",
+    "label": "Legal"
+  },
+  {
+    "text": "The platform shall retain transaction evidence for the period required by applicable law.",
+    "label": "Legal"
+  },
+  {
+    "text": "The system shall comply with statutory requirements governing retention of payroll records.",
+    "label": "Legal"
+  },
+  {
+    "text": "The user interface shall use a consistent color palette across all screens.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall use the organization’s approved fonts and visual branding.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The dashboard shall present a clean and professional visual appearance.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The website shall use consistent spacing and alignment across pages.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The interface shall follow the corporate visual style guide.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall use the approved company logo in the header.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "Primary action buttons shall use a visually consistent style throughout the system.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The website shall maintain consistent icon styles across all modules.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The interface shall use the approved brand colors for navigation elements.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall present forms using a consistent visual layout.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The dashboard shall use clear visual grouping for related information.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system shall maintain consistent typography across desktop and mobile views.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The website shall use a modern visual design appropriate for a professional audience.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The interface shall visually distinguish warnings, errors, and informational messages.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall use consistent border, shadow, and card styles throughout the user interface.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The login page shall match the visual identity of the organization.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The system shall use visually consistent charts and legends across reports.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The interface shall avoid unnecessary decorative elements that reduce visual clarity.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall preserve the same visual theme across all major workflows.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The website shall use a responsive layout that preserves the intended visual hierarchy.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The user interface shall maintain consistent visual treatment for selected, disabled, and active controls.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The application shall be organized into modules that can be modified independently.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Business rules shall be configurable without changing unrelated source code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall use documented coding standards for all maintained source code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall allow individual components to be replaced with minimal impact on other components.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Configuration values shall be externalized so routine changes do not require source-code modification.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The codebase shall include developer documentation for major modules and interfaces.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall support adding new business rules without redesigning the entire application.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall use clear module boundaries to simplify future changes.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The source code shall use consistent naming conventions to improve maintainability.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall include automated tests for critical modules to support safe code changes.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall allow new notification channels to be added without modifying core business logic.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "Database access logic shall be isolated so persistence changes affect a limited part of the codebase.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall separate presentation logic from business logic to simplify maintenance.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall provide configuration files for environment-specific settings.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The source code shall be stored in version control with traceable change history.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall include clear technical documentation for deployment and maintenance procedures.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall minimize duplicated business logic across modules.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The codebase shall be structured so defects can be isolated to specific components.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall support extension through well-defined interfaces.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall allow report templates to be changed without modifying transaction-processing logic.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The source code shall include comments for complex business rules that are not self-explanatory.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall support updating one service without requiring changes to unrelated services.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall use centralized configuration management for maintainable operational changes.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The codebase shall use reusable components for functionality shared by multiple modules.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall support adding new data fields with minimal changes to existing modules.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall provide migration scripts for controlled database schema changes.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall maintain backward-compatible interfaces where practical to reduce maintenance impact.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall expose clear error logs that help developers diagnose defects.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The codebase shall include dependency documentation to simplify future upgrades.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall support feature toggles so new features can be enabled without major code restructuring.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall use automated static analysis to identify maintainability issues in source code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall allow scheduled business parameters to be changed through configuration rather than code.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application architecture shall support replacing external integrations with minimal changes to internal modules.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The system shall maintain up-to-date developer documentation whenever public interfaces change.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The application shall communicate with the external billing system through a REST interface.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall send email notifications through the organization’s SMTP server.",
+    "label": "Operational"
+  },
+  {
+    "text": "The application shall run within the approved containerized production environment.",
+    "label": "Operational"
+  },
+  {
+    "text": "The platform shall integrate with the corporate identity provider for user authentication.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall exchange data with the warehouse system once every hour.",
+    "label": "Operational"
+  },
+  {
+    "text": "The application shall support deployment to the organization’s approved cloud environment.",
+    "label": "Operational"
+  },
+  {
+    "text": "The service shall consume customer records from the existing enterprise message queue.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall export operational reports to the organization’s shared file repository.",
+    "label": "Operational"
+  },
+  {
+    "text": "The application shall connect to the approved centralized logging service.",
+    "label": "Operational"
+  },
+  {
+    "text": "The platform shall use the organization’s standard monitoring infrastructure in production.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall synchronize reference data with the external master-data service each night.",
+    "label": "Operational"
+  },
+  {
+    "text": "The application shall communicate with the payment gateway using the provider’s supported API.",
+    "label": "Operational"
+  },
+  {
+    "text": "The platform shall run behind the organization’s approved reverse proxy.",
+    "label": "Operational"
+  },
+  {
+    "text": "The system shall use the enterprise scheduler for nightly batch jobs.",
+    "label": "Operational"
+  },
+  {
+    "text": "The API shall return 95% of requests within 500 milliseconds under normal load.",
+    "label": "Performance"
+  },
+  {
+    "text": "The search function shall return results within two seconds for 95% of queries.",
+    "label": "Performance"
+  },
+  {
+    "text": "The dashboard shall load within three seconds on the supported network connection.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall process at least 200 transactions per second under normal operating conditions.",
+    "label": "Performance"
+  },
+  {
+    "text": "The application shall complete report generation within 10 seconds for standard reports.",
+    "label": "Performance"
+  },
+  {
+    "text": "The service shall acknowledge submitted requests within one second.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall process a batch of 10,000 records within five minutes.",
+    "label": "Performance"
+  },
+  {
+    "text": "The application shall display saved changes to the user within two seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The API shall maintain an average response time below 800 milliseconds during normal usage.",
+    "label": "Performance"
+  },
+  {
+    "text": "The system shall complete authentication requests within two seconds.",
+    "label": "Performance"
+  },
+  {
+    "text": "The application shall render the main navigation screen within three seconds after login.",
+    "label": "Performance"
+  },
+  {
+    "text": "The application shall run on both Windows and Linux operating systems.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall support deployment on both on-premises servers and supported cloud platforms.",
+    "label": "Portability"
+  },
+  {
+    "text": "The web application shall operate correctly on current versions of Chrome, Firefox, Edge, and Safari.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall run on x86-64 and ARM64 server architectures.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall support deployment to different cloud providers without changes to business logic.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall operate on both Android and iOS mobile platforms.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall support migration between supported relational database products with minimal code changes.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall be deployable in both virtual-machine and container environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The web client shall function correctly on Windows, macOS, and Linux desktop systems.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support execution in development, test, and production environments through configuration.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall operate with any standards-compliant modern web browser.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support deployment on multiple Kubernetes distributions.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall be transferable from one supported server operating system to another without redesign.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support both PostgreSQL and MySQL database environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The client application shall adapt to supported desktop and tablet devices.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall avoid dependencies that restrict deployment to a single operating system.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support installation in both private-cloud and public-cloud environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The service shall run on any supported platform that provides the required Java runtime.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall preserve core functionality when deployed on different supported hardware configurations.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall support migration between supported container runtimes without source-code changes.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall operate correctly in both IPv4 and IPv6 network environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The web interface shall support the organization’s approved browser families.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall be deployable on both physical servers and virtual machines.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support relocation between data centers without application redesign.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall use platform-independent file formats for exported business data.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall support supported versions of both Windows Server and Linux distributions.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall allow environment-specific deployment settings to be changed without modifying application code.",
+    "label": "Portability"
+  },
+  {
+    "text": "The application shall maintain equivalent core behavior across supported operating environments.",
+    "label": "Portability"
+  },
+  {
+    "text": "The system shall support at least 5,000 concurrent users.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall scale to 20,000 concurrent sessions during peak periods.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support doubling transaction volume without architectural redesign.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall allow additional application instances to be added as demand increases.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall support horizontal scaling across multiple server instances.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall handle a fivefold increase in registered users over three years.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support at least 10,000 concurrent API connections.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall allow compute capacity to be increased without interrupting active users.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall support growth from 100,000 to 1,000,000 stored customer records.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall support increasing daily transaction volume to 2 million transactions.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall automatically add processing capacity during predictable traffic peaks.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall support distribution of workload across multiple worker nodes.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall handle at least three times the current request volume after adding server capacity.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall support expansion to 50 branch offices without redesigning the core system.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support 2,000 simultaneous file-upload operations when sufficient resources are provisioned.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall allow database read replicas to be added as query demand grows.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall support increasing the number of active tenants from 100 to 1,000.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall handle seasonal traffic growth by adding application nodes.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support a tenfold increase in message volume through additional consumers.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall support expansion from one region to multiple deployment regions.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall handle 25,000 concurrent users after horizontal capacity is increased.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall support growing product catalogs from 10,000 to 500,000 items.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support adding worker processes to increase background-job throughput.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall support increasing storage capacity without redesigning the application.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall support future growth to 100,000 registered customers per tenant.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall allow additional web servers to be introduced as usage grows.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support increasing concurrent transactions by allocating additional processing nodes.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall support workload partitioning across multiple database shards as data volume grows.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The system shall handle a fourfold increase in daily requests by scaling infrastructure resources.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The application shall support additional tenants without requiring a separate codebase for each tenant.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The service shall support expansion to 100 simultaneous batch-processing workers.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The platform shall allow capacity to scale out during peak demand and scale in afterward.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The customer portal shall maintain at least 99.1% availability during each published service period for scenario 1.",
+    "label": "Availability"
+  },
+  {
+    "text": "The booking service shall maintain at least 99.2% availability during each published service period for scenario 2.",
+    "label": "Availability"
+  },
+  {
+    "text": "The payment platform shall maintain at least 99.3% availability during each published service period for scenario 3.",
+    "label": "Availability"
+  },
+  {
+    "text": "The student system shall maintain at least 99.4% availability during each published service period for scenario 4.",
+    "label": "Availability"
+  },
+  {
+    "text": "The inventory system shall maintain at least 99.5% availability during each published service period for scenario 5.",
+    "label": "Availability"
+  },
+  {
+    "text": "The reporting service shall maintain at least 99.6% availability during each published service period for scenario 6.",
+    "label": "Availability"
+  },
+  {
+    "text": "The mobile backend shall maintain at least 99.7% availability during each published service period for scenario 7.",
+    "label": "Availability"
+  },
+  {
+    "text": "The order service shall maintain at least 99.8% availability during each published service period for scenario 8.",
+    "label": "Availability"
+  },
+  {
+    "text": "The employee portal shall maintain at least 99.9% availability during each published service period for scenario 9.",
+    "label": "Availability"
+  },
+  {
+    "text": "The public API shall maintain at least 99.0% availability during each published service period for scenario 10.",
+    "label": "Availability"
+  },
+  {
+    "text": "The billing system shall maintain at least 99.1% availability during each published service period for scenario 11.",
+    "label": "Availability"
+  },
+  {
+    "text": "The learning platform shall maintain at least 99.2% availability during each published service period for scenario 12.",
+    "label": "Availability"
+  },
+  {
+    "text": "The warehouse service shall maintain at least 99.3% availability during each published service period for scenario 13.",
+    "label": "Availability"
+  },
+  {
+    "text": "The authentication service shall maintain at least 99.4% availability during each published service period for scenario 14.",
+    "label": "Availability"
+  },
+  {
+    "text": "The analytics platform shall maintain at least 99.5% availability during each published service period for scenario 15.",
+    "label": "Availability"
+  },
+  {
+    "text": "The document service shall maintain at least 99.6% availability during each published service period for scenario 16.",
+    "label": "Availability"
+  },
+  {
+    "text": "The appointment system shall maintain at least 99.7% availability during each published service period for scenario 17.",
+    "label": "Availability"
+  },
+  {
+    "text": "The notification service shall maintain at least 99.8% availability during each published service period for scenario 18.",
+    "label": "Availability"
+  },
+  {
+    "text": "The e-commerce platform shall maintain at least 99.9% availability during each published service period for scenario 19.",
+    "label": "Availability"
+  },
+  {
+    "text": "The support portal shall maintain at least 99.0% availability during each published service period for scenario 20.",
+    "label": "Availability"
+  },
+  {
+    "text": "The customer portal shall maintain at least 99.1% availability during each published service period for scenario 21.",
+    "label": "Availability"
+  },
+  {
+    "text": "The booking service shall maintain at least 99.2% availability during each published service period for scenario 22.",
+    "label": "Availability"
+  },
+  {
+    "text": "The payment platform shall maintain at least 99.3% availability during each published service period for scenario 23.",
+    "label": "Availability"
+  },
+  {
+    "text": "The student system shall maintain at least 99.4% availability during each published service period for scenario 24.",
+    "label": "Availability"
+  },
+  {
+    "text": "The inventory system shall maintain at least 99.5% availability during each published service period for scenario 25.",
+    "label": "Availability"
+  },
+  {
+    "text": "The reporting service shall maintain at least 99.6% availability during each published service period for scenario 26.",
+    "label": "Availability"
+  },
+  {
+    "text": "The mobile backend shall maintain at least 99.7% availability during each published service period for scenario 27.",
+    "label": "Availability"
+  },
+  {
+    "text": "The order service shall maintain at least 99.8% availability during each published service period for scenario 28.",
+    "label": "Availability"
+  },
+  {
+    "text": "The employee portal shall maintain at least 99.9% availability during each published service period for scenario 29.",
+    "label": "Availability"
+  },
+  {
+    "text": "The public API shall maintain at least 99.0% availability during each published service period for scenario 30.",
+    "label": "Availability"
+  },
+  {
+    "text": "The billing system shall maintain at least 99.1% availability during each published service period for scenario 31.",
+    "label": "Availability"
+  },
+  {
+    "text": "The learning platform shall maintain at least 99.2% availability during each published service period for scenario 32.",
+    "label": "Availability"
+  },
+  {
+    "text": "The warehouse service shall maintain at least 99.3% availability during each published service period for scenario 33.",
+    "label": "Availability"
+  },
+  {
+    "text": "The authentication service shall maintain at least 99.4% availability during each published service period for scenario 34.",
+    "label": "Availability"
+  },
+  {
+    "text": "The analytics platform shall maintain at least 99.5% availability during each published service period for scenario 35.",
+    "label": "Availability"
+  },
+  {
+    "text": "The document service shall maintain at least 99.6% availability during each published service period for scenario 36.",
+    "label": "Availability"
+  },
+  {
+    "text": "The appointment system shall maintain at least 99.7% availability during each published service period for scenario 37.",
+    "label": "Availability"
+  },
+  {
+    "text": "The notification service shall maintain at least 99.8% availability during each published service period for scenario 38.",
+    "label": "Availability"
+  },
+  {
+    "text": "The e-commerce platform shall maintain at least 99.9% availability during each published service period for scenario 39.",
+    "label": "Availability"
+  },
+  {
+    "text": "The support portal shall maintain at least 99.0% availability during each published service period for scenario 40.",
+    "label": "Availability"
+  },
+  {
+    "text": "The customer portal shall maintain at least 99.1% availability during each published service period for scenario 41.",
+    "label": "Availability"
+  },
+  {
+    "text": "The booking service shall maintain at least 99.2% availability during each published service period for scenario 42.",
+    "label": "Availability"
+  },
+  {
+    "text": "The payment platform shall maintain at least 99.3% availability during each published service period for scenario 43.",
+    "label": "Availability"
+  },
+  {
+    "text": "The student system shall maintain at least 99.4% availability during each published service period for scenario 44.",
+    "label": "Availability"
+  },
+  {
+    "text": "The inventory system shall maintain at least 99.5% availability during each published service period for scenario 45.",
+    "label": "Availability"
+  },
+  {
+    "text": "The reporting service shall maintain at least 99.6% availability during each published service period for scenario 46.",
+    "label": "Availability"
+  },
+  {
+    "text": "The mobile backend shall maintain at least 99.7% availability during each published service period for scenario 47.",
+    "label": "Availability"
+  },
+  {
+    "text": "The order service shall maintain at least 99.8% availability during each published service period for scenario 48.",
+    "label": "Availability"
+  },
+  {
+    "text": "The employee portal shall maintain at least 99.9% availability during each published service period for scenario 49.",
+    "label": "Availability"
+  },
+  {
+    "text": "The public API shall maintain at least 99.0% availability during each published service period for scenario 50.",
+    "label": "Availability"
+  },
+  {
+    "text": "The customer portal shall automatically fail over to a standby instance for scenario 1.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The booking service shall resume from the last valid checkpoint for scenario 2.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The payment platform shall preserve committed transactions during a node failure for scenario 3.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The student system shall retry failed message delivery without losing the message for scenario 4.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The inventory system shall continue core operations when one noncritical component fails for scenario 5.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The reporting service shall restore service from the latest valid backup for scenario 6.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The mobile backend shall redirect requests away from unhealthy instances for scenario 7.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The order service shall recover interrupted jobs after a worker restart for scenario 8.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The employee portal shall retain pending requests during a temporary dependency outage for scenario 9.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The public API shall switch to a redundant storage or network path after failure for scenario 10.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The billing system shall automatically fail over to a standby instance for scenario 11.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The learning platform shall resume from the last valid checkpoint for scenario 12.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The warehouse service shall preserve committed transactions during a node failure for scenario 13.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The authentication service shall retry failed message delivery without losing the message for scenario 14.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The analytics platform shall continue core operations when one noncritical component fails for scenario 15.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The document service shall restore service from the latest valid backup for scenario 16.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The appointment system shall redirect requests away from unhealthy instances for scenario 17.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The notification service shall recover interrupted jobs after a worker restart for scenario 18.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The e-commerce platform shall retain pending requests during a temporary dependency outage for scenario 19.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The support portal shall switch to a redundant storage or network path after failure for scenario 20.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The customer portal shall automatically fail over to a standby instance for scenario 21.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The booking service shall resume from the last valid checkpoint for scenario 22.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The payment platform shall preserve committed transactions during a node failure for scenario 23.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The student system shall retry failed message delivery without losing the message for scenario 24.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The inventory system shall continue core operations when one noncritical component fails for scenario 25.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The reporting service shall restore service from the latest valid backup for scenario 26.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The mobile backend shall redirect requests away from unhealthy instances for scenario 27.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The order service shall recover interrupted jobs after a worker restart for scenario 28.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The employee portal shall retain pending requests during a temporary dependency outage for scenario 29.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The public API shall switch to a redundant storage or network path after failure for scenario 30.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The billing system shall automatically fail over to a standby instance for scenario 31.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The learning platform shall resume from the last valid checkpoint for scenario 32.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The warehouse service shall preserve committed transactions during a node failure for scenario 33.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The authentication service shall retry failed message delivery without losing the message for scenario 34.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The analytics platform shall continue core operations when one noncritical component fails for scenario 35.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The document service shall restore service from the latest valid backup for scenario 36.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The appointment system shall redirect requests away from unhealthy instances for scenario 37.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The notification service shall recover interrupted jobs after a worker restart for scenario 38.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The e-commerce platform shall retain pending requests during a temporary dependency outage for scenario 39.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The support portal shall switch to a redundant storage or network path after failure for scenario 40.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The customer portal shall automatically fail over to a standby instance for scenario 41.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The booking service shall resume from the last valid checkpoint for scenario 42.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The payment platform shall preserve committed transactions during a node failure for scenario 43.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The student system shall retry failed message delivery without losing the message for scenario 44.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The inventory system shall continue core operations when one noncritical component fails for scenario 45.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The reporting service shall restore service from the latest valid backup for scenario 46.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The mobile backend shall redirect requests away from unhealthy instances for scenario 47.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The order service shall recover interrupted jobs after a worker restart for scenario 48.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The employee portal shall retain pending requests during a temporary dependency outage for scenario 49.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The public API shall switch to a redundant storage or network path after failure for scenario 50.",
+    "label": "Fault Tolerance"
+  },
+  {
+    "text": "The customer portal shall comply with applicable data-protection legislation for scenario 1.",
+    "label": "Legal"
+  },
+  {
+    "text": "The booking service shall retain required records for the statutory retention period for scenario 2.",
+    "label": "Legal"
+  },
+  {
+    "text": "The payment platform shall obtain user consent where legally required for scenario 3.",
+    "label": "Legal"
+  },
+  {
+    "text": "The student system shall support lawful personal-data access requests for scenario 4.",
+    "label": "Legal"
+  },
+  {
+    "text": "The inventory system shall comply with applicable electronic-transaction regulations for scenario 5.",
+    "label": "Legal"
+  },
+  {
+    "text": "The reporting service shall enforce third-party software licensing restrictions for scenario 6.",
+    "label": "Legal"
+  },
+  {
+    "text": "The mobile backend shall preserve audit records required by financial regulations for scenario 7.",
+    "label": "Legal"
+  },
+  {
+    "text": "The order service shall comply with applicable accessibility legislation for scenario 8.",
+    "label": "Legal"
+  },
+  {
+    "text": "The employee portal shall support legally required withdrawal of consent for scenario 9.",
+    "label": "Legal"
+  },
+  {
+    "text": "The public API shall comply with applicable records-management obligations for scenario 10.",
+    "label": "Legal"
+  },
+  {
+    "text": "The billing system shall comply with applicable data-protection legislation for scenario 11.",
+    "label": "Legal"
+  },
+  {
+    "text": "The learning platform shall retain required records for the statutory retention period for scenario 12.",
+    "label": "Legal"
+  },
+  {
+    "text": "The warehouse service shall obtain user consent where legally required for scenario 13.",
+    "label": "Legal"
+  },
+  {
+    "text": "The authentication service shall support lawful personal-data access requests for scenario 14.",
+    "label": "Legal"
+  },
+  {
+    "text": "The analytics platform shall comply with applicable electronic-transaction regulations for scenario 15.",
+    "label": "Legal"
+  },
+  {
+    "text": "The document service shall enforce third-party software licensing restrictions for scenario 16.",
+    "label": "Legal"
+  },
+  {
+    "text": "The appointment system shall preserve audit records required by financial regulations for scenario 17.",
+    "label": "Legal"
+  },
+  {
+    "text": "The notification service shall comply with applicable accessibility legislation for scenario 18.",
+    "label": "Legal"
+  },
+  {
+    "text": "The e-commerce platform shall support legally required withdrawal of consent for scenario 19.",
+    "label": "Legal"
+  },
+  {
+    "text": "The support portal shall comply with applicable records-management obligations for scenario 20.",
+    "label": "Legal"
+  },
+  {
+    "text": "The customer portal shall comply with applicable data-protection legislation for scenario 21.",
+    "label": "Legal"
+  },
+  {
+    "text": "The booking service shall retain required records for the statutory retention period for scenario 22.",
+    "label": "Legal"
+  },
+  {
+    "text": "The payment platform shall obtain user consent where legally required for scenario 23.",
+    "label": "Legal"
+  },
+  {
+    "text": "The student system shall support lawful personal-data access requests for scenario 24.",
+    "label": "Legal"
+  },
+  {
+    "text": "The inventory system shall comply with applicable electronic-transaction regulations for scenario 25.",
+    "label": "Legal"
+  },
+  {
+    "text": "The reporting service shall enforce third-party software licensing restrictions for scenario 26.",
+    "label": "Legal"
+  },
+  {
+    "text": "The mobile backend shall preserve audit records required by financial regulations for scenario 27.",
+    "label": "Legal"
+  },
+  {
+    "text": "The order service shall comply with applicable accessibility legislation for scenario 28.",
+    "label": "Legal"
+  },
+  {
+    "text": "The employee portal shall support legally required withdrawal of consent for scenario 29.",
+    "label": "Legal"
+  },
+  {
+    "text": "The public API shall comply with applicable records-management obligations for scenario 30.",
+    "label": "Legal"
+  },
+  {
+    "text": "The billing system shall comply with applicable data-protection legislation for scenario 31.",
+    "label": "Legal"
+  },
+  {
+    "text": "The learning platform shall retain required records for the statutory retention period for scenario 32.",
+    "label": "Legal"
+  },
+  {
+    "text": "The warehouse service shall obtain user consent where legally required for scenario 33.",
+    "label": "Legal"
+  },
+  {
+    "text": "The authentication service shall support lawful personal-data access requests for scenario 34.",
+    "label": "Legal"
+  },
+  {
+    "text": "The analytics platform shall comply with applicable electronic-transaction regulations for scenario 35.",
+    "label": "Legal"
+  },
+  {
+    "text": "The document service shall enforce third-party software licensing restrictions for scenario 36.",
+    "label": "Legal"
+  },
+  {
+    "text": "The appointment system shall preserve audit records required by financial regulations for scenario 37.",
+    "label": "Legal"
+  },
+  {
+    "text": "The notification service shall comply with applicable accessibility legislation for scenario 38.",
+    "label": "Legal"
+  },
+  {
+    "text": "The e-commerce platform shall support legally required withdrawal of consent for scenario 39.",
+    "label": "Legal"
+  },
+  {
+    "text": "The support portal shall comply with applicable records-management obligations for scenario 40.",
+    "label": "Legal"
+  },
+  {
+    "text": "The customer portal shall comply with applicable data-protection legislation for scenario 41.",
+    "label": "Legal"
+  },
+  {
+    "text": "The booking service shall retain required records for the statutory retention period for scenario 42.",
+    "label": "Legal"
+  },
+  {
+    "text": "The payment platform shall obtain user consent where legally required for scenario 43.",
+    "label": "Legal"
+  },
+  {
+    "text": "The student system shall support lawful personal-data access requests for scenario 44.",
+    "label": "Legal"
+  },
+  {
+    "text": "The inventory system shall comply with applicable electronic-transaction regulations for scenario 45.",
+    "label": "Legal"
+  },
+  {
+    "text": "The reporting service shall enforce third-party software licensing restrictions for scenario 46.",
+    "label": "Legal"
+  },
+  {
+    "text": "The mobile backend shall preserve audit records required by financial regulations for scenario 47.",
+    "label": "Legal"
+  },
+  {
+    "text": "The order service shall comply with applicable accessibility legislation for scenario 48.",
+    "label": "Legal"
+  },
+  {
+    "text": "The employee portal shall support legally required withdrawal of consent for scenario 49.",
+    "label": "Legal"
+  },
+  {
+    "text": "The public API shall comply with applicable records-management obligations for scenario 50.",
+    "label": "Legal"
+  },
+  {
+    "text": "The customer portal shall use a consistent color palette across all screens for scenario 1.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The booking service shall use approved corporate fonts and branding for scenario 2.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The payment platform shall present a clean and professional visual appearance for scenario 3.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The student system shall maintain consistent spacing and alignment for scenario 4.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The inventory system shall use a consistent icon style throughout the interface for scenario 5.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The reporting service shall use consistent visual treatment for buttons and controls for scenario 6.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The mobile backend shall follow the approved visual style guide for scenario 7.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The order service shall use consistent typography across pages for scenario 8.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The employee portal shall visually distinguish warnings, errors, and information messages for scenario 9.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The public API shall maintain a consistent theme across all major workflows for scenario 10.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The billing system shall use a consistent color palette across all screens for scenario 11.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The learning platform shall use approved corporate fonts and branding for scenario 12.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The warehouse service shall present a clean and professional visual appearance for scenario 13.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The authentication service shall maintain consistent spacing and alignment for scenario 14.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The analytics platform shall use a consistent icon style throughout the interface for scenario 15.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The document service shall use consistent visual treatment for buttons and controls for scenario 16.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The appointment system shall follow the approved visual style guide for scenario 17.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The notification service shall use consistent typography across pages for scenario 18.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The e-commerce platform shall visually distinguish warnings, errors, and information messages for scenario 19.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The support portal shall maintain a consistent theme across all major workflows for scenario 20.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The customer portal shall use a consistent color palette across all screens for scenario 21.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The booking service shall use approved corporate fonts and branding for scenario 22.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The payment platform shall present a clean and professional visual appearance for scenario 23.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The student system shall maintain consistent spacing and alignment for scenario 24.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The inventory system shall use a consistent icon style throughout the interface for scenario 25.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The reporting service shall use consistent visual treatment for buttons and controls for scenario 26.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The mobile backend shall follow the approved visual style guide for scenario 27.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The order service shall use consistent typography across pages for scenario 28.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The employee portal shall visually distinguish warnings, errors, and information messages for scenario 29.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The public API shall maintain a consistent theme across all major workflows for scenario 30.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The billing system shall use a consistent color palette across all screens for scenario 31.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The learning platform shall use approved corporate fonts and branding for scenario 32.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The warehouse service shall present a clean and professional visual appearance for scenario 33.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The authentication service shall maintain consistent spacing and alignment for scenario 34.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The analytics platform shall use a consistent icon style throughout the interface for scenario 35.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The document service shall use consistent visual treatment for buttons and controls for scenario 36.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The appointment system shall follow the approved visual style guide for scenario 37.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The notification service shall use consistent typography across pages for scenario 38.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The e-commerce platform shall visually distinguish warnings, errors, and information messages for scenario 39.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The support portal shall maintain a consistent theme across all major workflows for scenario 40.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The customer portal shall use a consistent color palette across all screens for scenario 41.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The booking service shall use approved corporate fonts and branding for scenario 42.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The payment platform shall present a clean and professional visual appearance for scenario 43.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The student system shall maintain consistent spacing and alignment for scenario 44.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The inventory system shall use a consistent icon style throughout the interface for scenario 45.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The reporting service shall use consistent visual treatment for buttons and controls for scenario 46.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The mobile backend shall follow the approved visual style guide for scenario 47.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The order service shall use consistent typography across pages for scenario 48.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The employee portal shall visually distinguish warnings, errors, and information messages for scenario 49.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The public API shall maintain a consistent theme across all major workflows for scenario 50.",
+    "label": "Look and Feel"
+  },
+  {
+    "text": "The customer portal shall be divided into modules that can be modified independently for scenario 1.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The booking service shall externalize configuration so routine changes do not require source-code edits for scenario 2.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The payment platform shall use documented coding standards for scenario 3.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The student system shall support replacing individual components with minimal impact on others for scenario 4.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The inventory system shall maintain developer documentation for public interfaces for scenario 5.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The reporting service shall minimize duplicated business logic for scenario 6.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The mobile backend shall use clear module boundaries for scenario 7.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The order service shall include automated tests for critical modules for scenario 8.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The employee portal shall isolate vendor-specific logic behind adapters for scenario 9.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The public API shall support extension through well-defined interfaces for scenario 10.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The billing system shall be divided into modules that can be modified independently for scenario 11.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The learning platform shall externalize configuration so routine changes do not require source-code edits for scenario 12.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The warehouse service shall use documented coding standards for scenario 13.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The authentication service shall support replacing individual components with minimal impact on others for scenario 14.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The analytics platform shall maintain developer documentation for public interfaces for scenario 15.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The document service shall minimize duplicated business logic for scenario 16.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The appointment system shall use clear module boundaries for scenario 17.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The notification service shall include automated tests for critical modules for scenario 18.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The e-commerce platform shall isolate vendor-specific logic behind adapters for scenario 19.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The support portal shall support extension through well-defined interfaces for scenario 20.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The customer portal shall be divided into modules that can be modified independently for scenario 21.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The booking service shall externalize configuration so routine changes do not require source-code edits for scenario 22.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The payment platform shall use documented coding standards for scenario 23.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The student system shall support replacing individual components with minimal impact on others for scenario 24.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The inventory system shall maintain developer documentation for public interfaces for scenario 25.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The reporting service shall minimize duplicated business logic for scenario 26.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The mobile backend shall use clear module boundaries for scenario 27.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The order service shall include automated tests for critical modules for scenario 28.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The employee portal shall isolate vendor-specific logic behind adapters for scenario 29.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The public API shall support extension through well-defined interfaces for scenario 30.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The billing system shall be divided into modules that can be modified independently for scenario 31.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The learning platform shall externalize configuration so routine changes do not require source-code edits for scenario 32.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The warehouse service shall use documented coding standards for scenario 33.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The authentication service shall support replacing individual components with minimal impact on others for scenario 34.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The analytics platform shall maintain developer documentation for public interfaces for scenario 35.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The document service shall minimize duplicated business logic for scenario 36.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The appointment system shall use clear module boundaries for scenario 37.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The notification service shall include automated tests for critical modules for scenario 38.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The e-commerce platform shall isolate vendor-specific logic behind adapters for scenario 39.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The support portal shall support extension through well-defined interfaces for scenario 40.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The customer portal shall be divided into modules that can be modified independently for scenario 41.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The booking service shall externalize configuration so routine changes do not require source-code edits for scenario 42.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The payment platform shall use documented coding standards for scenario 43.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The student system shall support replacing individual components with minimal impact on others for scenario 44.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The inventory system shall maintain developer documentation for public interfaces for scenario 45.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The reporting service shall minimize duplicated business logic for scenario 46.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The mobile backend shall use clear module boundaries for scenario 47.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The order service shall include automated tests for critical modules for scenario 48.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The employee portal shall isolate vendor-specific logic behind adapters for scenario 49.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The public API shall support extension through well-defined interfaces for scenario 50.",
+    "label": "Maintainability"
+  },
+  {
+    "text": "The customer portal shall integrate with the approved enterprise identity provider for scenario 1.",
+    "label": "Operational"
+  },
+  {
+    "text": "The booking service shall send email through the organization SMTP service for scenario 2.",
+    "label": "Operational"
+  },
+  {
+    "text": "The payment platform shall publish operational events to the approved message broker for scenario 3.",
+    "label": "Operational"
+  },
+  {
+    "text": "The student system shall write logs to the centralized logging platform for scenario 4.",
+    "label": "Operational"
+  },
+  {
+    "text": "The inventory system shall send metrics to the enterprise monitoring service for scenario 5.",
+    "label": "Operational"
+  },
+  {
+    "text": "The reporting service shall exchange data with the external billing API for scenario 6.",
+    "label": "Operational"
+  },
+  {
+    "text": "The mobile backend shall run scheduled jobs through the enterprise scheduler for scenario 7.",
+    "label": "Operational"
+  },
+  {
+    "text": "The order service shall store documents in the approved document repository for scenario 8.",
+    "label": "Operational"
+  },
+  {
+    "text": "The employee portal shall use the corporate secrets-management service for scenario 9.",
+    "label": "Operational"
+  },
+  {
+    "text": "The public API shall synchronize reference data with the master-data service for scenario 10.",
+    "label": "Operational"
+  },
+  {
+    "text": "The billing system shall integrate with the approved enterprise identity provider for scenario 11.",
+    "label": "Operational"
+  },
+  {
+    "text": "The learning platform shall send email through the organization SMTP service for scenario 12.",
+    "label": "Operational"
+  },
+  {
+    "text": "The warehouse service shall publish operational events to the approved message broker for scenario 13.",
+    "label": "Operational"
+  },
+  {
+    "text": "The authentication service shall write logs to the centralized logging platform for scenario 14.",
+    "label": "Operational"
+  },
+  {
+    "text": "The analytics platform shall send metrics to the enterprise monitoring service for scenario 15.",
+    "label": "Operational"
+  },
+  {
+    "text": "The document service shall exchange data with the external billing API for scenario 16.",
+    "label": "Operational"
+  },
+  {
+    "text": "The appointment system shall run scheduled jobs through the enterprise scheduler for scenario 17.",
+    "label": "Operational"
+  },
+  {
+    "text": "The notification service shall store documents in the approved document repository for scenario 18.",
+    "label": "Operational"
+  },
+  {
+    "text": "The e-commerce platform shall use the corporate secrets-management service for scenario 19.",
+    "label": "Operational"
+  },
+  {
+    "text": "The support portal shall synchronize reference data with the master-data service for scenario 20.",
+    "label": "Operational"
+  },
+  {
+    "text": "The customer portal shall integrate with the approved enterprise identity provider for scenario 21.",
+    "label": "Operational"
+  },
+  {
+    "text": "The booking service shall send email through the organization SMTP service for scenario 22.",
+    "label": "Operational"
+  },
+  {
+    "text": "The payment platform shall publish operational events to the approved message broker for scenario 23.",
+    "label": "Operational"
+  },
+  {
+    "text": "The student system shall write logs to the centralized logging platform for scenario 24.",
+    "label": "Operational"
+  },
+  {
+    "text": "The inventory system shall send metrics to the enterprise monitoring service for scenario 25.",
+    "label": "Operational"
+  },
+  {
+    "text": "The reporting service shall exchange data with the external billing API for scenario 26.",
+    "label": "Operational"
+  },
+  {
+    "text": "The mobile backend shall run scheduled jobs through the enterprise scheduler for scenario 27.",
+    "label": "Operational"
+  },
+  {
+    "text": "The order service shall store documents in the approved document repository for scenario 28.",
+    "label": "Operational"
+  },
+  {
+    "text": "The employee portal shall use the corporate secrets-management service for scenario 29.",
+    "label": "Operational"
+  },
+  {
+    "text": "The public API shall synchronize reference data with the master-data service for scenario 30.",
+    "label": "Operational"
+  },
+  {
+    "text": "The billing system shall integrate with the approved enterprise identity provider for scenario 31.",
+    "label": "Operational"
+  },
+  {
+    "text": "The learning platform shall send email through the organization SMTP service for scenario 32.",
+    "label": "Operational"
+  },
+  {
+    "text": "The warehouse service shall publish operational events to the approved message broker for scenario 33.",
+    "label": "Operational"
+  },
+  {
+    "text": "The authentication service shall write logs to the centralized logging platform for scenario 34.",
+    "label": "Operational"
+  },
+  {
+    "text": "The analytics platform shall send metrics to the enterprise monitoring service for scenario 35.",
+    "label": "Operational"
+  },
+  {
+    "text": "The document service shall exchange data with the external billing API for scenario 36.",
+    "label": "Operational"
+  },
+  {
+    "text": "The appointment system shall run scheduled jobs through the enterprise scheduler for scenario 37.",
+    "label": "Operational"
+  },
+  {
+    "text": "The notification service shall store documents in the approved document repository for scenario 38.",
+    "label": "Operational"
+  },
+  {
+    "text": "The e-commerce platform shall use the corporate secrets-management service for scenario 39.",
+    "label": "Operational"
+  },
+  {
+    "text": "The support portal shall synchronize reference data with the master-data service for scenario 40.",
+    "label": "Operational"
+  },
+  {
+    "text": "The customer portal shall integrate with the approved enterprise identity provider for scenario 41.",
+    "label": "Operational"
+  },
+  {
+    "text": "The booking service shall send email through the organization SMTP service for scenario 42.",
+    "label": "Operational"
+  },
+  {
+    "text": "The payment platform shall publish operational events to the approved message broker for scenario 43.",
+    "label": "Operational"
+  },
+  {
+    "text": "The student system shall write logs to the centralized logging platform for scenario 44.",
+    "label": "Operational"
+  },
+  {
+    "text": "The inventory system shall send metrics to the enterprise monitoring service for scenario 45.",
+    "label": "Operational"
+  },
+  {
+    "text": "The reporting service shall exchange data with the external billing API for scenario 46.",
+    "label": "Operational"
+  },
+  {
+    "text": "The mobile backend shall run scheduled jobs through the enterprise scheduler for scenario 47.",
+    "label": "Operational"
+  },
+  {
+    "text": "The order service shall store documents in the approved document repository for scenario 48.",
+    "label": "Operational"
+  },
+  {
+    "text": "The employee portal shall use the corporate secrets-management service for scenario 49.",
+    "label": "Operational"
+  },
+  {
+    "text": "The public API shall synchronize reference data with the master-data service for scenario 50.",
+    "label": "Operational"
+  },
+  {
+    "text": "The customer portal shall return 95% of standard requests within 500 milliseconds for scenario 1.",
+    "label": "Performance"
+  },
+  {
+    "text": "The booking service shall complete standard searches within two seconds for scenario 2.",
+    "label": "Performance"
+  },
+  {
+    "text": "The payment platform shall load the main dashboard within three seconds for scenario 3.",
+    "label": "Performance"
+  },
+  {
+    "text": "The student system shall process at least 200 transactions per second under normal load for scenario 4.",
+    "label": "Performance"
+  },
+  {
+    "text": "The inventory system shall generate a standard report within ten seconds for scenario 5.",
+    "label": "Performance"
+  },
+  {
+    "text": "The reporting service shall acknowledge submitted requests within one second for scenario 6.",
+    "label": "Performance"
+  },
+  {
+    "text": "The mobile backend shall process 10,000 records within five minutes for scenario 7.",
+    "label": "Performance"
+  },
+  {
+    "text": "The order service shall display saved changes within two seconds for scenario 8.",
+    "label": "Performance"
+  },
+  {
+    "text": "The employee portal shall maintain average API latency below 800 milliseconds for scenario 9.",
+    "label": "Performance"
+  },
+  {
+    "text": "The public API shall complete authentication requests within two seconds for scenario 10.",
+    "label": "Performance"
+  },
+  {
+    "text": "The billing system shall return 95% of standard requests within 500 milliseconds for scenario 11.",
+    "label": "Performance"
+  },
+  {
+    "text": "The learning platform shall complete standard searches within two seconds for scenario 12.",
+    "label": "Performance"
+  },
+  {
+    "text": "The warehouse service shall load the main dashboard within three seconds for scenario 13.",
+    "label": "Performance"
+  },
+  {
+    "text": "The authentication service shall process at least 200 transactions per second under normal load for scenario 14.",
+    "label": "Performance"
+  },
+  {
+    "text": "The analytics platform shall generate a standard report within ten seconds for scenario 15.",
+    "label": "Performance"
+  },
+  {
+    "text": "The document service shall acknowledge submitted requests within one second for scenario 16.",
+    "label": "Performance"
+  },
+  {
+    "text": "The appointment system shall process 10,000 records within five minutes for scenario 17.",
+    "label": "Performance"
+  },
+  {
+    "text": "The notification service shall display saved changes within two seconds for scenario 18.",
+    "label": "Performance"
+  },
+  {
+    "text": "The e-commerce platform shall maintain average API latency below 800 milliseconds for scenario 19.",
+    "label": "Performance"
+  },
+  {
+    "text": "The support portal shall complete authentication requests within two seconds for scenario 20.",
+    "label": "Performance"
+  },
+  {
+    "text": "The customer portal shall return 95% of standard requests within 500 milliseconds for scenario 21.",
+    "label": "Performance"
+  },
+  {
+    "text": "The booking service shall complete standard searches within two seconds for scenario 22.",
+    "label": "Performance"
+  },
+  {
+    "text": "The payment platform shall load the main dashboard within three seconds for scenario 23.",
+    "label": "Performance"
+  },
+  {
+    "text": "The student system shall process at least 200 transactions per second under normal load for scenario 24.",
+    "label": "Performance"
+  },
+  {
+    "text": "The inventory system shall generate a standard report within ten seconds for scenario 25.",
+    "label": "Performance"
+  },
+  {
+    "text": "The reporting service shall acknowledge submitted requests within one second for scenario 26.",
+    "label": "Performance"
+  },
+  {
+    "text": "The mobile backend shall process 10,000 records within five minutes for scenario 27.",
+    "label": "Performance"
+  },
+  {
+    "text": "The order service shall display saved changes within two seconds for scenario 28.",
+    "label": "Performance"
+  },
+  {
+    "text": "The employee portal shall maintain average API latency below 800 milliseconds for scenario 29.",
+    "label": "Performance"
+  },
+  {
+    "text": "The public API shall complete authentication requests within two seconds for scenario 30.",
+    "label": "Performance"
+  },
+  {
+    "text": "The billing system shall return 95% of standard requests within 500 milliseconds for scenario 31.",
+    "label": "Performance"
+  },
+  {
+    "text": "The learning platform shall complete standard searches within two seconds for scenario 32.",
+    "label": "Performance"
+  },
+  {
+    "text": "The warehouse service shall load the main dashboard within three seconds for scenario 33.",
+    "label": "Performance"
+  },
+  {
+    "text": "The authentication service shall process at least 200 transactions per second under normal load for scenario 34.",
+    "label": "Performance"
+  },
+  {
+    "text": "The analytics platform shall generate a standard report within ten seconds for scenario 35.",
+    "label": "Performance"
+  },
+  {
+    "text": "The document service shall acknowledge submitted requests within one second for scenario 36.",
+    "label": "Performance"
+  },
+  {
+    "text": "The appointment system shall process 10,000 records within five minutes for scenario 37.",
+    "label": "Performance"
+  },
+  {
+    "text": "The notification service shall display saved changes within two seconds for scenario 38.",
+    "label": "Performance"
+  },
+  {
+    "text": "The e-commerce platform shall maintain average API latency below 800 milliseconds for scenario 39.",
+    "label": "Performance"
+  },
+  {
+    "text": "The support portal shall complete authentication requests within two seconds for scenario 40.",
+    "label": "Performance"
+  },
+  {
+    "text": "The customer portal shall return 95% of standard requests within 500 milliseconds for scenario 41.",
+    "label": "Performance"
+  },
+  {
+    "text": "The booking service shall complete standard searches within two seconds for scenario 42.",
+    "label": "Performance"
+  },
+  {
+    "text": "The payment platform shall load the main dashboard within three seconds for scenario 43.",
+    "label": "Performance"
+  },
+  {
+    "text": "The student system shall process at least 200 transactions per second under normal load for scenario 44.",
+    "label": "Performance"
+  },
+  {
+    "text": "The inventory system shall generate a standard report within ten seconds for scenario 45.",
+    "label": "Performance"
+  },
+  {
+    "text": "The reporting service shall acknowledge submitted requests within one second for scenario 46.",
+    "label": "Performance"
+  },
+  {
+    "text": "The mobile backend shall process 10,000 records within five minutes for scenario 47.",
+    "label": "Performance"
+  },
+  {
+    "text": "The order service shall display saved changes within two seconds for scenario 48.",
+    "label": "Performance"
+  },
+  {
+    "text": "The employee portal shall maintain average API latency below 800 milliseconds for scenario 49.",
+    "label": "Performance"
+  },
+  {
+    "text": "The public API shall complete authentication requests within two seconds for scenario 50.",
+    "label": "Performance"
+  },
+  {
+    "text": "The customer portal shall run on both Windows and Linux operating systems for scenario 1.",
+    "label": "Portability"
+  },
+  {
+    "text": "The booking service shall support deployment on both on-premises and cloud environments for scenario 2.",
+    "label": "Portability"
+  },
+  {
+    "text": "The payment platform shall operate on current Chrome, Firefox, Edge, and Safari browsers for scenario 3.",
+    "label": "Portability"
+  },
+  {
+    "text": "The student system shall run on supported x86-64 and ARM64 architectures for scenario 4.",
+    "label": "Portability"
+  },
+  {
+    "text": "The inventory system shall support migration between supported cloud providers without business-logic changes for scenario 5.",
+    "label": "Portability"
+  },
+  {
+    "text": "The reporting service shall operate on both Android and iOS platforms for scenario 6.",
+    "label": "Portability"
+  },
+  {
+    "text": "The mobile backend shall support deployment in virtual-machine and container environments for scenario 7.",
+    "label": "Portability"
+  },
+  {
+    "text": "The order service shall avoid dependencies on a single operating system for scenario 8.",
+    "label": "Portability"
+  },
+  {
+    "text": "The employee portal shall support both PostgreSQL and MySQL through configurable drivers for scenario 9.",
+    "label": "Portability"
+  },
+  {
+    "text": "The public API shall operate across supported desktop operating environments for scenario 10.",
+    "label": "Portability"
+  },
+  {
+    "text": "The billing system shall run on both Windows and Linux operating systems for scenario 11.",
+    "label": "Portability"
+  },
+  {
+    "text": "The learning platform shall support deployment on both on-premises and cloud environments for scenario 12.",
+    "label": "Portability"
+  },
+  {
+    "text": "The warehouse service shall operate on current Chrome, Firefox, Edge, and Safari browsers for scenario 13.",
+    "label": "Portability"
+  },
+  {
+    "text": "The authentication service shall run on supported x86-64 and ARM64 architectures for scenario 14.",
+    "label": "Portability"
+  },
+  {
+    "text": "The analytics platform shall support migration between supported cloud providers without business-logic changes for scenario 15.",
+    "label": "Portability"
+  },
+  {
+    "text": "The document service shall operate on both Android and iOS platforms for scenario 16.",
+    "label": "Portability"
+  },
+  {
+    "text": "The appointment system shall support deployment in virtual-machine and container environments for scenario 17.",
+    "label": "Portability"
+  },
+  {
+    "text": "The notification service shall avoid dependencies on a single operating system for scenario 18.",
+    "label": "Portability"
+  },
+  {
+    "text": "The e-commerce platform shall support both PostgreSQL and MySQL through configurable drivers for scenario 19.",
+    "label": "Portability"
+  },
+  {
+    "text": "The support portal shall operate across supported desktop operating environments for scenario 20.",
+    "label": "Portability"
+  },
+  {
+    "text": "The customer portal shall run on both Windows and Linux operating systems for scenario 21.",
+    "label": "Portability"
+  },
+  {
+    "text": "The booking service shall support deployment on both on-premises and cloud environments for scenario 22.",
+    "label": "Portability"
+  },
+  {
+    "text": "The payment platform shall operate on current Chrome, Firefox, Edge, and Safari browsers for scenario 23.",
+    "label": "Portability"
+  },
+  {
+    "text": "The student system shall run on supported x86-64 and ARM64 architectures for scenario 24.",
+    "label": "Portability"
+  },
+  {
+    "text": "The inventory system shall support migration between supported cloud providers without business-logic changes for scenario 25.",
+    "label": "Portability"
+  },
+  {
+    "text": "The reporting service shall operate on both Android and iOS platforms for scenario 26.",
+    "label": "Portability"
+  },
+  {
+    "text": "The mobile backend shall support deployment in virtual-machine and container environments for scenario 27.",
+    "label": "Portability"
+  },
+  {
+    "text": "The order service shall avoid dependencies on a single operating system for scenario 28.",
+    "label": "Portability"
+  },
+  {
+    "text": "The employee portal shall support both PostgreSQL and MySQL through configurable drivers for scenario 29.",
+    "label": "Portability"
+  },
+  {
+    "text": "The public API shall operate across supported desktop operating environments for scenario 30.",
+    "label": "Portability"
+  },
+  {
+    "text": "The billing system shall run on both Windows and Linux operating systems for scenario 31.",
+    "label": "Portability"
+  },
+  {
+    "text": "The learning platform shall support deployment on both on-premises and cloud environments for scenario 32.",
+    "label": "Portability"
+  },
+  {
+    "text": "The warehouse service shall operate on current Chrome, Firefox, Edge, and Safari browsers for scenario 33.",
+    "label": "Portability"
+  },
+  {
+    "text": "The authentication service shall run on supported x86-64 and ARM64 architectures for scenario 34.",
+    "label": "Portability"
+  },
+  {
+    "text": "The analytics platform shall support migration between supported cloud providers without business-logic changes for scenario 35.",
+    "label": "Portability"
+  },
+  {
+    "text": "The document service shall operate on both Android and iOS platforms for scenario 36.",
+    "label": "Portability"
+  },
+  {
+    "text": "The appointment system shall support deployment in virtual-machine and container environments for scenario 37.",
+    "label": "Portability"
+  },
+  {
+    "text": "The notification service shall avoid dependencies on a single operating system for scenario 38.",
+    "label": "Portability"
+  },
+  {
+    "text": "The e-commerce platform shall support both PostgreSQL and MySQL through configurable drivers for scenario 39.",
+    "label": "Portability"
+  },
+  {
+    "text": "The support portal shall operate across supported desktop operating environments for scenario 40.",
+    "label": "Portability"
+  },
+  {
+    "text": "The customer portal shall run on both Windows and Linux operating systems for scenario 41.",
+    "label": "Portability"
+  },
+  {
+    "text": "The booking service shall support deployment on both on-premises and cloud environments for scenario 42.",
+    "label": "Portability"
+  },
+  {
+    "text": "The payment platform shall operate on current Chrome, Firefox, Edge, and Safari browsers for scenario 43.",
+    "label": "Portability"
+  },
+  {
+    "text": "The student system shall run on supported x86-64 and ARM64 architectures for scenario 44.",
+    "label": "Portability"
+  },
+  {
+    "text": "The inventory system shall support migration between supported cloud providers without business-logic changes for scenario 45.",
+    "label": "Portability"
+  },
+  {
+    "text": "The reporting service shall operate on both Android and iOS platforms for scenario 46.",
+    "label": "Portability"
+  },
+  {
+    "text": "The mobile backend shall support deployment in virtual-machine and container environments for scenario 47.",
+    "label": "Portability"
+  },
+  {
+    "text": "The order service shall avoid dependencies on a single operating system for scenario 48.",
+    "label": "Portability"
+  },
+  {
+    "text": "The employee portal shall support both PostgreSQL and MySQL through configurable drivers for scenario 49.",
+    "label": "Portability"
+  },
+  {
+    "text": "The public API shall operate across supported desktop operating environments for scenario 50.",
+    "label": "Portability"
+  },
+  {
+    "text": "The customer portal shall support at least 5,000 concurrent users for scenario 1.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The booking service shall scale to 20,000 concurrent sessions during peak periods for scenario 2.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The payment platform shall support doubling transaction volume without architectural redesign for scenario 3.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The student system shall allow additional application instances to be added as demand grows for scenario 4.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The inventory system shall support horizontal scaling across multiple server nodes for scenario 5.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The reporting service shall handle a fivefold increase in registered users for scenario 6.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The mobile backend shall support at least 10,000 concurrent API connections for scenario 7.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The order service shall allow worker capacity to increase as queue volume grows for scenario 8.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The employee portal shall support growth to one million stored customer records for scenario 9.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The public API shall support workload distribution across multiple processing nodes for scenario 10.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The billing system shall support at least 5,000 concurrent users for scenario 11.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The learning platform shall scale to 20,000 concurrent sessions during peak periods for scenario 12.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The warehouse service shall support doubling transaction volume without architectural redesign for scenario 13.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The authentication service shall allow additional application instances to be added as demand grows for scenario 14.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The analytics platform shall support horizontal scaling across multiple server nodes for scenario 15.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The document service shall handle a fivefold increase in registered users for scenario 16.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The appointment system shall support at least 10,000 concurrent API connections for scenario 17.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The notification service shall allow worker capacity to increase as queue volume grows for scenario 18.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The e-commerce platform shall support growth to one million stored customer records for scenario 19.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The support portal shall support workload distribution across multiple processing nodes for scenario 20.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The customer portal shall support at least 5,000 concurrent users for scenario 21.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The booking service shall scale to 20,000 concurrent sessions during peak periods for scenario 22.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The payment platform shall support doubling transaction volume without architectural redesign for scenario 23.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The student system shall allow additional application instances to be added as demand grows for scenario 24.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The inventory system shall support horizontal scaling across multiple server nodes for scenario 25.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The reporting service shall handle a fivefold increase in registered users for scenario 26.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The mobile backend shall support at least 10,000 concurrent API connections for scenario 27.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The order service shall allow worker capacity to increase as queue volume grows for scenario 28.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The employee portal shall support growth to one million stored customer records for scenario 29.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The public API shall support workload distribution across multiple processing nodes for scenario 30.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The billing system shall support at least 5,000 concurrent users for scenario 31.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The learning platform shall scale to 20,000 concurrent sessions during peak periods for scenario 32.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The warehouse service shall support doubling transaction volume without architectural redesign for scenario 33.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The authentication service shall allow additional application instances to be added as demand grows for scenario 34.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The analytics platform shall support horizontal scaling across multiple server nodes for scenario 35.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The document service shall handle a fivefold increase in registered users for scenario 36.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The appointment system shall support at least 10,000 concurrent API connections for scenario 37.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The notification service shall allow worker capacity to increase as queue volume grows for scenario 38.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The e-commerce platform shall support growth to one million stored customer records for scenario 39.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The support portal shall support workload distribution across multiple processing nodes for scenario 40.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The customer portal shall support at least 5,000 concurrent users for scenario 41.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The booking service shall scale to 20,000 concurrent sessions during peak periods for scenario 42.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The payment platform shall support doubling transaction volume without architectural redesign for scenario 43.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The student system shall allow additional application instances to be added as demand grows for scenario 44.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The inventory system shall support horizontal scaling across multiple server nodes for scenario 45.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The reporting service shall handle a fivefold increase in registered users for scenario 46.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The mobile backend shall support at least 10,000 concurrent API connections for scenario 47.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The order service shall allow worker capacity to increase as queue volume grows for scenario 48.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The employee portal shall support growth to one million stored customer records for scenario 49.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The public API shall support workload distribution across multiple processing nodes for scenario 50.",
+    "label": "Scalability"
+  },
+  {
+    "text": "The customer portal shall require multi-factor authentication for administrator accounts for scenario 1.",
+    "label": "Security"
+  },
+  {
+    "text": "The booking service shall encrypt sensitive data at rest for scenario 2.",
+    "label": "Security"
+  },
+  {
+    "text": "The payment platform shall encrypt sensitive data in transit for scenario 3.",
+    "label": "Security"
+  },
+  {
+    "text": "The student system shall enforce role-based access control for scenario 4.",
+    "label": "Security"
+  },
+  {
+    "text": "The inventory system shall lock accounts after repeated failed login attempts for scenario 5.",
+    "label": "Security"
+  },
+  {
+    "text": "The reporting service shall store passwords only as salted cryptographic hashes for scenario 6.",
+    "label": "Security"
+  },
+  {
+    "text": "The mobile backend shall record security-relevant authentication events for scenario 7.",
+    "label": "Security"
+  },
+  {
+    "text": "The order service shall expire inactive authenticated sessions for scenario 8.",
+    "label": "Security"
+  },
+  {
+    "text": "The employee portal shall restrict administrative functions to authorized roles for scenario 9.",
+    "label": "Security"
+  },
+  {
+    "text": "The public API shall prevent users from accessing records belonging to unauthorized accounts for scenario 10.",
+    "label": "Security"
+  },
+  {
+    "text": "The billing system shall require multi-factor authentication for administrator accounts for scenario 11.",
+    "label": "Security"
+  },
+  {
+    "text": "The learning platform shall encrypt sensitive data at rest for scenario 12.",
+    "label": "Security"
+  },
+  {
+    "text": "The warehouse service shall encrypt sensitive data in transit for scenario 13.",
+    "label": "Security"
+  },
+  {
+    "text": "The authentication service shall enforce role-based access control for scenario 14.",
+    "label": "Security"
+  },
+  {
+    "text": "The customer portal shall allow first-time users to complete the primary workflow without external assistance for scenario 1.",
+    "label": "Usability"
+  },
+  {
+    "text": "The booking service shall provide clear validation messages for invalid input for scenario 2.",
+    "label": "Usability"
+  },
+  {
+    "text": "The payment platform shall allow users to reach any primary function within three interactions for scenario 3.",
+    "label": "Usability"
+  },
+  {
+    "text": "The student system shall provide contextual help for complex fields for scenario 4.",
+    "label": "Usability"
+  },
+  {
+    "text": "The inventory system shall use terminology understandable to the intended user group for scenario 5.",
+    "label": "Usability"
+  },
+  {
+    "text": "The reporting service shall provide clear confirmation after successful actions for scenario 6.",
+    "label": "Usability"
+  },
+  {
+    "text": "The mobile backend shall allow users to recover from common input errors without restarting the workflow for scenario 7.",
+    "label": "Usability"
+  },
+  {
+    "text": "The order service shall provide descriptive labels for primary controls for scenario 8.",
+    "label": "Usability"
+  },
+  {
+    "text": "The employee portal shall minimize the number of steps required for common tasks for scenario 9.",
+    "label": "Usability"
+  },
+  {
+    "text": "The public API shall provide understandable error messages instead of technical codes for scenario 10.",
+    "label": "Usability"
+  },
+  {
+    "text": "The billing system shall allow first-time users to complete the primary workflow without external assistance for scenario 11.",
+    "label": "Usability"
+  },
+  {
+    "text": "The learning platform shall provide clear validation messages for invalid input for scenario 12.",
+    "label": "Usability"
+  },
+  {
+    "text": "The warehouse service shall allow users to reach any primary function within three interactions for scenario 13.",
+    "label": "Usability"
+  },
+  {
+    "text": "The authentication service shall provide contextual help for complex fields for scenario 14.",
+    "label": "Usability"
+  },
+  {
+    "text": "The analytics platform shall use terminology understandable to the intended user group for scenario 15.",
+    "label": "Usability"
+  },
+  {
+    "text": "The document service shall provide clear confirmation after successful actions for scenario 16.",
+    "label": "Usability"
+  },
+  {
+    "text": "The appointment system shall allow users to recover from common input errors without restarting the workflow for scenario 17.",
+    "label": "Usability"
+  },
+  {
+    "text": "The notification service shall provide descriptive labels for primary controls for scenario 18.",
+    "label": "Usability"
+  },
+  {
+    "text": "The e-commerce platform shall minimize the number of steps required for common tasks for scenario 19.",
+    "label": "Usability"
+  },
+  {
+    "text": "The support portal shall provide understandable error messages instead of technical codes for scenario 20.",
+    "label": "Usability"
+  },
+  {
+    "text": "The customer portal shall allow first-time users to complete the primary workflow without external assistance for scenario 21.",
+    "label": "Usability"
+  },
+  {
+    "text": "The booking service shall provide clear validation messages for invalid input for scenario 22.",
+    "label": "Usability"
+  },
+  {
+    "text": "The payment platform shall allow users to reach any primary function within three interactions for scenario 23.",
+    "label": "Usability"
+  },
+  {
+    "text": "The student system shall provide contextual help for complex fields for scenario 24.",
+    "label": "Usability"
+  },
+  {
+    "text": "The inventory system shall use terminology understandable to the intended user group for scenario 25.",
+    "label": "Usability"
+  },
+  {
+    "text": "The reporting service shall provide clear confirmation after successful actions for scenario 26.",
+    "label": "Usability"
+  },
+  {
+    "text": "The mobile backend shall allow users to recover from common input errors without restarting the workflow for scenario 27.",
+    "label": "Usability"
+  },
+  {
+    "text": "The order service shall provide descriptive labels for primary controls for scenario 28.",
+    "label": "Usability"
+  },
+  {
+    "text": "The employee portal shall minimize the number of steps required for common tasks for scenario 29.",
+    "label": "Usability"
+  },
+  {
+    "text": "The public API shall provide understandable error messages instead of technical codes for scenario 30.",
+    "label": "Usability"
+  },
+  {
+    "text": "The billing system shall allow first-time users to complete the primary workflow without external assistance for scenario 31.",
+    "label": "Usability"
+  },
+  {
+    "text": "The learning platform shall provide clear validation messages for invalid input for scenario 32.",
+    "label": "Usability"
+  },
+  {
+    "text": "The warehouse service shall allow users to reach any primary function within three interactions for scenario 33.",
+    "label": "Usability"
+  },
+  {
+    "text": "The authentication service shall provide contextual help for complex fields for scenario 34.",
+    "label": "Usability"
+  },
+  {
+    "text": "The analytics platform shall use terminology understandable to the intended user group for scenario 35.",
+    "label": "Usability"
+  },
+  {
+    "text": "The document service shall provide clear confirmation after successful actions for scenario 36.",
+    "label": "Usability"
+  },
+  {
+    "text": "The appointment system shall allow users to recover from common input errors without restarting the workflow for scenario 37.",
+    "label": "Usability"
+  },
+  {
+    "text": "The notification service shall provide descriptive labels for primary controls for scenario 38.",
+    "label": "Usability"
+  },
+  {
+    "text": "The e-commerce platform shall minimize the number of steps required for common tasks for scenario 39.",
+    "label": "Usability"
+  },
+  {
+    "text": "The support portal shall provide understandable error messages instead of technical codes for scenario 40.",
+    "label": "Usability"
+  }
+]
