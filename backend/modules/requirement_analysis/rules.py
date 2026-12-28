@@ -2,6 +2,7 @@
 # placeholder expressions, and weak quantifiers that may indicate ambiguity or incompleteness
 import re
 
+
 AMBIGUOUS_TERMS = [
     "fast",
     "quick",
@@ -23,7 +24,7 @@ AMBIGUOUS_TERMS = [
     "some",
     "normally",
     "usually",
-    "etc"
+    "etc",
 ]
 
 
@@ -32,60 +33,67 @@ PLACEHOLDER_TERMS = [
     "tba",
     "to be decided",
     "to be determined",
-    "to be confirmed"
+    "to be confirmed",
 ]
+
+
+WEAK_QUANTIFIERS = [
+    "many",
+    "some",
+    "several",
+    "few",
+    "often",
+    "usually",
+]
+
+
+def find_matching_terms(
+    text: str,
+    terms: list[str]
+) -> list[str]:
+
+    found = []
+
+    for term in terms:
+
+        pattern = (
+            r"\b"
+            + re.escape(term)
+            + r"\b"
+        )
+
+        if re.search(
+            pattern,
+            text,
+            re.IGNORECASE
+        ):
+            found.append(term)
+
+    return found
 
 
 def detect_ambiguous_terms(text: str) -> list[str]:
 
-    found = []
-
-    lower_text = text.lower()
-
-    for term in AMBIGUOUS_TERMS:
-        if term in lower_text:
-            found.append(term)
-
-    return list(set(found))
+    return find_matching_terms(
+        text,
+        AMBIGUOUS_TERMS
+    )
 
 
 def detect_placeholders(text: str) -> list[str]:
 
-    found = []
-
-    lower_text = text.lower()
-
-    for term in PLACEHOLDER_TERMS:
-        if term in lower_text:
-            found.append(term)
-
-    return list(set(found))
+    return find_matching_terms(
+        text,
+        PLACEHOLDER_TERMS
+    )
 
 
 def detect_weak_quantifiers(text: str) -> list[str]:
 
-    patterns = [
-        r"\bmany\b",
-        r"\bsome\b",
-        r"\bseveral\b",
-        r"\bfew\b",
-        r"\boften\b",
-        r"\busually\b"
-    ]
-
-    found = []
-
-    for pattern in patterns:
-        match = re.search(
-            pattern,
-            text,
-            re.IGNORECASE
-        )
-
-        if match:
-            found.append(match.group())
-
-    return found
+    return find_matching_terms(
+        text,
+        WEAK_QUANTIFIERS
+    )
 
 
 def run_quality_rules(text: str) -> dict:
@@ -108,5 +116,5 @@ def run_quality_rules(text: str) -> dict:
         "incomplete": incomplete,
         "ambiguous_terms": ambiguous_terms,
         "placeholders": placeholders,
-        "weak_quantifiers": weak_quantifiers
+        "weak_quantifiers": weak_quantifiers,
     }
