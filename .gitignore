@@ -229,3 +229,6 @@ backend/test_requirements.txt
 
 # Generated Requirement Analysis outputs
 backend/outputs/requirement_analysis/
+
+# Requirement analysis backup scripts
+/backend/training/requirement_analysis/train_nfr_classifier_backup.py
