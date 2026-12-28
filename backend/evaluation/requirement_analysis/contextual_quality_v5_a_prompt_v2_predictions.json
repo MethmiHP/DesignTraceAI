@@ -1,0 +1,1956 @@
+{
+  "dataset": "contextual_quality_evaluation_candidate_reviewd.csv",
+  "dataset_sha256": "2748d38587925700f3cd8ecf5d9bc637f4bb79edbc52fd5adbf11a2d687cd071",
+  "results": {
+    "CQ-C01": {
+      "status": "OK",
+      "scenario_id": "CQ-C01",
+      "task": "conflict",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 2,
+      "flagged_requirement_ids": [
+        "REQ-001",
+        "REQ-002"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-CQ-C01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall permit a customer to cancel an uncollected reservation without charge until the scheduled collection time.",
+            "normalized_statement": "The system shall permit a customer to cancel an uncollected reservation without charge until the scheduled collection time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": true,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "conflict",
+                "evidence": "The system shall permit a customer to cancel an uncollected reservation without charge until the scheduled collection time. The system shall charge a cancellation fee for every cancellation of an uncollected reservation before the scheduled collection time.",
+                "rationale": "The first statement mandates that cancellations of uncollected reservations are without charge until the scheduled collection time, while the second statement dictates that every cancellation of an uncollected reservation before the scheduled collection time incurs a cancellation fee. These two obligations are mutually exclusive.",
+                "recommendation": "Clarify with stakeholders whether cancellations of uncollected reservations before the scheduled collection time are free of charge or subject to a cancellation fee."
+              }
+            ],
+            "confidence": 0.9967
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The system shall charge a cancellation fee for every cancellation of an uncollected reservation before the scheduled collection time.",
+            "normalized_statement": "The system shall charge a cancellation fee for every cancellation of an uncollected reservation before the scheduled collection time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": true,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "conflict",
+                "evidence": "The system shall permit a customer to cancel an uncollected reservation without charge until the scheduled collection time. The system shall charge a cancellation fee for every cancellation of an uncollected reservation before the scheduled collection time.",
+                "rationale": "The requirement directly contradicts the rule stating that cancellations before the scheduled collection time shall be without charge.",
+                "recommendation": "Resolve the contradiction regarding whether a fee is applied to cancellations made prior to the scheduled collection time."
+              }
+            ],
+            "confidence": 0.9961
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 2,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-CQ-C01\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall permit a customer to cancel an uncollected reservation without charge until the scheduled collection time.\nREQ-002: The system shall charge a cancellation fee for every cancellation of an uncollected reservation before the scheduled collection time.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-C02": {
+      "status": "OK",
+      "scenario_id": "CQ-C02",
+      "task": "conflict",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 2,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-CQ-C02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall permit a customer to cancel an uncollected reservation without charge until the scheduled collection time.",
+            "normalized_statement": "The system shall permit a customer to cancel an uncollected reservation without charge until the scheduled collection time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9967
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The system shall charge a cancellation fee for cancellations made after the scheduled collection time.",
+            "normalized_statement": "The system shall charge a cancellation fee for cancellations made after the scheduled collection time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": true,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "ambiguity",
+                "evidence": "charge a cancellation fee",
+                "rationale": "The exact amount or method of calculating the cancellation fee is unspecified.",
+                "recommendation": "Clarify how the cancellation fee amount is determined or specified."
+              },
+              {
+                "issue_type": "incompleteness",
+                "evidence": "The system shall charge a cancellation fee for cancellations made after the scheduled collection time.",
+                "rationale": "The requirement does not specify how the fee is processed, billed, or collected from the customer.",
+                "recommendation": "Specify the mechanism and process for charging and collecting the cancellation fee."
+              },
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "The system shall charge a cancellation fee for cancellations made after the scheduled collection time.",
+                "rationale": "A mechanism to handle payment processing failures or disputed fees is not specified, which is strongly suggested for financial transactions.",
+                "recommendation": "Consider adding requirements for handling payment failures or disputes related to cancellation fees."
+              }
+            ],
+            "confidence": 0.9964
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 1,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-CQ-C02\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall permit a customer to cancel an uncollected reservation without charge until the scheduled collection time.\nREQ-002: The system shall charge a cancellation fee for cancellations made after the scheduled collection time.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-C03": {
+      "status": "OK",
+      "scenario_id": "CQ-C03",
+      "task": "conflict",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 2,
+      "flagged_requirement_ids": [
+        "REQ-001",
+        "REQ-002"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-CQ-C03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall issue exactly one admission ticket for each completed purchase.",
+            "normalized_statement": "The system shall issue exactly one admission ticket for each completed purchase.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": true,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "conflict",
+                "evidence": "The system shall issue exactly one admission ticket for each completed purchase. The system shall issue exactly two admission tickets for each completed purchase.",
+                "rationale": "This requirement directly contradicts the requirement to issue exactly two admission tickets for each completed purchase, as both cannot be fulfilled simultaneously for a single completed purchase.",
+                "recommendation": "Clarify the correct number of admission tickets to be issued per completed purchase with stakeholders."
+              }
+            ],
+            "confidence": 0.9962
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The system shall issue exactly two admission tickets for each completed purchase.",
+            "normalized_statement": "The system shall issue exactly two admission tickets for each completed purchase.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": true,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "conflict",
+                "evidence": "The system shall issue exactly one admission ticket for each completed purchase. The system shall issue exactly two admission tickets for each completed purchase.",
+                "rationale": "This requirement directly contradicts the requirement to issue exactly one admission ticket for each completed purchase, as both cannot be fulfilled simultaneously for a single completed purchase.",
+                "recommendation": "Clarify the correct number of admission tickets to be issued per completed purchase with stakeholders."
+              }
+            ],
+            "confidence": 0.9964
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 2,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-CQ-C03\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall issue exactly one admission ticket for each completed purchase.\nREQ-002: The system shall issue exactly two admission tickets for each completed purchase.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-C04": {
+      "status": "OK",
+      "scenario_id": "CQ-C04",
+      "task": "conflict",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 2,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-CQ-C04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall issue exactly one admission ticket for each completed individual purchase.",
+            "normalized_statement": "The system shall issue exactly one admission ticket for each completed individual purchase.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9964
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The system shall issue exactly two admission tickets for each completed paired purchase.",
+            "normalized_statement": "The system shall issue exactly two admission tickets for each completed paired purchase.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9962
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-CQ-C04\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall issue exactly one admission ticket for each completed individual purchase.\nREQ-002: The system shall issue exactly two admission tickets for each completed paired purchase.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-C05": {
+      "status": "OK",
+      "scenario_id": "CQ-C05",
+      "task": "conflict",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 2,
+      "flagged_requirement_ids": [
+        "REQ-001",
+        "REQ-002"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-CQ-C05",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall allow a customer to download their unpaid invoice.",
+            "normalized_statement": "The system shall allow a customer to download their unpaid invoice.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": true,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "conflict",
+                "evidence": "The system shall allow a customer to download their unpaid invoice. The system shall prevent a customer from downloading their unpaid invoice.",
+                "rationale": "The requirement directly contradicts the subsequent requirement which states the system shall prevent a customer from downloading their unpaid invoice under the same conditions.",
+                "recommendation": "Clarify the exact conditions under which a customer is permitted or prohibited from downloading their unpaid invoice."
+              }
+            ],
+            "confidence": 0.9967
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The system shall prevent a customer from downloading their unpaid invoice.",
+            "normalized_statement": "The system shall prevent a customer from downloading their unpaid invoice.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": true,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "conflict",
+                "evidence": "The system shall prevent a customer from downloading their unpaid invoice. The system shall allow a customer to download their unpaid invoice.",
+                "rationale": "The requirement directly contradicts the preceding requirement which states the system shall allow a customer to download their unpaid invoice under the same conditions.",
+                "recommendation": "Clarify the exact conditions under which a customer is permitted or prohibited from downloading their unpaid invoice."
+              }
+            ],
+            "confidence": 0.9966
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 2,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-CQ-C05\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall allow a customer to download their unpaid invoice.\nREQ-002: The system shall prevent a customer from downloading their unpaid invoice.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-C06": {
+      "status": "OK",
+      "scenario_id": "CQ-C06",
+      "task": "conflict",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 2,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-C06",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall allow a customer to download their own unpaid invoice.",
+            "normalized_statement": "The system shall allow a customer to download their own unpaid invoice.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9969
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The system shall prevent a customer from downloading another customer’s unpaid invoice.",
+            "normalized_statement": "The system shall prevent a customer from downloading another customer’s unpaid invoice.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9965
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 2,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-C06\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall allow a customer to download their own unpaid invoice.\nREQ-002: The system shall prevent a customer from downloading another customer’s unpaid invoice.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The system shall allow a customer to download their own unpaid invoice.\nREQ-002: The system shall prevent a customer from downloading another customer’s unpaid invoice.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-I01": {
+      "status": "OK",
+      "scenario_id": "CQ-I01",
+      "task": "incompleteness",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [
+        "REQ-001"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-I01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall alert the account owner when their daily water consumption exceeds TBD litres.",
+            "normalized_statement": "The system shall alert the account owner when their daily water consumption exceeds TBD litres.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "exceeds TBD litres",
+                "rationale": "The requirement contains a TBD placeholder for the water consumption threshold, meaning the exact criteria for triggering the alert are missing.",
+                "recommendation": "Consult with stakeholders to define the specific numeric threshold in litres for daily water consumption."
+              }
+            ],
+            "confidence": 0.9945
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-I01\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall alert the account owner when their daily water consumption exceeds TBD litres.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The system shall alert the account owner when their daily water consumption exceeds TBD litres.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-I02": {
+      "status": "OK",
+      "scenario_id": "CQ-I02",
+      "task": "incompleteness",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-I02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall send an email to the account owner when their daily water consumption exceeds 250 litres.",
+            "normalized_statement": "The system shall send an email to the account owner when their daily water consumption exceeds 250 litres.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9931
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-I02\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall send an email to the account owner when their daily water consumption exceeds 250 litres.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-I03": {
+      "status": "OK",
+      "scenario_id": "CQ-I03",
+      "task": "incompleteness",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [
+        "REQ-001"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-I03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall reject calibration record files larger than the maximum file size to be confirmed.",
+            "normalized_statement": "The system shall reject calibration record files larger than the maximum file size to be confirmed.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "larger than the maximum file size to be confirmed",
+                "rationale": "The exact maximum file size threshold is not specified and is marked as a placeholder to be confirmed.",
+                "recommendation": "Confirm and specify the exact maximum file size allowed for calibration record files with stakeholders."
+              }
+            ],
+            "confidence": 0.9965
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-I03\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall reject calibration record files larger than the maximum file size to be confirmed.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-I04": {
+      "status": "OK",
+      "scenario_id": "CQ-I04",
+      "task": "incompleteness",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-I04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall reject calibration record files larger than 12 MB.",
+            "normalized_statement": "The system shall reject calibration record files larger than 12 MB.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9879
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-I04\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall reject calibration record files larger than 12 MB.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-I05": {
+      "status": "OK",
+      "scenario_id": "CQ-I05",
+      "task": "incompleteness",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [
+        "REQ-001"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-I05",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall expire every visitor access code after the time interval to be determined.",
+            "normalized_statement": "The system shall expire every visitor access code after the time interval to be determined.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "after the time interval to be determined",
+                "rationale": "The exact time interval for code expiration is left as an unresolved placeholder (to be determined), making the requirement incomplete for implementation.",
+                "recommendation": "Consult stakeholders to define the specific time interval after which visitor access codes must expire."
+              },
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "The system shall expire every visitor access code after the time interval to be determined.",
+                "rationale": "The requirement describes expiring access codes, but there is no mention of how visitors are notified of code expiration or how expired codes are handled upon subsequent access attempts.",
+                "recommendation": "Determine if additional requirements are needed for handling access attempts with expired codes or notifying visitors of code expiration."
+              }
+            ],
+            "confidence": 0.9961
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-I05\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall expire every visitor access code after the time interval to be determined.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The system shall expire every visitor access code after the time interval to be determined.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-I06": {
+      "status": "OK",
+      "scenario_id": "CQ-I06",
+      "task": "incompleteness",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-I06",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall expire every visitor access code 20 minutes after issuance.",
+            "normalized_statement": "The system shall expire every visitor access code 20 minutes after issuance.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Security",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "The system shall expire every visitor access code 20 minutes after issuance.",
+                "rationale": "The requirement specifies that access codes expire after a set duration, but there is no mention of how visitors or hosts are notified upon expiration, nor what behavior the system exhibits when an expired code is subsequently used.",
+                "recommendation": "Confirm with stakeholders whether the system should provide notification mechanisms upon code expiration and define the expected system behavior when an expired access code is presented for entry."
+              }
+            ],
+            "confidence": 0.4002
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-I06\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall expire every visitor access code 20 minutes after issuance. [Security]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The system shall expire every visitor access code 20 minutes after issuance.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-M01": {
+      "status": "OK",
+      "scenario_id": "CQ-M01",
+      "task": "potentially_missing",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 2,
+      "flagged_requirement_ids": [
+        "REQ-001"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-M01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Members shall register with a unique email address and password.",
+            "normalized_statement": "Members shall be able to register with a unique email address and password.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Members use password-only accounts; the service is self-service and no staffed account recovery channel exists.",
+                "rationale": "The project context indicates that members use password-only accounts and that the service is strictly self-service with no staffed account recovery channel. However, no account recovery or password reset mechanism is specified for users who forget their passwords.",
+                "recommendation": "Confirm with stakeholders whether a password recovery or self-service password reset mechanism should be specified."
+              }
+            ],
+            "confidence": 0.9858
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Members shall sign in using their registered email address and password.",
+            "normalized_statement": "Members shall be able to sign in using their registered email address and password.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9016
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 2,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-M01\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Members shall be able to register with a unique email address and password.\nREQ-002: Members shall be able to sign in using their registered email address and password.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: Members shall be able to register with a unique email address and password.\nREQ-002: Members shall be able to sign in using their registered email address and password.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-M02": {
+      "status": "OK",
+      "scenario_id": "CQ-M02",
+      "task": "potentially_missing",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 3,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-M02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Members shall register with a unique email address and password.",
+            "normalized_statement": "Members shall be able to register with a unique email address and password.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9858
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Members shall sign in using their registered email address and password.",
+            "normalized_statement": "Members shall be able to sign in using their registered email address and password.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9016
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "Members shall be able to reset forgotten passwords using a single-use link sent to their registered email address.",
+            "normalized_statement": "Members shall be able to reset forgotten passwords using a single-use link sent to their registered email address.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Security",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.692
+          }
+        ],
+        "summary": {
+          "total_requirements": 3,
+          "functional_requirements": 2,
+          "non_functional_requirements": 1,
+          "asr_count": 3,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-M02\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Members shall be able to register with a unique email address and password.\nREQ-002: Members shall be able to sign in using their registered email address and password.\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-003: Members shall be able to reset forgotten passwords using a single-use link sent to their registered email address. [Security]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: Members shall be able to register with a unique email address and password.\nREQ-002: Members shall be able to sign in using their registered email address and password.\nREQ-003: Members shall be able to reset forgotten passwords using a single-use link sent to their registered email address.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-M03": {
+      "status": "OK",
+      "scenario_id": "CQ-M03",
+      "task": "potentially_missing",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 2,
+      "flagged_requirement_ids": [
+        "REQ-002"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-M03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Borrowers shall reserve available tools.",
+            "normalized_statement": "Borrowers shall be able to reserve available tools.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9967
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Staff shall record the collection of reserved tools.",
+            "normalized_statement": "Staff shall record the collection of reserved tools.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Project context notes that tools returned late incur fees and a tool remains booked until its return is recorded, but the description only mentions recording tool collection.",
+                "rationale": "Although tool collection is recorded, there is no explicit system requirement for staff or the system to record the return of tools, which is necessary given that a tool remains booked until returned and late returns incur fees.",
+                "recommendation": "Clarify with stakeholders whether a requirement should be added for staff to record the return of tools."
+              }
+            ],
+            "confidence": 0.9974
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-M03\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Borrowers shall be able to reserve available tools.\nREQ-002: Staff shall record the collection of reserved tools.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-M04": {
+      "status": "OK",
+      "scenario_id": "CQ-M04",
+      "task": "potentially_missing",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 3,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-M04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Borrowers shall reserve available tools.",
+            "normalized_statement": "Borrowers shall be able to reserve available tools.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9967
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Staff shall record the collection of reserved tools.",
+            "normalized_statement": "Staff shall be able to record the collection of reserved tools.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9973
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "Staff shall record the return of each collected tool, including the return time.",
+            "normalized_statement": "Staff shall be able to record the return of each collected tool, including the return time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9972
+          }
+        ],
+        "summary": {
+          "total_requirements": 3,
+          "functional_requirements": 3,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-M04\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Borrowers shall be able to reserve available tools.\nREQ-002: Staff shall be able to record the collection of reserved tools.\nREQ-003: Staff shall be able to record the return of each collected tool, including the return time.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-M05": {
+      "status": "OK",
+      "scenario_id": "CQ-M05",
+      "task": "potentially_missing",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 2,
+      "flagged_requirement_ids": [
+        "REQ-001"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-M05",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Volunteers shall register for shifts with available places.",
+            "normalized_statement": "Volunteers shall be able to register for shifts with available places.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Volunteers shall register for shifts with available places. Each shift has a fixed capacity; coordinators need to know which volunteers are still available before reallocating shifts.",
+                "rationale": "Given that volunteers register for shifts and shifts have a fixed capacity, the system may require a cancellation or shift withdrawal mechanism to allow volunteers to free up places if they can no longer attend.",
+                "recommendation": "Confirm with stakeholders whether volunteers need a mechanism to withdraw from or cancel previously registered shifts."
+              }
+            ],
+            "confidence": 0.9966
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Coordinators shall view the current volunteer roster for each shift.",
+            "normalized_statement": "Coordinators shall be able to view the current volunteer roster for each shift.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.997
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-M05\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Volunteers shall be able to register for shifts with available places.\nREQ-002: Coordinators shall be able to view the current volunteer roster for each shift.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-M06": {
+      "status": "OK",
+      "scenario_id": "CQ-M06",
+      "task": "potentially_missing",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 4,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-M06",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Volunteers shall register for shifts with available places.",
+            "normalized_statement": "Volunteers shall be able to register for shifts with available places.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9966
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Coordinators shall view the current volunteer roster for each shift.",
+            "normalized_statement": "Coordinators shall be able to view the current volunteer roster for each shift.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.997
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "Volunteers shall be able to withdraw from a registered shift and the system shall release the vacated place.",
+            "normalized_statement": "Volunteers shall be able to withdraw from a registered shift.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9968
+          },
+          {
+            "requirement_id": "REQ-004",
+            "original_text": "Volunteers shall be able to withdraw from a registered shift and the system shall release the vacated place.",
+            "normalized_statement": "The system shall release the vacated place when a volunteer withdraws from a registered shift.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9971
+          }
+        ],
+        "summary": {
+          "total_requirements": 4,
+          "functional_requirements": 4,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-M06\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Volunteers shall be able to register for shifts with available places.\nREQ-002: Coordinators shall be able to view the current volunteer roster for each shift.\nREQ-003: Volunteers shall be able to withdraw from a registered shift.\nREQ-004: The system shall release the vacated place when a volunteer withdraws from a registered shift.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-A01": {
+      "status": "OK",
+      "scenario_id": "CQ-A01",
+      "task": "ambiguity",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [
+        "REQ-001"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-A01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The inventory dashboard shall display stock counts quickly.",
+            "normalized_statement": "The inventory dashboard shall display stock counts quickly.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": true,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "ambiguity",
+                "evidence": "quickly",
+                "rationale": "The term 'quickly' is subjective and vague, lacking a precise numerical performance threshold or response time limit.",
+                "recommendation": "Clarify with stakeholders to define specific performance targets, such as maximum acceptable response time in seconds."
+              }
+            ],
+            "confidence": 0.6646
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 1,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-A01\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The inventory dashboard shall display stock counts quickly.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The inventory dashboard shall display stock counts quickly.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-A02": {
+      "status": "OK",
+      "scenario_id": "CQ-A02",
+      "task": "ambiguity",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-A02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The inventory dashboard shall display stock counts within 4 seconds of a refresh request.",
+            "normalized_statement": "The inventory dashboard shall display stock counts within 4 seconds of a refresh request.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Performance",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9185
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-A02\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: The inventory dashboard shall display stock counts within 4 seconds of a refresh request. [Performance]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The inventory dashboard shall display stock counts within 4 seconds of a refresh request.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-A03": {
+      "status": "OK",
+      "scenario_id": "CQ-A03",
+      "task": "ambiguity",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [
+        "REQ-001"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-A03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The kiosk interface shall be easy to navigate.",
+            "normalized_statement": "The kiosk interface shall be easy to navigate.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Usability",
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": true,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "ambiguity",
+                "evidence": "easy to navigate",
+                "rationale": "The term \"easy\" is subjective and open to multiple interpretations, as different users have different expectations of navigability.",
+                "recommendation": "Clarify navigation performance or usability criteria, such as defining maximum steps required to reach exhibit information or conducting user testing benchmarks."
+              }
+            ],
+            "confidence": 0.7933
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 0,
+          "ambiguous_count": 1,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-A03\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: The kiosk interface shall be easy to navigate. [Usability]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-A04": {
+      "status": "OK",
+      "scenario_id": "CQ-A04",
+      "task": "ambiguity",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-A04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "At least 90 percent of first-time visitors in a usability test shall find the exhibit directory within 45 seconds without assistance.",
+            "normalized_statement": "At least 90 percent of first-time visitors in a usability test shall find the exhibit directory within 45 seconds without assistance.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Usability",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Visitors browse exhibit information on a public kiosk and need to find the exhibit directory within 45 seconds without assistance.",
+                "rationale": "The requirement specifies a usability test condition to find the directory, but lacks supporting functionality such as search, directory indexing, or navigational aids that allow visitors to accomplish this within the strict 45-second threshold.",
+                "recommendation": "Clarify what supporting search or navigational capabilities are provided on the public kiosk to ensure visitors can locate the exhibit directory within the specified time limit."
+              }
+            ],
+            "confidence": 0.8455
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-A04\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: At least 90 percent of first-time visitors in a usability test shall find the exhibit directory within 45 seconds without assistance. [Usability]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: At least 90 percent of first-time visitors in a usability test shall find the exhibit directory within 45 seconds without assistance.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-A05": {
+      "status": "OK",
+      "scenario_id": "CQ-A05",
+      "task": "ambiguity",
+      "expected_outcome": "PRESENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [
+        "REQ-001"
+      ],
+      "flag_present": true,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-A05",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The archive shall export a reasonable number of records per request.",
+            "normalized_statement": "The archive shall export a reasonable number of records per request.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Scalability",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": true,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "ambiguity",
+                "evidence": "reasonable number of records",
+                "rationale": "The term 'reasonable' is subjective and open to multiple interpretations depending on the user or system load.",
+                "recommendation": "Clarify the exact upper limit or specific range for the number of records that can be exported per request."
+              }
+            ],
+            "confidence": 0.6848
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 1,
+          "ambiguous_count": 1,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-A05\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: The archive shall export a reasonable number of records per request. [Scalability]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The archive shall export a reasonable number of records per request.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-A06": {
+      "status": "OK",
+      "scenario_id": "CQ-A06",
+      "task": "ambiguity",
+      "expected_outcome": "ABSENT",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [],
+      "flag_present": false,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-A06",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The archive shall export up to 1,500 records per request.",
+            "normalized_statement": "The archive shall export up to 1,500 records per request.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Scalability",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.7174
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-A06\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: The archive shall export up to 1,500 records per request. [Scalability]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The archive shall export up to 1,500 records per request.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-E01": {
+      "status": "OK",
+      "scenario_id": "CQ-E01",
+      "task": "extraction",
+      "expected_outcome": "3",
+      "extracted_count": 3,
+      "flagged_requirement_ids": [],
+      "flag_present": null,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-E01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Customers shall book repair visits and cancel their existing visits.",
+            "normalized_statement": "Customers shall be able to book repair visits.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9968
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Customers shall book repair visits and cancel their existing visits.",
+            "normalized_statement": "Customers shall be able to cancel their existing visits.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9963
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "Technicians shall view their assigned work orders.",
+            "normalized_statement": "Technicians shall be able to view their assigned work orders.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9974
+          }
+        ],
+        "summary": {
+          "total_requirements": 3,
+          "functional_requirements": 3,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-E01\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Customers shall be able to book repair visits.\nREQ-002: Customers shall be able to cancel their existing visits.\nREQ-003: Technicians shall be able to view their assigned work orders.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-E02": {
+      "status": "OK",
+      "scenario_id": "CQ-E02",
+      "task": "extraction",
+      "expected_outcome": "1",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [],
+      "flag_present": null,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-E02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Residents shall open an assigned locker by entering its valid collection code.",
+            "normalized_statement": "Residents shall be able to open an assigned locker by entering its valid collection code.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "Residents shall open an assigned locker by entering its valid collection code.",
+                "rationale": "The requirement specifies entering a valid collection code to open a locker, but does not define how the collection code is generated, transmitted to the resident, validated, or what constitutes a valid collection code format.",
+                "recommendation": "Clarify the mechanism for code generation, delivery, and validation rules for the collection code."
+              },
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Residents shall open an assigned locker by entering its valid collection code.",
+                "rationale": "Since the system relies on collection codes for residents to retrieve parcels, exception handling mechanisms such as expired codes, invalid code entry limits, or code regeneration/recovery workflows are strongly suggested but missing.",
+                "recommendation": "Discuss with stakeholders whether additional requirements are needed for expired collection codes, incorrect code entry attempts, or code recovery."
+              }
+            ],
+            "confidence": 0.9967
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-E02\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Residents shall be able to open an assigned locker by entering its valid collection code.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: Residents shall be able to open an assigned locker by entering its valid collection code.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-E03": {
+      "status": "OK",
+      "scenario_id": "CQ-E03",
+      "task": "extraction",
+      "expected_outcome": "3",
+      "extracted_count": 3,
+      "flagged_requirement_ids": [],
+      "flag_present": null,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-E03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Researchers shall upload experiment reports and download their previously uploaded reports.",
+            "normalized_statement": "Researchers shall be able to upload experiment reports.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "Researchers shall upload experiment reports and download their previously uploaded reports.",
+                "rationale": "The requirement lacks details regarding supported file formats, maximum file size limits, and storage duration.",
+                "recommendation": "Clarify the accepted file formats, maximum size limits, and storage constraints for experiment reports."
+              },
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Researchers shall upload experiment reports and download their previously uploaded reports.",
+                "rationale": "Given that researchers upload reports, a mechanism for researchers to delete or update their uploaded reports is strongly suggested but not mentioned.",
+                "recommendation": "Confirm with stakeholders whether researchers should also be able to delete or update their previously uploaded experiment reports."
+              }
+            ],
+            "confidence": 0.9972
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Researchers shall upload experiment reports and download their previously uploaded reports.",
+            "normalized_statement": "Researchers shall be able to download their previously uploaded reports.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9972
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "The repository shall encrypt reports in transit.",
+            "normalized_statement": "The repository shall encrypt reports in transit.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Security",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": true,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "ambiguity",
+                "evidence": "The repository shall encrypt reports in transit.",
+                "rationale": "The requirement does not specify the required encryption algorithms, cipher strengths, or protocols (e.g., TLS version) to be used.",
+                "recommendation": "Specify the required encryption protocols and minimum acceptable cipher strengths for data in transit."
+              },
+              {
+                "issue_type": "incompleteness",
+                "evidence": "The repository shall encrypt reports in transit.",
+                "rationale": "It is unclear whether encryption is also required for reports at rest within the repository.",
+                "recommendation": "Confirm with stakeholders whether reports at rest also need to be encrypted."
+              }
+            ],
+            "confidence": 0.6836
+          }
+        ],
+        "summary": {
+          "total_requirements": 3,
+          "functional_requirements": 2,
+          "non_functional_requirements": 1,
+          "asr_count": 1,
+          "ambiguous_count": 1,
+          "incomplete_count": 2,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-E03\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Researchers shall be able to upload experiment reports.\nREQ-002: Researchers shall be able to download their previously uploaded reports.\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-003: The repository shall encrypt reports in transit. [Security]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-003: The repository shall encrypt reports in transit.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-E04": {
+      "status": "OK",
+      "scenario_id": "CQ-E04",
+      "task": "extraction",
+      "expected_outcome": "1",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [],
+      "flag_present": null,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-E04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Each participant shall be able to register for a session by selecting a listed group and session time.",
+            "normalized_statement": "Each participant shall be able to register for a session by selecting a listed group and session time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Each participant shall be able to register for a session by selecting a listed group and session time.",
+                "rationale": "The requirement allows participants to register for sessions, but the project description and context omit any mechanism for session cancellation, modification, or viewing existing registrations, which are commonly necessary to manage the registration lifecycle.",
+                "recommendation": "Consult stakeholders to determine whether participants require the ability to view, modify, or cancel their session registrations."
+              }
+            ],
+            "confidence": 0.997
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-E04\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Each participant shall be able to register for a session by selecting a listed group and session time.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-E05": {
+      "status": "OK",
+      "scenario_id": "CQ-E05",
+      "task": "extraction",
+      "expected_outcome": "4",
+      "extracted_count": 4,
+      "flagged_requirement_ids": [],
+      "flag_present": null,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-E05",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Volunteers must be able to reserve a collection slot, view their reservations, and cancel a reservation before its collection time.",
+            "normalized_statement": "Volunteers shall be able to reserve a collection slot.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9967
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Volunteers must be able to reserve a collection slot, view their reservations, and cancel a reservation before its collection time.",
+            "normalized_statement": "Volunteers shall be able to view their reservations.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9971
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "Volunteers must be able to reserve a collection slot, view their reservations, and cancel a reservation before its collection time.",
+            "normalized_statement": "Volunteers shall be able to cancel a reservation before its collection time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Volunteers shall be able to cancel a reservation before its collection time.",
+                "rationale": "The system allows volunteers to cancel reservations, but does not specify whether a cancellation confirmation notice should be sent to the volunteer or coordinator, mirroring the confirmation email sent upon making a reservation.",
+                "recommendation": "Clarify with stakeholders whether cancellation notifications or updates to slot availability should be automatically triggered upon reservation cancellation."
+              }
+            ],
+            "confidence": 0.9965
+          },
+          {
+            "requirement_id": "REQ-004",
+            "original_text": "The service shall send a confirmation email after a reservation is made.",
+            "normalized_statement": "The service shall send a confirmation email after a reservation is made.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": true,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "ambiguity",
+                "evidence": "The service shall send a confirmation email after a reservation is made.",
+                "rationale": "The requirement does not specify the exact timeframe or deadline within which the confirmation email must be sent after a reservation is made.",
+                "recommendation": "Clarify the maximum acceptable delivery time for confirmation emails after a reservation is made."
+              }
+            ],
+            "confidence": 0.997
+          }
+        ],
+        "summary": {
+          "total_requirements": 4,
+          "functional_requirements": 4,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 1,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-E05\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Volunteers shall be able to reserve a collection slot.\nREQ-002: Volunteers shall be able to view their reservations.\nREQ-003: Volunteers shall be able to cancel a reservation before its collection time.\nREQ-004: The service shall send a confirmation email after a reservation is made.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-004: The service shall send a confirmation email after a reservation is made.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "CQ-E06": {
+      "status": "OK",
+      "scenario_id": "CQ-E06",
+      "task": "extraction",
+      "expected_outcome": "1",
+      "extracted_count": 1,
+      "flagged_requirement_ids": [],
+      "flag_present": null,
+      "output": {
+        "project_id": "V5A-PROMPTV2-CQ-E06",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Staff shall be able to mark a loan as returned by scanning the loan receipt barcode.",
+            "normalized_statement": "Staff shall be able to mark a loan as returned by scanning the loan receipt barcode.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9968
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-CQ-E06\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Staff shall be able to mark a loan as returned by scanning the loan receipt barcode.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    }
+  },
+  "method": "V5-A contextual pipeline with improved Gemini prompt V2; manual semantic adjudication required"
+}
