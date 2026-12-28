@@ -1,0 +1,2726 @@
+{
+  "dataset": "contextual_quality_independent_reviewed.csv",
+  "dataset_sha256": "0194f7efe48164b13429591dd59d1402e2b47a44a1cdebfa3ac36ecaddc7af92",
+  "prompt_sha256": "cf6b80adf496b22d4c4f1c400fea07981ddd106573e64366daa1bd747557ef31",
+  "review_mode": "AI_REVIEWED_PILOT",
+  "results": {
+    "IQ-C01": {
+      "status": "OK",
+      "scenario_id": "IQ-C01",
+      "task": "conflict",
+      "expected_flags": {
+        "conflicting": true,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": true,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [
+          "REQ-001",
+          "REQ-002"
+        ],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The display shall show emergency announcements throughout an active drill.",
+        "The display shall hide all emergency announcements throughout an active drill."
+      ],
+      "extracted_count": 2,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-C01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The display shall show emergency announcements throughout an active drill.",
+            "normalized_statement": "The display shall show emergency announcements throughout an active drill.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": true,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "conflict",
+                "evidence": "The display shall show emergency announcements throughout an active drill. The display shall hide all emergency announcements throughout an active drill.",
+                "rationale": "The requirement to show emergency announcements directly contradicts the requirement to hide all emergency announcements on the same display during the same active drill.",
+                "recommendation": "Clarify the intended behaviour of the display during an active drill regarding whether emergency announcements should be shown or hidden."
+              }
+            ],
+            "confidence": 0.9952
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The display shall hide all emergency announcements throughout an active drill.",
+            "normalized_statement": "The display shall hide all emergency announcements throughout an active drill.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": true,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "conflict",
+                "evidence": "The display shall show emergency announcements throughout an active drill. The display shall hide all emergency announcements throughout an active drill.",
+                "rationale": "The requirement to hide all emergency announcements directly contradicts the requirement to show emergency announcements on the same display during the same active drill.",
+                "recommendation": "Clarify the intended behaviour of the display during an active drill regarding whether emergency announcements should be shown or hidden."
+              }
+            ],
+            "confidence": 0.9875
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 2,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 2,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-C01\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The display shall show emergency announcements throughout an active drill.\nREQ-002: The display shall hide all emergency announcements throughout an active drill.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The display shall show emergency announcements throughout an active drill.\nREQ-002: The display shall hide all emergency announcements throughout an active drill.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-C02": {
+      "status": "OK",
+      "scenario_id": "IQ-C02",
+      "task": "conflict",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "Public lobby displays shall show emergency announcements throughout an active drill.",
+        "Staff-only dashboards shall hide emergency announcements throughout an active drill."
+      ],
+      "extracted_count": 2,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-C02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Public lobby displays shall show emergency announcements throughout an active drill.",
+            "normalized_statement": "Public lobby displays shall show emergency announcements throughout an active drill.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.994
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Staff-only dashboards shall hide emergency announcements throughout an active drill.",
+            "normalized_statement": "Staff-only dashboards shall hide emergency announcements throughout an active drill.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Availability",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.4825
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 1,
+          "non_functional_requirements": 1,
+          "asr_count": 2,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-C02\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Public lobby displays shall show emergency announcements throughout an active drill.\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-002: Staff-only dashboards shall hide emergency announcements throughout an active drill. [Availability]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: Public lobby displays shall show emergency announcements throughout an active drill.\nREQ-002: Staff-only dashboards shall hide emergency announcements throughout an active drill.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-C03": {
+      "status": "OK",
+      "scenario_id": "IQ-C03",
+      "task": "conflict",
+      "expected_flags": {
+        "conflicting": true,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": true,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [
+          "REQ-001",
+          "REQ-002"
+        ],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The publisher shall make every approved bulletin visible before its scheduled release time.",
+        "The publisher shall prevent every approved bulletin from becoming visible before its scheduled release time."
+      ],
+      "extracted_count": 2,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-C03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The publisher shall make every approved bulletin visible before its scheduled release time.",
+            "normalized_statement": "The publisher shall make every approved bulletin visible before its scheduled release time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": true,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "conflict",
+                "evidence": "The publisher shall make every approved bulletin visible before its scheduled release time. The publisher shall prevent every approved bulletin from becoming visible before its scheduled release time.",
+                "rationale": "Making an approved bulletin visible before its scheduled release time directly contradicts the requirement to prevent it from becoming visible before its scheduled release time.",
+                "recommendation": "Clarify the intended timing constraints for approved bulletins and resolve the direct contradiction between making them visible before their scheduled release time and preventing visibility before that time."
+              }
+            ],
+            "confidence": 0.9774
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The publisher shall prevent every approved bulletin from becoming visible before its scheduled release time.",
+            "normalized_statement": "The publisher shall prevent every approved bulletin from becoming visible before its scheduled release time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": true,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "conflict",
+                "evidence": "The publisher shall prevent every approved bulletin from becoming visible before its scheduled release time. The publisher shall make every approved bulletin visible before its scheduled release time.",
+                "rationale": "Preventing an approved bulletin from becoming visible before its scheduled release time directly contradicts the requirement to make it visible before its scheduled release time.",
+                "recommendation": "Clarify the intended timing constraints for approved bulletins and resolve the direct contradiction between preventing visibility and making them visible before their scheduled release time."
+              }
+            ],
+            "confidence": 0.9405
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 2,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 2,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-C03\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The publisher shall make every approved bulletin visible before its scheduled release time.\nREQ-002: The publisher shall prevent every approved bulletin from becoming visible before its scheduled release time.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The publisher shall make every approved bulletin visible before its scheduled release time.\nREQ-002: The publisher shall prevent every approved bulletin from becoming visible before its scheduled release time.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-C04": {
+      "status": "OK",
+      "scenario_id": "IQ-C04",
+      "task": "conflict",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": true,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [
+          "REQ-001"
+        ],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [
+        "potentially_missing"
+      ],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The publisher shall make approved bulletins visible to editorial staff before their scheduled release time.",
+        "The publisher shall prevent approved bulletins from becoming visible to the public before their scheduled release time."
+      ],
+      "extracted_count": 2,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-C04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The publisher shall make approved bulletins visible to editorial staff before their scheduled release time.",
+            "normalized_statement": "The publisher shall make approved bulletins visible to editorial staff before their scheduled release time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "The publisher shall make approved bulletins visible to editorial staff before their scheduled release time.",
+                "rationale": "Since preview channels and public publication channels are separate according to project context, and previews are available only to editorial staff, there is no explicit requirement defining how editorial staff access these previews or authenticate within the preview channel.",
+                "recommendation": "Confirm with stakeholders whether explicit access control, authentication, or interface requirements for editorial staff preview channels need to be documented."
+              }
+            ],
+            "confidence": 0.9967
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The publisher shall prevent approved bulletins from becoming visible to the public before their scheduled release time.",
+            "normalized_statement": "The publisher shall prevent approved bulletins from becoming visible to the public before their scheduled release time.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9937
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 2,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-C04\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The publisher shall make approved bulletins visible to editorial staff before their scheduled release time.\nREQ-002: The publisher shall prevent approved bulletins from becoming visible to the public before their scheduled release time.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The publisher shall make approved bulletins visible to editorial staff before their scheduled release time.\nREQ-002: The publisher shall prevent approved bulletins from becoming visible to the public before their scheduled release time.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-I01": {
+      "status": "OK",
+      "scenario_id": "IQ-I01",
+      "task": "incompleteness",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": true,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": true,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [
+          "REQ-001"
+        ],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The transcoder shall reject clips longer than the maximum duration [TBC] seconds."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {
+        "[TBC]": true,
+        "seconds": true
+      },
+      "all_literal_phrases_present": true,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-I01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The transcoder shall reject clips longer than the maximum duration [TBC] seconds.",
+            "normalized_statement": "The transcoder shall reject clips longer than the maximum duration [TBC] seconds.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Performance",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "[TBC] seconds",
+                "rationale": "The maximum duration threshold is marked as TBC (To Be Confirmed), meaning the exact time limit for rejecting clips is currently unresolved.",
+                "recommendation": "Confirm the specific numerical value in seconds for the maximum permitted clip duration with stakeholders."
+              }
+            ],
+            "confidence": 0.7732
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-I01\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: The transcoder shall reject clips longer than the maximum duration [TBC] seconds. [Performance]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The transcoder shall reject clips longer than the maximum duration [TBC] seconds.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-I02": {
+      "status": "OK",
+      "scenario_id": "IQ-I02",
+      "task": "incompleteness",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The transcoder shall reject clips longer than 120 seconds."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-I02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The transcoder shall reject clips longer than 120 seconds.",
+            "normalized_statement": "The transcoder shall reject clips longer than 120 seconds.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Performance",
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.8901
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-I02\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: The transcoder shall reject clips longer than 120 seconds. [Performance]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-I03": {
+      "status": "OK",
+      "scenario_id": "IQ-I03",
+      "task": "incompleteness",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": true,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": true,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [
+          "REQ-001"
+        ],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The scheduler shall start the daily export at [time to be decided] UTC."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {
+        "[time to be decided]": true,
+        "UTC": true
+      },
+      "all_literal_phrases_present": true,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-I03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The scheduler shall start the daily export at [time to be decided] UTC.",
+            "normalized_statement": "The scheduler shall start the daily export at [time to be decided] UTC.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "[time to be decided]",
+                "rationale": "The exact execution time for the daily export is unresolved, which prevents complete implementation and verification.",
+                "recommendation": "Consult with stakeholders to determine and specify the exact UTC time for starting the daily export."
+              }
+            ],
+            "confidence": 0.9342
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-I03\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The scheduler shall start the daily export at [time to be decided] UTC.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The scheduler shall start the daily export at [time to be decided] UTC.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-I04": {
+      "status": "OK",
+      "scenario_id": "IQ-I04",
+      "task": "incompleteness",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The scheduler shall start the daily export at 03:15 UTC."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-I04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The scheduler shall start the daily export at 03:15 UTC.",
+            "normalized_statement": "The scheduler shall start the daily export at 03:15 UTC.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Operational",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.5407
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-I04\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: The scheduler shall start the daily export at 03:15 UTC. [Operational]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The scheduler shall start the daily export at 03:15 UTC.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-M01": {
+      "status": "OK",
+      "scenario_id": "IQ-M01",
+      "task": "potentially_missing",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": true,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": true,
+        "potentially_missing": true,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [
+          "REQ-002"
+        ],
+        "potentially_missing": [
+          "REQ-002"
+        ],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [
+        "incomplete"
+      ],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The system shall issue an access badge to each authorised employee.",
+        "Employees shall be able to report a lost badge."
+      ],
+      "extracted_count": 2,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-M01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall issue an access badge to each authorised employee.",
+            "normalized_statement": "The system shall issue an access badge to each authorised employee.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9968
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Employees shall be able to report a lost badge.",
+            "normalized_statement": "Employees shall be able to report a lost badge.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "Employees shall be able to report a lost badge.",
+                "rationale": "The requirement allows employees to report a lost badge, but it lacks details on the mechanism, channels, or required data fields for submitting this report.",
+                "recommendation": "Clarify the required communication channels and information needed when an employee reports a lost badge."
+              },
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Existing entry readers accept a badge until its credential is disabled. Building access policy specifies a 30-second maximum interval from a lost-badge report to prevention of further entry using that badge.",
+                "rationale": "The project context specifies a 30-second maximum interval from a lost-badge report to prevention of further entry, but there is no explicit system requirement defining how credential disablement or badge revocation must be triggered or enforced within that timeframe.",
+                "recommendation": "Discuss and add explicit requirements regarding credential revocation workflows and the technical mechanism to ensure entry readers block the lost badge within the 30-second policy window."
+              }
+            ],
+            "confidence": 0.9971
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 2,
+          "ambiguous_count": 0,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-M01\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall issue an access badge to each authorised employee.\nREQ-002: Employees shall be able to report a lost badge.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The system shall issue an access badge to each authorised employee.\nREQ-002: Employees shall be able to report a lost badge.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-M02": {
+      "status": "OK",
+      "scenario_id": "IQ-M02",
+      "task": "potentially_missing",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": true,
+        "potentially_missing": true,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [
+          "REQ-001",
+          "REQ-002"
+        ],
+        "potentially_missing": [
+          "REQ-002"
+        ],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [
+        "incomplete",
+        "potentially_missing"
+      ],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The system shall issue an access badge to each authorised employee.",
+        "Employees shall be able to report a lost badge.",
+        "The system shall disable the credential of a reported lost badge within 30 seconds of receiving its report."
+      ],
+      "extracted_count": 3,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-M02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall issue an access badge to each authorised employee.",
+            "normalized_statement": "The system shall issue an access badge to each authorised employee.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "The system shall issue an access badge to each authorised employee.",
+                "rationale": "The requirement does not specify the mechanism, data fields, or criteria used to determine employee authorisation or trigger badge issuance.",
+                "recommendation": "Clarify the workflow and input data required for issuing access badges to authorised employees."
+              }
+            ],
+            "confidence": 0.9968
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Employees shall be able to report a lost badge.",
+            "normalized_statement": "Employees shall be able to report a lost badge.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "Employees shall be able to report a lost badge.",
+                "rationale": "The requirement lacks details on the available channels or interface methods employees can use to report a lost badge.",
+                "recommendation": "Specify the supported reporting channels and required authentication or identification details when reporting a lost badge."
+              },
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Employees shall be able to report a lost badge.",
+                "rationale": "Since employees can report a lost badge, a mechanism for issuing a replacement badge is strongly suggested by the context of access management.",
+                "recommendation": "Confirm with stakeholders whether a requirement for requesting or issuing replacement badges should be added."
+              }
+            ],
+            "confidence": 0.9971
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "The system shall disable the credential of a reported lost badge within 30 seconds of receiving its report.",
+            "normalized_statement": "The system shall disable the credential of a reported lost badge within 30 seconds of receiving its report.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9957
+          }
+        ],
+        "summary": {
+          "total_requirements": 3,
+          "functional_requirements": 3,
+          "non_functional_requirements": 0,
+          "asr_count": 2,
+          "ambiguous_count": 0,
+          "incomplete_count": 2,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-M02\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall issue an access badge to each authorised employee.\nREQ-002: Employees shall be able to report a lost badge.\nREQ-003: The system shall disable the credential of a reported lost badge within 30 seconds of receiving its report.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The system shall issue an access badge to each authorised employee.\nREQ-003: The system shall disable the credential of a reported lost badge within 30 seconds of receiving its report.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-M03": {
+      "status": "OK",
+      "scenario_id": "IQ-M03",
+      "task": "potentially_missing",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": true,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [
+        "potentially_missing"
+      ],
+      "expected_atomic_requirements": [
+        "The system shall record each failed sensor calibration.",
+        "The system shall quarantine each sensor following a failed calibration."
+      ],
+      "extracted_count": 2,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-M03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall record each failed sensor calibration.",
+            "normalized_statement": "The system shall record each failed sensor calibration.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9962
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The system shall quarantine each sensor following a failed calibration.",
+            "normalized_statement": "The system shall quarantine each sensor following a failed calibration.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9961
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 2,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-M03\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall record each failed sensor calibration.\nREQ-002: The system shall quarantine each sensor following a failed calibration.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The system shall record each failed sensor calibration.\nREQ-002: The system shall quarantine each sensor following a failed calibration.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-M04": {
+      "status": "OK",
+      "scenario_id": "IQ-M04",
+      "task": "potentially_missing",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": true,
+        "potentially_missing": true,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [
+          "REQ-002"
+        ],
+        "potentially_missing": [
+          "REQ-002"
+        ],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [
+        "incomplete",
+        "potentially_missing"
+      ],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The system shall record each failed sensor calibration.",
+        "The system shall quarantine each sensor following a failed calibration.",
+        "The system shall transmit passing calibration results to the external controller."
+      ],
+      "extracted_count": 3,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-M04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The system shall record each failed sensor calibration.",
+            "normalized_statement": "The system shall record each failed sensor calibration.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9962
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The system shall quarantine each sensor following a failed calibration.",
+            "normalized_statement": "The system shall quarantine each sensor following a failed calibration.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "The system shall quarantine each sensor following a failed calibration.",
+                "rationale": "The requirement specifies that sensors shall be quarantined after a failed calibration, but it lacks details on how the quarantine is executed within the system or how it interfaces with the external controller that handles quarantine release according to the project context.",
+                "recommendation": "Clarify the system mechanisms for enacting the sensor quarantine and how it communicates with the external controller responsible for quarantine release."
+              },
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "The system shall quarantine each sensor following a failed calibration. Context notes: The domain quarantine rule permits release only after a passing calibration is recorded. The existing external controller records every passing calibration result it receives and handles quarantine release.",
+                "rationale": "Given that sensors are quarantined upon failure and released upon a passing calibration, there is no explicit requirement for the system to lift or update the quarantine state itself upon receiving or transmitting a passing calibration, though the external controller handles quarantine release. The interaction details are potentially missing.",
+                "recommendation": "Confirm whether the system needs to maintain internal sensor quarantine state flags or if it relies entirely on the external controller to signal quarantine release."
+              }
+            ],
+            "confidence": 0.9961
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "The system shall transmit passing calibration results to the external controller.",
+            "normalized_statement": "The system shall transmit passing calibration results to the external controller.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9963
+          }
+        ],
+        "summary": {
+          "total_requirements": 3,
+          "functional_requirements": 3,
+          "non_functional_requirements": 0,
+          "asr_count": 3,
+          "ambiguous_count": 0,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-M04\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall record each failed sensor calibration.\nREQ-002: The system shall quarantine each sensor following a failed calibration.\nREQ-003: The system shall transmit passing calibration results to the external controller.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The system shall record each failed sensor calibration.\nREQ-002: The system shall quarantine each sensor following a failed calibration.\nREQ-003: The system shall transmit passing calibration results to the external controller.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-M05": {
+      "status": "OK",
+      "scenario_id": "IQ-M05",
+      "task": "potentially_missing",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": true,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [
+        "potentially_missing"
+      ],
+      "expected_atomic_requirements": [
+        "Drivers shall be able to mark a parcel as undeliverable.",
+        "Dispatchers shall be able to record a corrected destination for an undeliverable parcel."
+      ],
+      "extracted_count": 2,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-M05",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Drivers shall be able to mark a parcel as undeliverable.",
+            "normalized_statement": "Drivers shall be able to mark a parcel as undeliverable.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.997
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Dispatchers shall be able to record a corrected destination for an undeliverable parcel.",
+            "normalized_statement": "Dispatchers shall be able to record a corrected destination for an undeliverable parcel.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9971
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-M05\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Drivers shall be able to mark a parcel as undeliverable.\nREQ-002: Dispatchers shall be able to record a corrected destination for an undeliverable parcel.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-M06": {
+      "status": "OK",
+      "scenario_id": "IQ-M06",
+      "task": "potentially_missing",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": true,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [
+          "REQ-003"
+        ],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [
+        "potentially_missing"
+      ],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "Drivers shall be able to mark a parcel as undeliverable.",
+        "Dispatchers shall be able to record a corrected destination for an undeliverable parcel.",
+        "The system shall restore delivery-batch eligibility by clearing the undeliverable status upon acceptance of a corrected destination."
+      ],
+      "extracted_count": 3,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-M06",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Drivers shall be able to mark a parcel as undeliverable.",
+            "normalized_statement": "Drivers shall be able to mark a parcel as undeliverable.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.997
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Dispatchers shall be able to record a corrected destination for an undeliverable parcel.",
+            "normalized_statement": "Dispatchers shall be able to record a corrected destination for an undeliverable parcel.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9971
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "The system shall restore delivery-batch eligibility by clearing the undeliverable status upon acceptance of a corrected destination.",
+            "normalized_statement": "The system shall restore delivery-batch eligibility by clearing the undeliverable status upon acceptance of a corrected destination.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "The system shall restore delivery-batch eligibility by clearing the undeliverable status upon acceptance of a corrected destination.",
+                "rationale": "The requirement mentions acceptance of a corrected destination by an existing address verification service and reallocation by an existing dispatch scheduler, but does not specify how the system handles rejection or failure scenarios from the address verification service or dispatch scheduler.",
+                "recommendation": "Clarify error handling and exception workflows when a corrected destination is rejected by the address verification service or when reallocation fails."
+              }
+            ],
+            "confidence": 0.9969
+          }
+        ],
+        "summary": {
+          "total_requirements": 3,
+          "functional_requirements": 3,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-M06\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Drivers shall be able to mark a parcel as undeliverable.\nREQ-002: Dispatchers shall be able to record a corrected destination for an undeliverable parcel.\nREQ-003: The system shall restore delivery-batch eligibility by clearing the undeliverable status upon acceptance of a corrected destination.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-003: The system shall restore delivery-batch eligibility by clearing the undeliverable status upon acceptance of a corrected destination.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-M07": {
+      "status": "OK",
+      "scenario_id": "IQ-M07",
+      "task": "potentially_missing",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The display shall show the current departure list supplied by the external feed."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-M07",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The display shall show the current departure list supplied by the external feed.",
+            "normalized_statement": "The display shall show the current departure list supplied by the external feed.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9961
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-M07\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The display shall show the current departure list supplied by the external feed.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The display shall show the current departure list supplied by the external feed.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-M08": {
+      "status": "OK",
+      "scenario_id": "IQ-M08",
+      "task": "potentially_missing",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The tool shall convert the selected PNG image to JPEG."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-M08",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The tool shall convert the selected PNG image to JPEG.",
+            "normalized_statement": "The tool shall convert the selected PNG image to JPEG.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.842
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-M08\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The tool shall convert the selected PNG image to JPEG.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-A01": {
+      "status": "OK",
+      "scenario_id": "IQ-A01",
+      "task": "ambiguity",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": true
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": true
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": [
+          "REQ-001"
+        ]
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The transcript editor shall present readable transcript text."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {
+        "readable": true
+      },
+      "all_literal_phrases_present": true,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-A01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The transcript editor shall present readable transcript text.",
+            "normalized_statement": "The transcript editor shall present readable transcript text.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": true,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "ambiguity",
+                "evidence": "readable transcript text",
+                "rationale": "The term 'readable' is subjective and lacks specific criteria or measurable thresholds defining what constitutes readable text for editors.",
+                "recommendation": "Clarify the specific formatting, typography, contrast, or styling standards required to make the transcript text readable for editors."
+              }
+            ],
+            "confidence": 0.9965
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 1,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-A01\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The transcript editor shall present readable transcript text.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-A02": {
+      "status": "OK",
+      "scenario_id": "IQ-A02",
+      "task": "ambiguity",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": true,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [
+          "REQ-001"
+        ],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [
+        "potentially_missing"
+      ],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The transcript editor shall display transcript text at a minimum font size of 18 pixels."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-A02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The transcript editor shall display transcript text at a minimum font size of 18 pixels.",
+            "normalized_statement": "The transcript editor shall display transcript text at a minimum font size of 18 pixels.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Look and Feel",
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "The transcript editor shall display transcript text at a minimum font size of 18 pixels.",
+                "rationale": "The requirement specifies a minimum font size constraint for display, but editors review generated transcript text according to project context, which strongly suggests that font size adjustment or zoom controls might be necessary to accommodate different review preferences and accessibility needs.",
+                "recommendation": "Consult with stakeholders to determine if users require adjustable font size controls or zooming capabilities beyond the fixed minimum limit."
+              }
+            ],
+            "confidence": 0.8855
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-A02\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: The transcript editor shall display transcript text at a minimum font size of 18 pixels. [Look and Feel]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-A03": {
+      "status": "OK",
+      "scenario_id": "IQ-A03",
+      "task": "ambiguity",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": true
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": true,
+        "potentially_missing": true,
+        "ambiguous": true
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [
+          "REQ-001"
+        ],
+        "potentially_missing": [
+          "REQ-001"
+        ],
+        "ambiguous": [
+          "REQ-001"
+        ]
+      },
+      "unexpected_positive_flags": [
+        "incomplete",
+        "potentially_missing"
+      ],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The queue monitor shall highlight tickets after an excessive wait."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {
+        "excessive wait": true
+      },
+      "all_literal_phrases_present": true,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-A03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The queue monitor shall highlight tickets after an excessive wait.",
+            "normalized_statement": "The queue monitor shall highlight tickets after an excessive wait.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": true,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "ambiguity",
+                "evidence": "excessive wait",
+                "rationale": "The term excessive wait is subjective and lacks a precise definition or quantitative threshold, making it open to multiple interpretations.",
+                "recommendation": "Clarify the exact duration or threshold that constitutes an excessive wait with stakeholders."
+              },
+              {
+                "issue_type": "incompleteness",
+                "evidence": "highlight tickets",
+                "rationale": "The requirement specifies an action to highlight tickets but does not define the visual or auditory mechanism for how the tickets should be highlighted.",
+                "recommendation": "Specify the exact highlighting mechanism, such as color change, flashing, or a specific visual indicator on the monitor."
+              },
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "The queue monitor shall highlight tickets after an excessive wait.",
+                "rationale": "Since tickets are highlighted after an excessive wait, the system may require a mechanism to acknowledge, dismiss, or reset the highlighted status once the issue is addressed.",
+                "recommendation": "Discuss with stakeholders whether an acknowledgment or reset mechanism for highlighted tickets is required."
+              }
+            ],
+            "confidence": 0.9964
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 1,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-A03\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The queue monitor shall highlight tickets after an excessive wait.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-A04": {
+      "status": "OK",
+      "scenario_id": "IQ-A04",
+      "task": "ambiguity",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The queue monitor shall highlight each ticket after it has been waiting for 15 minutes."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-A04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The queue monitor shall highlight each ticket after it has been waiting for 15 minutes.",
+            "normalized_statement": "The queue monitor shall highlight each ticket after it has been waiting for 15 minutes.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9949
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-A04\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The queue monitor shall highlight each ticket after it has been waiting for 15 minutes.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-E01": {
+      "status": "OK",
+      "scenario_id": "IQ-E01",
+      "task": "extraction",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "Producers shall be able to create programme entries.",
+        "Producers shall be able to archive their own entries.",
+        "Listeners shall be able to view published programme entries."
+      ],
+      "extracted_count": 4,
+      "count_match": false,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-E01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The station broadcasts community programmes.",
+            "normalized_statement": "The system shall broadcast community programmes.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.997
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Producers shall create programme entries and archive their own entries.",
+            "normalized_statement": "Producers shall be able to create programme entries.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9972
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "Producers shall create programme entries and archive their own entries.",
+            "normalized_statement": "Producers shall be able to archive their own programme entries.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9974
+          },
+          {
+            "requirement_id": "REQ-004",
+            "original_text": "Listeners shall view published programme entries.",
+            "normalized_statement": "Listeners shall be able to view published programme entries.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9973
+          }
+        ],
+        "summary": {
+          "total_requirements": 4,
+          "functional_requirements": 4,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-E01\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The system shall broadcast community programmes.\nREQ-002: Producers shall be able to create programme entries.\nREQ-003: Producers shall be able to archive their own programme entries.\nREQ-004: Listeners shall be able to view published programme entries.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-E02": {
+      "status": "OK",
+      "scenario_id": "IQ-E02",
+      "task": "extraction",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": true,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [
+          "REQ-002"
+        ],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [
+        "potentially_missing"
+      ],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "Operators shall be able to print a shipping label by selecting a supplied template and its destination code."
+      ],
+      "extracted_count": 2,
+      "count_match": false,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-E02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Printers are installed at dispatch desks.",
+            "normalized_statement": "Printers shall be installed at dispatch desks.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9763
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Operators shall print a shipping label by selecting a supplied template and its destination code.",
+            "normalized_statement": "Operators shall be able to print a shipping label by selecting a supplied template and its destination code.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": true
+            },
+            "issue_details": [
+              {
+                "issue_type": "potentially_missing",
+                "evidence": "Operators shall print a shipping label by selecting a supplied template and its destination code. A local label-printing client receives templates from another application.",
+                "rationale": "The system relies on templates received from another application, but no requirements are specified for handling template synchronization failures, invalid templates, or missing destination codes.",
+                "recommendation": "Clarify how the system should handle missing, invalid, or out-of-date templates received from the external application."
+              }
+            ],
+            "confidence": 0.9959
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 2,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 1
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-E02\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Printers shall be installed at dispatch desks.\nREQ-002: Operators shall be able to print a shipping label by selecting a supplied template and its destination code.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: Printers shall be installed at dispatch desks.\nREQ-002: Operators shall be able to print a shipping label by selecting a supplied template and its destination code.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-E03": {
+      "status": "OK",
+      "scenario_id": "IQ-E03",
+      "task": "extraction",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "Analysts shall be able to add a marker.",
+        "Analysts shall be able to remove their own marker.",
+        "The viewer shall save marker coordinates to the local file."
+      ],
+      "extracted_count": 3,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-E03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Analysts shall add a marker and remove their own marker.",
+            "normalized_statement": "Analysts shall be able to add a marker.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9974
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "Analysts shall add a marker and remove their own marker.",
+            "normalized_statement": "Analysts shall be able to remove their own marker.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9971
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "The viewer shall save marker coordinates to the local file.",
+            "normalized_statement": "The viewer shall save marker coordinates to the local file.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9969
+          }
+        ],
+        "summary": {
+          "total_requirements": 3,
+          "functional_requirements": 3,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-E03\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Analysts shall be able to add a marker.\nREQ-002: Analysts shall be able to remove their own marker.\nREQ-003: The viewer shall save marker coordinates to the local file.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-003: The viewer shall save marker coordinates to the local file.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-E04": {
+      "status": "OK",
+      "scenario_id": "IQ-E04",
+      "task": "extraction",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "Operators shall be able to view a temperature reading in degrees Celsius or degrees Fahrenheit."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-E04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "Operators shall view a temperature reading in degrees Celsius or degrees Fahrenheit.",
+            "normalized_statement": "Operators shall be able to view a temperature reading in degrees Celsius or degrees Fahrenheit.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9949
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-E04\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: Operators shall be able to view a temperature reading in degrees Celsius or degrees Fahrenheit.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-E05": {
+      "status": "OK",
+      "scenario_id": "IQ-E05",
+      "task": "extraction",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "After a rehearsal begins, technicians shall be able to activate a supplied lighting cue.",
+        "After a rehearsal begins, technicians shall be able to stop the active cue.",
+        "The console shall record the time of each activation."
+      ],
+      "extracted_count": 3,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-E05",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "After a rehearsal begins, technicians shall activate a supplied lighting cue and stop the active cue.",
+            "normalized_statement": "After a rehearsal begins, technicians shall be able to activate a supplied lighting cue.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9966
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "After a rehearsal begins, technicians shall activate a supplied lighting cue and stop the active cue.",
+            "normalized_statement": "After a rehearsal begins, technicians shall be able to stop the active cue.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9968
+          },
+          {
+            "requirement_id": "REQ-003",
+            "original_text": "The console shall record the time of each activation.",
+            "normalized_statement": "The console shall record the time of each activation.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.996
+          }
+        ],
+        "summary": {
+          "total_requirements": 3,
+          "functional_requirements": 3,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-E05\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: After a rehearsal begins, technicians shall be able to activate a supplied lighting cue.\nREQ-002: After a rehearsal begins, technicians shall be able to stop the active cue.\nREQ-003: The console shall record the time of each activation.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-003: The console shall record the time of each activation.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-E06": {
+      "status": "OK",
+      "scenario_id": "IQ-E06",
+      "task": "extraction",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The catalogue shall prevent guests from editing published descriptions.",
+        "The catalogue shall allow curators to revise published descriptions."
+      ],
+      "extracted_count": 2,
+      "count_match": true,
+      "literal_phrase_checks": {},
+      "all_literal_phrases_present": null,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-E06",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The proposed catalogue shall prevent guests from editing published descriptions and allow curators to revise them.",
+            "normalized_statement": "The catalogue shall prevent guests from editing published descriptions.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9972
+          },
+          {
+            "requirement_id": "REQ-002",
+            "original_text": "The proposed catalogue shall prevent guests from editing published descriptions and allow curators to revise them.",
+            "normalized_statement": "The catalogue shall allow curators to revise published descriptions.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9974
+          }
+        ],
+        "summary": {
+          "total_requirements": 2,
+          "functional_requirements": 2,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-E06\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The catalogue shall prevent guests from editing published descriptions.\nREQ-002: The catalogue shall allow curators to revise published descriptions.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The catalogue shall prevent guests from editing published descriptions.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-N01": {
+      "status": "OK",
+      "scenario_id": "IQ-N01",
+      "task": "normalization",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": true,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": true,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [
+          "REQ-001"
+        ],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The scheduler shall run the monthly report on [day TBD] at 09:00."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {
+        "[day TBD]": true,
+        "09:00": true
+      },
+      "all_literal_phrases_present": true,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-N01",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The scheduler shall run the monthly report on [day TBD] at 09:00.",
+            "normalized_statement": "The scheduler shall run the monthly report on [day TBD] at 09:00.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": true,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "incompleteness",
+                "evidence": "[day TBD]",
+                "rationale": "The exact day of the month for running the monthly report is unresolved and marked as TBD.",
+                "recommendation": "Confirm the specific day of the month with stakeholders to complete the scheduling rule."
+              }
+            ],
+            "confidence": 0.9949
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 0,
+          "incomplete_count": 1,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-N01\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The scheduler shall run the monthly report on [day TBD] at 09:00.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-N02": {
+      "status": "OK",
+      "scenario_id": "IQ-N02",
+      "task": "normalization",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": true
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": true
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": [
+          "REQ-001"
+        ]
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The drawing viewer should make line labels sufficiently prominent."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {
+        "should": true,
+        "sufficiently prominent": true
+      },
+      "all_literal_phrases_present": true,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-N02",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The drawing viewer should make line labels sufficiently prominent.",
+            "normalized_statement": "The drawing viewer should make line labels sufficiently prominent.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": false,
+            "quality_issues": {
+              "ambiguous": true,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [
+              {
+                "issue_type": "ambiguity",
+                "evidence": "sufficiently prominent",
+                "rationale": "The term 'sufficiently prominent' is subjective and vague, leaving the exact visual prominence level open to multiple interpretations.",
+                "recommendation": "Clarify the specific visual criteria or metrics required to determine sufficient prominence for line labels."
+              }
+            ],
+            "confidence": 0.9949
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 0,
+          "ambiguous_count": 1,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-N02\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The drawing viewer should make line labels sufficiently prominent.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-N03": {
+      "status": "OK",
+      "scenario_id": "IQ-N03",
+      "task": "normalization",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The compressor shall reduce each file to no more than 80 percent of its original size."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {
+        "no more than": true,
+        "80 percent": true,
+        "original size": true
+      },
+      "all_literal_phrases_present": true,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-N03",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The compressor shall reduce each file to no more than 80 percent of its original size.",
+            "normalized_statement": "The compressor shall reduce each file to no more than 80 percent of its original size.",
+            "requirement_type": "NFR",
+            "quality_attribute": "Look and Feel",
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.2838
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 0,
+          "non_functional_requirements": 1,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-N03\n\n1. FUNCTIONAL REQUIREMENTS\n\n2. NON-FUNCTIONAL REQUIREMENTS\nREQ-001: The compressor shall reduce each file to no more than 80 percent of its original size. [Look and Feel]\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The compressor shall reduce each file to no more than 80 percent of its original size.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    },
+    "IQ-N04": {
+      "status": "OK",
+      "scenario_id": "IQ-N04",
+      "task": "normalization",
+      "expected_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "actual_flags": {
+        "conflicting": false,
+        "incomplete": false,
+        "potentially_missing": false,
+        "ambiguous": false
+      },
+      "flagged_requirement_ids": {
+        "conflicting": [],
+        "incomplete": [],
+        "potentially_missing": [],
+        "ambiguous": []
+      },
+      "unexpected_positive_flags": [],
+      "missed_flags": [],
+      "expected_atomic_requirements": [
+        "The dashboard shall not permit visitors to modify the reading."
+      ],
+      "extracted_count": 1,
+      "count_match": true,
+      "literal_phrase_checks": {
+        "shall not": true,
+        "visitors": true,
+        "modify": true
+      },
+      "all_literal_phrases_present": true,
+      "validation_valid": true,
+      "semantic_review_status": "PENDING",
+      "output": {
+        "project_id": "V5A-PROMPTV2-INDEPENDENT-IQ-N04",
+        "requirements": [
+          {
+            "requirement_id": "REQ-001",
+            "original_text": "The dashboard shall not permit visitors to modify the reading.",
+            "normalized_statement": "The dashboard shall not permit visitors to modify the reading.",
+            "requirement_type": "FR",
+            "quality_attribute": null,
+            "asr": true,
+            "quality_issues": {
+              "ambiguous": false,
+              "incomplete": false,
+              "conflicting": false,
+              "potentially_missing": false
+            },
+            "issue_details": [],
+            "confidence": 0.9893
+          }
+        ],
+        "summary": {
+          "total_requirements": 1,
+          "functional_requirements": 1,
+          "non_functional_requirements": 0,
+          "asr_count": 1,
+          "ambiguous_count": 0,
+          "incomplete_count": 0,
+          "conflict_count": 0,
+          "potentially_missing_count": 0
+        },
+        "generated_srs": "SOFTWARE REQUIREMENTS SPECIFICATION - V5A-PROMPTV2-INDEPENDENT-IQ-N04\n\n1. FUNCTIONAL REQUIREMENTS\nREQ-001: The dashboard shall not permit visitors to modify the reading.\n\n2. NON-FUNCTIONAL REQUIREMENTS\n\n3. ARCHITECTURALLY SIGNIFICANT REQUIREMENTS\nREQ-001: The dashboard shall not permit visitors to modify the reading.",
+        "validation": {
+          "valid": true,
+          "issues": []
+        }
+      }
+    }
+  }
+}
